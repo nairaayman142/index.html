@@ -1,0 +1,2332 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>نِيرَتوبِيا | اكتشفي مهارتك</title>
+<meta name="description" content="اختبار مجاني وآمن للبنات يساعدك تكتشفي إيه المهارة اللي تناسب شخصيتك، بمصادر مجانية ومسارات واضحة، من غير ولا جنيه.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="نِيرَتوبِيا | اكتشفي مهارتك">
+<meta property="og:description" content="اختبار مجاني وآمن للبنات يساعدك تكتشفي إيه المهارة اللي تناسب شخصيتك، بمصادر مجانية ومسارات واضحة، من غير ولا جنيه.">
+<meta property="og:image" content="og-image.png">
+<meta property="og:locale" content="ar_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="نِيرَتوبِيا | اكتشفي مهارتك">
+<meta name="twitter:description" content="اختبار مجاني وآمن للبنات يساعدك تكتشفي إيه المهارة اللي تناسب شخصيتك، بمصادر مجانية ومسارات واضحة، من غير ولا جنيه.">
+<meta name="twitter:image" content="og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Markazi+Text:wght@500;600;700&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#FDF2F5;
+    --bg-alt:#FFFFFF;
+    --surface:#FFFFFF;
+    --surface-2:#FBE6EC;
+    --accent:#D9738F;
+    --accent-soft:#E89AB0;
+    --rose:#F6D9E2;
+    --sage:#A84868;
+    --text:#4A1F2C;
+    --text-muted:#A9788A;
+    --border: rgba(74,31,44,0.12);
+    --radius: 18px;
+    --shadow: 0 20px 50px rgba(217,115,143,0.18);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:
+      radial-gradient(1200px 600px at 15% -10%, rgba(217,115,143,0.09), transparent 60%),
+      radial-gradient(900px 500px at 100% 0%, rgba(217,115,143,0.07), transparent 60%),
+      var(--bg);
+    color:var(--text);
+    font-family:'Cairo', sans-serif;
+    line-height:1.85;
+    min-height:100vh;
+  }
+  h1,h2,h3,.display{
+    font-family:'Markazi Text', 'Cairo', serif;
+    font-weight:700;
+    letter-spacing:0.3px;
+  }
+  h1{font-size:clamp(2.1rem,5vw,3.4rem); line-height:1.25;}
+  h2{font-size:clamp(1.5rem,3.2vw,2.1rem);}
+  h3{font-size:1.25rem;}
+  a{color:var(--accent-soft);}
+  .eyebrow{
+    font-size:0.82rem; letter-spacing:1.5px; text-transform:uppercase;
+    color:var(--accent); font-weight:700; margin-bottom:8px; display:block;
+  }
+  .muted{color:var(--text-muted);}
+  .wrap{max-width:980px; margin:0 auto; padding:0 22px;}
+  header.top{
+    position:sticky; top:0; z-index:40;
+    background:rgba(255,255,255,0.92); backdrop-filter: blur(10px);
+    border-bottom:1px solid var(--border);
+  }
+  .topbar{
+    max-width:1080px; margin:0 auto; padding:14px 22px;
+    display:flex; align-items:center; justify-content:space-between; gap:14px; flex-wrap:wrap;
+  }
+  .brand{display:flex; align-items:center; gap:10px; font-family:'Markazi Text',serif; font-size:1.5rem; font-weight:700;}
+  .lantern-dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px 3px rgba(217,115,143,0.55);}
+  nav.mainnav{display:flex; gap:6px; flex-wrap:wrap;}
+  nav.mainnav button{
+    background:transparent; border:1px solid transparent; color:var(--text-muted);
+    font-family:'Cairo'; font-size:0.95rem; padding:8px 14px; border-radius:999px; cursor:pointer;
+  }
+  nav.mainnav button.active, nav.mainnav button:hover{color:var(--text); border-color:var(--border); background:var(--surface);}
+  main{padding:48px 0 90px;}
+  section[hidden]{display:none !important;}
+  .card{
+    background:var(--surface); border:1px solid var(--border); border-radius:var(--radius);
+    padding:26px; box-shadow:var(--shadow);
+  }
+  .btn{
+    display:inline-flex; align-items:center; gap:8px; cursor:pointer;
+    background:var(--accent); color:#FFFFFF; border:none; font-family:'Cairo'; font-weight:700;
+    font-size:1rem; padding:13px 26px; border-radius:999px; transition:transform .15s ease;
+  }
+  .btn:hover{transform:translateY(-2px);}
+  .btn.ghost{background:transparent; color:var(--text); border:1px solid var(--border);}
+  .btn.small{padding:8px 16px; font-size:0.88rem;}
+  .btn[disabled]{opacity:0.4; cursor:not-allowed; transform:none;}
+
+  /* HERO */
+  .hero{padding:30px 0 10px; text-align:center;}
+  .lantern-path{display:flex; align-items:center; justify-content:center; gap:10px; margin:34px 0;}
+  .lantern-path .seg{width:46px; height:2px; background:var(--border);}
+  .lantern-path .node{width:14px;height:14px;border-radius:50%; background:var(--surface-2); border:2px solid var(--border);}
+  .lantern-path .node.lit{background:var(--accent); border-color:var(--accent-soft); box-shadow:0 0 16px 4px rgba(217,115,143,0.45);}
+  .pillars{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:38px; text-align:right;}
+  .pillars .card{padding:18px 20px;}
+  .pillars .card h3{margin:0 0 6px; font-size:1.05rem; color:var(--accent-soft);}
+  .pillars .card p{margin:0; font-size:0.92rem; color:var(--text-muted);}
+  .stat-row{display:flex; gap:14px; flex-wrap:wrap; margin-top:32px; justify-content:center;}
+  .stat-chip{background:var(--bg-alt); border:1px solid var(--border); border-radius:14px; padding:14px 22px; min-width:150px;}
+  .stat-chip b{display:block; font-family:'Markazi Text',serif; font-size:1.6rem; color:var(--accent-soft);}
+  .stat-chip span{font-size:0.82rem; color:var(--text-muted);}
+  @media (max-width:720px){.pillars{grid-template-columns:1fr;}}
+
+  /* QUIZ */
+  .quiz-progress{display:flex; align-items:center; gap:6px; margin-bottom:26px;}
+  .quiz-progress .bar{flex:1; height:6px; background:var(--surface-2); border-radius:99px; overflow:hidden;}
+  .quiz-progress .bar > span{display:block; height:100%; background:linear-gradient(90deg,var(--accent),var(--rose)); transition:width .3s ease;}
+  .qnum{font-size:0.85rem; color:var(--text-muted); white-space:nowrap;}
+  .qcat{font-size:0.78rem; color:var(--accent); font-weight:700; letter-spacing:0.5px;}
+  .options{display:flex; flex-direction:column; gap:12px; margin-top:20px;}
+  .opt{
+    text-align:right; background:var(--bg-alt); border:1px solid var(--border); color:var(--text);
+    padding:16px 18px; border-radius:14px; cursor:pointer; font-family:'Cairo'; font-size:1rem;
+  }
+  .opt:hover{border-color:var(--accent); background:var(--surface-2);}
+  .opt.picked{border-color:var(--accent); background:var(--surface-2); box-shadow:0 0 0 1px var(--accent) inset;}
+  .quiz-nav{display:flex; justify-content:space-between; margin-top:24px; align-items:center;}
+
+  /* RESULTS */
+  .match-badge{
+    display:inline-block; background:linear-gradient(90deg,var(--accent),var(--rose)); color:#FFFFFF;
+    font-weight:800; padding:6px 16px; border-radius:999px; font-size:0.85rem; margin-bottom:14px;
+  }
+  .rank-list{display:flex; flex-direction:column; gap:8px; margin-top:16px;}
+  .rank-row{display:flex; align-items:center; gap:12px; font-size:0.92rem;}
+  .rank-row .rname{width:150px; flex-shrink:0; color:var(--text-muted);}
+  .rank-row .rbar{flex:1; height:8px; background:var(--surface-2); border-radius:99px; overflow:hidden;}
+  .rank-row .rbar > span{display:block; height:100%; background:linear-gradient(90deg,var(--accent),var(--rose));}
+  .rank-row .rpct{width:38px; text-align:left; color:var(--text-muted); font-size:0.82rem;}
+  .track-tabs{display:flex; flex-wrap:wrap; gap:8px; margin:22px 0;}
+  .track-tabs button{
+    background:var(--bg-alt); border:1px solid var(--border); color:var(--text-muted);
+    padding:9px 16px; border-radius:999px; cursor:pointer; font-family:'Cairo'; font-size:0.9rem;
+  }
+  .track-tabs button.active{background:var(--accent); color:#FFFFFF; border-color:var(--accent); font-weight:700;}
+  .section-block{margin-top:22px; padding-top:20px; border-top:1px solid var(--border);}
+  .section-block h4{margin:0 0 10px; color:var(--accent-soft); font-size:1rem; font-family:'Cairo'; font-weight:700;}
+  ul.tick{list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:9px;}
+  ul.tick li{padding-right:22px; position:relative; font-size:0.96rem;}
+  ul.tick li::before{content:"✦"; position:absolute; right:0; top:1px; color:var(--accent); font-size:0.85rem;}
+  ul.res{list-style:none; padding:0; margin:0; display:flex; flex-direction:column; gap:10px;}
+  ul.res a{color:var(--accent-soft); font-weight:700; text-decoration:none;}
+  ul.res a:hover{text-decoration:underline;}
+  ul.res span.d{display:block; color:var(--text-muted); font-size:0.85rem; margin-top:2px;}
+  .start-now-box{background:linear-gradient(135deg, rgba(217,115,143,0.14), rgba(217,115,143,0.05)); border:1.5px solid var(--accent); border-radius:16px; padding:18px 20px; margin-top:18px;}
+  .start-now-box h4{margin:0 0 8px; color:var(--accent); font-size:1.02rem;}
+  .start-now-box p{margin:0 0 12px; font-size:0.94rem;}
+  .salary-box{background:var(--bg-alt); border:1px solid var(--border); border-radius:14px; padding:16px 18px; margin-top:10px;}
+  .salary-box .srow{margin-bottom:10px;}
+  .salary-box .srow:last-child{margin-bottom:0;}
+  .salary-box .slabel{font-weight:700; font-size:0.88rem; color:var(--accent-soft); display:block; margin-bottom:3px;}
+  .salary-box .sval{font-size:0.9rem; color:var(--text);}
+  .streak-box{display:flex; align-items:center; gap:10px; background:var(--bg-alt); border:1px solid var(--border); border-radius:14px; padding:12px 18px; margin-bottom:18px; font-size:0.95rem;}
+  .quit-support{margin-top:24px;}
+  .quit-support summary{background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:15px 18px; cursor:pointer; font-weight:700; color:var(--accent); list-style:none;}
+  .quit-support summary::-webkit-details-marker{display:none;}
+  .quit-support .qbody{padding:16px 4px 4px;}
+  .quit-support .qbody p.qq{font-weight:700; margin:14px 0 4px;}
+  .quit-support .qbody p.qq:first-child{margin-top:0;}
+  .step-feedback{display:flex; gap:8px; margin-top:6px; padding-right:29px;}
+  .step-feedback button{background:var(--surface-2); border:1px solid var(--border); border-radius:999px; padding:4px 12px; font-size:0.78rem; cursor:pointer; color:var(--text-muted); font-family:'Cairo';}
+  .step-feedback button.chosen{background:var(--accent); color:#fff; border-color:var(--accent);}
+  .boundary-box{background:rgba(217,115,143,0.08); border:1px solid rgba(217,115,143,0.28); border-radius:14px; padding:16px 18px;}
+  .boundary-box p.note{margin-top:10px; font-size:0.85rem; color:var(--text-muted);}
+  .meta-row{display:flex; gap:14px; flex-wrap:wrap; margin-top:6px;}
+  .meta-chip{background:var(--bg-alt); border:1px solid var(--border); border-radius:12px; padding:12px 16px; flex:1; min-width:190px;}
+  .meta-chip .k{font-size:0.78rem; color:var(--text-muted); display:block; margin-bottom:4px;}
+  .meta-chip .v{font-weight:700; font-size:0.95rem;}
+  .add-plan-row{margin-top:20px; display:flex; align-items:center; gap:12px; flex-wrap:wrap;}
+  .toast{position:fixed; bottom:24px; right:50%; transform:translateX(50%); background:var(--accent); color:#FFFFFF; padding:12px 22px; border-radius:999px; font-weight:700; font-size:0.9rem; box-shadow:var(--shadow); z-index:80; opacity:0; pointer-events:none; transition:opacity .25s ease;}
+  .toast.show{opacity:1;}
+
+  /* SALAWAT POPUP */
+  .salawat-overlay{position:fixed; inset:0; background:rgba(74,31,44,0.55); z-index:90; display:flex; align-items:center; justify-content:center; padding:22px; opacity:0; pointer-events:none; transition:opacity .3s ease;}
+  .salawat-overlay.show{opacity:1; pointer-events:auto;}
+  .salawat-card{background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); max-width:420px; width:100%; padding:26px; text-align:center; transform:translateY(10px); transition:transform .3s ease;}
+  .salawat-overlay.show .salawat-card{transform:translateY(0);}
+  .salawat-card .eyebrow{display:block; margin-bottom:10px;}
+  .salawat-card blockquote{margin:14px 0; font-size:1.05rem; color:var(--accent-soft); border-right:3px solid var(--accent); padding:6px 14px; text-align:right;}
+  .salawat-card .btn{margin-top:6px;}
+
+  /* LIBRARY */
+  .lib-tabs{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px;}
+  .lib-tabs button{background:var(--bg-alt); border:1px solid var(--border); color:var(--text-muted); padding:10px 16px; border-radius:999px; cursor:pointer; font-family:'Cairo';}
+  .lib-tabs button.active{background:var(--accent); color:#FFFFFF; font-weight:700; border-color:var(--accent);}
+  details{background:var(--bg-alt); border:1px solid var(--border); border-radius:14px; margin-bottom:12px; overflow:hidden;}
+  details summary{padding:15px 18px; cursor:pointer; font-weight:700; list-style:none; display:flex; justify-content:space-between; align-items:center; gap:12px;}
+  details summary::-webkit-details-marker{display:none;}
+  details summary::after{content:"+"; color:var(--accent); font-size:1.3rem; font-weight:400; flex-shrink:0;}
+  details[open] summary::after{content:"–";}
+  details .body{padding:0 18px 18px; color:var(--text-muted); font-size:0.95rem;}
+  details .body p{margin:8px 0;}
+  blockquote{border-right:3px solid var(--accent); margin:12px 0; padding:4px 16px; color:var(--accent-soft); font-style:italic;}
+
+  /* PLAN */
+  .plan-item{background:var(--bg-alt); border:1px solid var(--border); border-radius:14px; padding:18px; margin-bottom:16px;}
+  .plan-item .plan-head{display:flex; justify-content:space-between; align-items:center; gap:10px;}
+  .plan-item h4{margin:0 0 10px;}
+  .plan-item .rm{background:none; border:none; color:var(--text-muted); cursor:pointer; font-size:0.85rem; text-decoration:underline;}
+  .plan-progress{height:5px; background:var(--surface-2); border-radius:99px; overflow:hidden; margin:8px 0 14px;}
+  .plan-progress > span{display:block; height:100%; background:linear-gradient(90deg,var(--accent),var(--sage));}
+  .plan-step{display:flex; align-items:center; gap:10px; padding:7px 0; cursor:pointer;}
+  .plan-step input{width:17px; height:17px; accent-color:var(--accent);}
+  .plan-step.done span{text-decoration:line-through; color:var(--text-muted);}
+  .empty-state{text-align:center; padding:50px 20px; color:var(--text-muted);}
+
+  /* ENGLISH TEST reading passage */
+  .passage-box{background:var(--bg-alt); border:1px solid var(--border); border-radius:14px; padding:16px 18px; margin-bottom:16px; font-size:0.96rem; color:var(--text); direction:ltr; text-align:left; line-height:1.7;}
+
+  footer{border-top:1px solid var(--border); padding:26px 0; text-align:center; color:var(--text-muted); font-size:0.85rem;}
+
+  /* BUTTERFLIES */
+  .butterflies{position:fixed; inset:0; pointer-events:none; z-index:5; overflow:hidden;}
+  .butterfly{position:absolute; font-size:1.4rem; opacity:0.55; filter:drop-shadow(0 2px 4px rgba(74,31,44,0.15)); animation-name:flyAcross, flutter; animation-timing-function:linear, ease-in-out; animation-iteration-count:infinite, infinite; color:#FFFFFF; text-shadow:0 0 3px rgba(217,115,143,0.5);}
+  @keyframes flyAcross{
+    0%{ transform:translate(-8vw, 0) rotate(0deg); }
+    50%{ transform:translate(54vw, -6vh) rotate(8deg); }
+    100%{ transform:translate(112vw, 4vh) rotate(-6deg); }
+  }
+  @keyframes flutter{
+    0%,100%{ margin-top:0px; }
+    50%{ margin-top:-14px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="butterflies" id="butterflies"></div>
+<header class="top">
+  <div class="topbar">
+    <div class="brand"><span class="lantern-dot"></span> نِيرَتوبِيا</div>
+    <nav class="mainnav">
+      <button data-nav="home" class="active">الرئيسية</button>
+      <button data-nav="quiz">ابدئي الاختبار</button>
+      <button data-nav="english">اختبار الإنجليزي</button>
+      <button data-nav="library">المكتبة</button>
+      <button data-nav="adhkar">أذكار وأدعية</button>
+      <button data-nav="plan">خطتي</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HOME -->
+  <section id="view-home">
+    <div class="hero">
+      <span class="eyebrow">اختبار مجاني وآمن للبنات</span>
+      <h1>مش لازم تعرفي كل حاجة.<br>يكفي إنك تبدئي بخطوة واحدة صح.</h1>
+      <p class="muted" style="font-size:0.9rem; margin-top:4px;">"نِيرَتوبِيا": مساحتك اللي بتنوّرلك الطريق — مش بتمشي بدالك، بس بتوريكِ الخطوة اللي بعدها.</p>
+      <p class="muted" style="max-width:560px; margin:18px auto 0; font-size:1.05rem;">
+        اختبار قصير بيساعدك تكتشفي إيه المهارة اللي تناسب شخصيتك، من غير ولا جنيه، ومن غير ولا حاجة حرام على الطريق.
+      </p>
+      <div class="lantern-path">
+        <div class="node lit"></div><div class="seg"></div>
+        <div class="node lit"></div><div class="seg"></div>
+        <div class="node"></div><div class="seg"></div>
+        <div class="node"></div><div class="seg"></div>
+        <div class="node"></div>
+      </div>
+      <button class="btn" data-nav="quiz">ابدئي الاختبار الآن</button>
+
+      <div class="stat-row">
+        <div class="stat-chip"><b>12</b><span>مسارات مهارة مختلفة</span></div>
+        <div class="stat-chip"><b>30</b><span>سؤال يحدد شخصيتك المهنية</span></div>
+        <div class="stat-chip"><b>0 ج.م</b><span>تكلفة كل المصادر المقترحة</span></div>
+      </div>
+    </div>
+
+    <div class="pillars">
+      <div class="card">
+        <h3>آمنة من أول خطوة</h3>
+        <p>كل مهارة معاها حدودها الشرعية بوضوح، من غير ما نستخف بيها أو نضخّمها.</p>
+      </div>
+      <div class="card">
+        <h3>مصادر مجانية فعلاً</h3>
+        <p>مفيش كورس مدفوع مخفي في الآخر. كل حاجة هتوصليها تقدري تبدئي بيها من النهارده.</p>
+      </div>
+      <div class="card">
+        <h3>خطة، مش نصيحة عابرة</h3>
+        <p>بعد النتيجة، تقدري تبني خطتك خطوة خطوة وتتابعيها في صفحة "خطتي"، وهي بتتحفظ تلقائيًا.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section id="view-quiz" hidden>
+    <div class="card">
+      <div class="quiz-progress">
+        <span class="qnum" id="qnum">سؤال 1 من 20</span>
+        <div class="bar"><span id="qbar" style="width:7%"></span></div>
+      </div>
+      <div id="quiz-body"></div>
+      <div class="quiz-nav">
+        <button class="btn ghost small" id="qBack">السؤال اللي فات</button>
+        <button class="btn small" id="qSkip">تخطي هذا السؤال</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section id="view-results" hidden>
+    <div class="card" id="results-summary"></div>
+    <div class="card" style="margin-top:20px;">
+      <div class="track-tabs" id="track-tabs"></div>
+      <div id="track-detail"></div>
+    </div>
+  </section>
+
+  <!-- CONFIRMATION TEST -->
+  <section id="view-confirm" hidden>
+    <div class="card" id="confirm-body"></div>
+  </section>
+
+  <!-- ENGLISH TEST -->
+  <section id="view-english" hidden>
+    <div class="card" id="english-body"></div>
+  </section>
+
+  <!-- LIBRARY -->
+  <section id="view-library" hidden>
+    <span class="eyebrow">المكتبة</span>
+    <h2 style="margin-top:0;">مصادر إضافية مش لازم تنتظري نتيجة الاختبار عشانها</h2>
+    <div class="lib-tabs" id="lib-tabs"></div>
+    <div id="lib-body"></div>
+  </section>
+
+  <!-- ADHKAR -->
+  <section id="view-adhkar" hidden>
+    <span class="eyebrow">أذكار وأدعية</span>
+    <h2 style="margin-top:0;">لسانك رطب بذكر الله وانتِ ماشية في طريقك</h2>
+    <p class="muted" style="margin-top:-8px;">مختارات موجزة، مش بديل عن حصن المسلم الكامل — الهدف إنها تكون معاكِ في اللحظات اللي مرتبطة برحلتك دي بالذات.</p>
+    <div class="lib-tabs" id="adhkar-tabs"></div>
+    <div id="adhkar-body"></div>
+  </section>
+
+  <!-- PLAN -->
+  <section id="view-plan" hidden>
+    <span class="eyebrow">خطتي</span>
+    <h2 style="margin-top:0;">المهارات اللي اخترتِ إنك تبدئي فيها</h2>
+    <div id="plan-body"></div>
+  </section>
+
+</main>
+
+<div class="toast" id="toast"></div>
+
+<div class="salawat-overlay" id="salawatOverlay">
+  <div class="salawat-card">
+    <span class="eyebrow">وقفة صغيرة</span>
+    <p style="margin:0;">صلّي على النبي ﷺ</p>
+    <blockquote id="salawatText"></blockquote>
+    <button class="btn small" id="salawatCloseBtn">تمام، صليت 🤍</button>
+  </div>
+</div>
+
+<footer>
+  مش مطلوب منك تبقي موظفة مثالية، ولا بنت مثالية، ولا تحفظي القرآن في أسرع وقت.
+  إحنا بنبني حياة، مش بنجري في سباق.
+  <p style="margin-top:14px; font-size:0.85rem;">محتاجة مساعدة في أي حاجة؟ تواصلي معايا على لينكدإن: <a href="https://www.linkedin.com/in/naira-ayman-36548020b" target="_blank" rel="noopener" style="color:var(--accent-soft); font-weight:700;">Naira Ayman</a> — وإن شاء الله هقدر أساعدك.</p>
+</footer>
+
+<script>
+/* ---------------------------------------------------------
+   DATA: SKILL TRACKS
+--------------------------------------------------------- */
+const TRACKS = {
+  writing: {
+    title: "الكتابة والمحتوى",
+    tag: "بتحبي إنك توصلي فكرة بكلام واضح",
+    feedback: "يظهر إن عندك حس لغوي، وبتحبي إنك توصلي فكرة معقدة في كلام بسيط وواضح. دي مهارة أساسها الصبر على الصياغة والمراجعة، مش بس الموهبة.",
+    basics: [
+      "الفرق بين الكتابة العادية وكتابة المحتوى (اللي هدفها تخلي القارئ ياخد فعل معين)",
+      "أساسيات القواعد والإملاء بالعربي، والـ Grammar الأساسي لو هتكتبي بالإنجليزي",
+      "بناء الفقرة: فكرة واحدة، بداية واضحة، وخاتمة تربط بالي قبلها",
+      "الكتابة لمنصات مختلفة: بوست سوشيال ميديا مختلف عن مقال مدونة مختلف عن وصف منتج",
+      "أساسيات الـ SEO (إزاي جوجل بيفهم المقال ويرفعه في النتائج)",
+      "بناء صوت كتابي ثابت (Tone of Voice) يميزك عن أي كاتبة تانية",
+      "التحرير الذاتي: إزاي تراجعي نصك وتشيلي الحشو قبل ما تسلّميه",
+      "أساسيات كتابة الـ Bio والسيرة الذاتية للعملاء نفسك"
+    ],
+    platforms: [
+      {label:"منصة إدراك — مساق كتابة المحتوى الرقمي", url:"https://www.edraak.org", d:"مساق عربي منظم بشهادة حضور مجانية"},
+      {label:"منصة رواق — مساقات في اللغة العربية والكتابة", url:"https://www.rwaq.org", d:"مساقات أكاديمية مجانية بالكامل"}
+    ],
+    youtube: [
+      {label:"i7traf", url:"https://www.youtube.com/@i7traf", d:"قناة عربية متخصصة في كتابة المحتوى، فيها كورسين كاملين مجانًا: كتابة المحتوى للسوشيال ميديا والإعلانات، وكورس السيو وكتابة المقالات"},
+      {label:"Abdulaziz Mansour — عبدالعزيز منصور", url:"https://www.youtube.com/results?search_query=Abdulaziz+Mansour+%D9%83%D8%AA%D8%A7%D8%A8%D8%A9+%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%88%D9%89", d:"محتوى عربي عن كتابة المحتوى التسويقي من الأساسيات للمتقدم"},
+      {label:"سهل مهدي", url:"https://www.youtube.com/@SahlMahdi", d:"يغطي كتابة الإعلانات والمحتوى التسويقي جنبًا إلى جنب مع التسويق الرقمي"}
+    ],
+    boundaries: [
+      "الابتعاد عن كتابة محتوى ترويجي لأي حاجة محرّمة صراحة (ربا، قمار، خمور، محتوى فيه تحريض على الرذيلة)",
+      "الأمانة في النقل: متكتبيش معلومة مش متأكدة منها على إنها حقيقة",
+      "عدم السرقة الأدبية (سرقة كلام كاتب تاني ونسبه لنفسك)",
+      "لو استخدمتِ AI في الكتابة، لازم تراجعيه وتتأكدي منه، مش تسلّميه زي ما هو على إنه شغلك"
+    ],
+    timeline: "من شهرين لـ4 شهور عشان تحسي إنك متمكنة من الأساسيات، ومن 6 لـ12 شهر عشان تبني بورتفوليو كويس يفتح لك شغل حقيقي.",
+    job: "منصات فريلانس عربية زي مستقل وخمسات، ومنصات عالمية زي Upwork، وكمان جروبات الفيسبوك المتخصصة في التسويق والمحتوى.",
+    firstStep: { text: "افتحي فيديو أول درس في كورس كتابة المحتوى من قناة i7traf دلوقتي، وابدئي بيه قبل أي حاجة تانية.", url: "https://www.youtube.com/@i7traf", linkLabel: "افتحي القناة وابدئي أول فيديو" },
+    salary: { freelance: "كاتبة محتوى عربي مبتدئة على مستقل/خمسات: غالبًا بين 100–500 جنيه للمقال الواحد (800–1500 كلمة) في البداية، وترتفع مع تراكم التقييمات لحد 300–1500$ شهريًا لكاتبة متمكنة بعد سنة تقريبًا.", local: "وظيفة كاتبة محتوى مبتدئة بدوام كامل في مصر: غالبًا من 4,000 لـ7,000 جنيه شهريًا حسب الشركة." },
+    planSteps: [
+      "ذاكري أساسيات القواعد والإملاء (أسبوعين)",
+      "اكتبي 5 بوستات تدريبية لمنتج وهمي",
+      "خدي كورس كتابة المحتوى من قناة i7traf",
+      "اعملي بورتفوليو بسيط فيه 3-5 نماذج",
+      "افتحي حساب على مستقل أو خمسات وقدّمي على أول مشروع"
+    ]
+  },
+  research: {
+    title: "البحث والتحليل",
+    tag: "بتحبي تتأكدي من المعلومة قبل ما تصدقيها",
+    feedback: "بتحبي التأكد من صحة المعلومة قبل ما تستخدميها أو تصدقيها، ودي بالظبط القاعدة اللي أي شغل بحثي كويس مبني عليها.",
+    basics: [
+      "إزاي تفرّقي بين مصدر موثوق ومصدر مش موثوق",
+      "أساسيات البحث الأكاديمي والبحث على الإنترنت (Boolean search, keywords)",
+      "مقارنة المعلومة بين أكتر من مصدر قبل ما تاخديها كحقيقة",
+      "تلخيص المعلومات في تقرير منظم وواضح",
+      "استخدام أدوات AI في البحث كنقطة بداية، مش كمصدر نهائي",
+      "أساسيات تنظيم المراجع والاقتباس بشكل سليم",
+      "قراءة سريعة وفعالة (Skimming & Scanning) لمصادر كتير في وقت قصير"
+    ],
+    platforms: [
+      {label:"منصة رواق — مساق مهارات البحث العلمي والتفكير النقدي", url:"https://www.rwaq.org", d:"مساق أكاديمي عربي منظم ومجاني بالكامل، بمحاضرين من جامعات عربية"},
+      {label:"منصة إدراك", url:"https://www.edraak.org", d:"مساقات عامة في مهارات البحث والتفكير النقدي"},
+      {label:"دليل التحقق من المعلومات — شبكة الصحفيين الدوليين (IJNet)", url:"https://ijnet.org/ar/story/%D8%AF%D9%84%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D9%81%D9%8A-%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%B2%D8%A7%D8%A6%D9%81%D8%A9", d:"دليل عربي مجاني بيعلمك إزاي تتأكدي إن معلومة أو صورة أو فيديو حقيقي قبل ما تستخدميه في أي شغل بحثي"},
+      {label:"أدوات جوجل للتحقق من صحة الأخبار — شبكة الصحفيين الدوليين (IJNet)", url:"https://ijnet.org/ar/story/%D8%A3%D8%AF%D9%88%D8%A7%D8%AA-%D8%AC%D9%88%D8%AC%D9%84-%D9%84%D9%84%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D9%86-%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%81%D9%8A-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D9%82%D8%B9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9", d:"شرح عملي مجاني لأدوات بحث عكسي عن الصور والتحقق من مصدر أي معلومة، مفيد جدًا لأي حد شغال في تدقيق المحتوى"}
+    ],
+    youtube: [
+      {label:"Google Search Education", url:"https://www.google.com/intl/ar/insidesearch/searcheducation/", d:"دورة رسمية مجانية من جوجل نفسها لإتقان البحث المتقدم، تنفع مع أي لغة تبحثي بيها"}
+    ],
+    boundaries: [
+      "عدم استخدام مهارة البحث في نشر شائعات أو معلومات مضللة",
+      "الابتعاد عن البحث لصالح مشاريع مبنية على الحرام (قمار، ربا، محتوى غير لائق)",
+      "الأمانة في نسبة المعلومة لمصدرها"
+    ],
+    timeline: "من شهرين لـ4 شهور عشان تتقني أساسيات البحث والتلخيص بشكل احترافي.",
+    job: "شغل كـ Research Assistant عن بُعد، أو دعم لكتّاب المحتوى ومنشئي الكورسات، غالبًا عن طريق منصات الفريلانس.",
+    firstStep: { text: "افتحي كورس Google Search Education وابدئي أول درس فيه دلوقتي — مجاني ومباشر.", url: "https://www.google.com/intl/ar/insidesearch/searcheducation/", linkLabel: "ابدئي كورس جوجل للبحث المتقدم" },
+    salary: { freelance: "شغل بحثي/تلخيص كمساعدة عن بُعد على منصات الفريلانس: غالبًا 50–300$ شهريًا في البداية كعمل جزئي، وترتفع مع الخبرة والتخصص في مجال معين.", local: "وظيفة Research Assistant مبتدئة في مصر (لو وجدت محليًا): غالبًا من 4,000 لـ8,000 جنيه شهريًا." },
+    planSteps: [
+      "اتعلمي الفرق بين المصادر الموثوقة وغير الموثوقة",
+      "درّبي نفسك على تلخيص 3 مقالات في نقاط",
+      "اعملي تقرير بحثي بسيط عن موضوع تختاريه",
+      "قدّمي نفسك كـ Research Assistant على منصة فريلانس"
+    ]
+  },
+  data: {
+    title: "Excel وتحليل البيانات",
+    tag: "مرتاحة مع الأرقام والجداول المنظمة",
+    feedback: "مرتاحة مع الأرقام والتنظيم، وبتلاقي في الجدول المرتب راحة مش إرهاق. دي قاعدة قوية جدًا لمجال تحليل البيانات.",
+    basics: [
+      "أساسيات Excel: الصيغ، الـ Formulas، الفرز والفلترة",
+      "Pivot Tables لتلخيص بيانات كبيرة في نظرة واحدة",
+      "أساسيات تنظيف البيانات (Data Cleaning) قبل أي تحليل",
+      "عمل رسومات بيانية (Charts) توصل الفكرة بصريًا",
+      "أساسيات التفكير التحليلي: إيه السؤال اللي البيانات دي بتجاوب عليه؟",
+      "مقدمة في Google Sheets للتعاون على نفس الملف مع فريق",
+      "مقدمة بسيطة عن Power Query لو حابة تتوسعي أكتر من Excel التقليدي"
+    ],
+    platforms: [
+      {label:"منصة مهارة تك — كورس إكسل وتحليل بيانات كامل بالعربي وشهادة حضور", url:"https://maharatech.gov.eg", d:"مبادرة مصرية حكومية مجانية بالكامل"}
+    ],
+    youtube: [
+      {label:"Excellawy", url:"https://www.youtube.com/@Excellawy", d:"قناة عربية متخصصة في الإكسل تحديدًا، بقوائم منظمة لكل المستويات"},
+      {label:"ثائر السوسي — Excel Light", url:"https://www.youtube.com/results?search_query=%D8%AB%D8%A7%D8%A6%D8%B1+%D8%A7%D9%84%D8%B3%D9%88%D8%B3%D9%8A+Excel+Light", d:"دروس تناسب كل المستويات: معادلات، تقارير، تنسيق شرطي"},
+      {label:"Mohamed Al Assaal — محمد العسال", url:"https://www.youtube.com/results?search_query=Mohamed+Al+Assaal+Excel", d:"شرح أساسيات الإكسل من الصفر خطوة بخطوة"},
+      {label:"Excel Online — اكسل أونلاين", url:"https://www.youtube.com/results?search_query=Excel+Online+%D8%A7%D9%83%D8%B3%D9%84+%D8%A3%D9%88%D9%86%D9%84%D8%A7%D9%8A%D9%86", d:"دورة اتعلم الإكسل من الصفر للمبتدئين بالعربي"}
+    ],
+    boundaries: [
+      "الحرص إن البيانات اللي بتشتغلي عليها مش لصالح نشاط محرّم (شركات ربا، قمار، خمور، نوادي ليلية)",
+      "الأمانة في عرض الأرقام من غير تلاعب يضلل صاحب القرار"
+    ],
+    timeline: "من شهرين لـ3 شهور للأساسيات، ومن 4 لـ6 شهور عشان تبقي جاهزة لشغل مبتدئ في تحليل البيانات أو دعم إداري.",
+    job: "شغل Virtual Assistant متخصص في البيانات، أو Junior Data Entry / Analyst عن بُعد، غالبًا يبدأ من مستقل أو LinkedIn.",
+    firstStep: { text: "افتحي قناة Excellawy دلوقتي وابدئي بأول فيديو في قائمة تشغيل الصيغ الأساسية.", url: "https://www.youtube.com/@Excellawy", linkLabel: "ابدئي أول فيديو إكسل دلوقتي" },
+    salary: { freelance: "إدخال بيانات (Data Entry) عن بُعد للمبتدئات: من أضعف المجالات في الأجر لكن أسهلها دخولًا — غالبًا 50–150$ شهريًا كعمل جزئي في البداية. تحليل بيانات بسيط بـ Excel/Pivot Tables يرفع الأجر تدريجيًا مع الخبرة.", local: "وظيفة Data Entry أو مساعدة إدارية مبتدئة في مصر: غالبًا من 3,500 لـ6,000 جنيه شهريًا." },
+    planSteps: [
+      "اتقني الصيغ الأساسية في Excel (SUM, IF, VLOOKUP) من قناة Excellawy",
+      "اتعلمي Pivot Tables على بيانات تجريبية",
+      "نظّفي جدول بيانات فيه أخطاء متعمدة كتدريب",
+      "اعملي تقرير بصور ورسومات من بيانات وهمية",
+      "قدّمي على أول شغلانة بسيطة في تنظيم بيانات"
+    ]
+  },
+  marketing: {
+    title: "التسويق",
+    tag: "بتحبي تقنعي حد بحاجة بطريقة ذكية",
+    feedback: "بتحبي التحدي في إقناع حد بحاجة، وعندك حس بتفهمي بيه إيه اللي بيشد انتباه الناس. ده جوهر مهارة التسويق.",
+    basics: [
+      "فهم الجمهور المستهدف (Customer Research) قبل أي حملة",
+      "أساسيات استراتيجية المحتوى (Content Strategy)",
+      "الفرق بين التسويق والإعلان",
+      "مقاييس بسيطة لتقييم نجاح أي حملة",
+      "أساسيات السوشيال ميديا ماركتنج",
+      "أساسيات الإيميل ماركتنج والتواصل المباشر مع العميل",
+      "فهم رحلة العميل (Customer Journey) من أول ما يعرف المنتج لحد الشراء"
+    ],
+    platforms: [
+      {label:"HubSpot Academy — شهادات مجانية معتمدة في التسويق (بالإنجليزي، مفيدة لو مستواك كويس)", url:"https://academy.hubspot.com", d:"شهادات دولية مجانية 100% يمكن إضافتها للسيرة الذاتية"}
+    ],
+    youtube: [
+      {label:"سهل مهدي", url:"https://www.youtube.com/@SahlMahdi", d:"من أشهر القنوات العربية المتخصصة في التسويق الرقمي والتجارة الإلكترونية للمبتدئين"},
+      {label:"Marketer Aziz", url:"https://www.youtube.com/results?search_query=Marketer+Aziz", d:"محاضرات عربية في التسويق الرقمي والجرافيكس التسويقي"}
+    ],
+    boundaries: [
+      "عدم الترويج لمنتجات أو خدمات محرّمة (ربا، قمار، خمور، أزياء غير محتشمة، تطبيقات تعارف)",
+      "الأمانة: لا إعلانات كاذبة، لا Fake Reviews، لا مبالغة مضلِّلة",
+      "الابتعاد عن أساليب الإلحاح والتلاعب النفسي بالمشتري"
+    ],
+    timeline: "من 3 لـ5 شهور عشان تبني أساس كويس وتقدري تديري حملة بسيطة بثقة.",
+    job: "Social Media Manager أو Marketing Assistant عن بُعد لمشاريع صغيرة ومتاجر أونلاين، غالبًا يبدأ من صفحات صديقات أو معارف قبل الفريلانس.",
+    firstStep: { text: "افتحي قناة سهل مهدي دلوقتي وابدئي بأول فيديو في قائمة تشغيل التسويق الرقمي للمبتدئين.", url: "https://www.youtube.com/@SahlMahdi", linkLabel: "ابدئي أول فيديو تسويق دلوقتي" },
+    salary: { freelance: "إدارة صفحة سوشيال ميديا لعميل صغير بعقد شهري: غالبًا 150–500$ شهريًا للعميل الواحد في البداية، وترتفع مع كل عميل إضافي أو مع تراكم نتائج ملموسة.", local: "وظيفة Marketing/Social Media Assistant مبتدئة في مصر: غالبًا من 4,500 لـ8,000 جنيه شهريًا." },
+    planSteps: [
+      "شوفي قوائم تشغيل قناة سهل مهدي عن أساسيات التسويق الرقمي",
+      "اعملي خطة محتوى شهر كامل لمنتج وهمي",
+      "درّبي نفسك على كتابة إعلان قصير مقنع",
+      "ابدئي تديري صفحة حقيقية (بتاعتك أو بتاعة حد تعرفيه) لمدة شهر"
+    ]
+  },
+  design: {
+    title: "التصميم الجرافيكي",
+    tag: "عينك بتلاحظ تفاصيل التصميم",
+    feedback: "عينك بتلاحظ تفاصيل التصميم اللي كتير من الناس بتعديها من غير ما تاخد بالها. دي أول علامة على حس بصري قوي تقدري تبنيه.",
+    basics: [
+      "أساسيات التصميم: التوازن، المسافات، الألوان، الخطوط",
+      "Typography: إزاي تختاري خط يناسب الرسالة",
+      "Composition: ترتيب العناصر في المساحة",
+      "أساسيات الهوية البصرية (Branding)",
+      "التعامل مع أدوات زي Canva وFigma",
+      "أساسيات تصميم البوستات لمنصات مختلفة (مقاسات، نسب، قابلية القراءة)"
+    ],
+    platforms: [
+      {label:"منصة مهارة تك — كورس تصميم جرافيك مجاني بالعربي وشهادة حضور", url:"https://maharatech.gov.eg", d:"مبادرة مصرية حكومية، من الصفر للاحتراف"}
+    ],
+    youtube: [
+      {label:"عمرو عطاالله", url:"https://www.youtube.com/@AmrAtallah", d:"من أشهر القنوات العربية اللي بدأ منها مصممون كتير رحلتهم؛ فوتوشوب وإليستريتور من الصفر"},
+      {label:"محمد خيال", url:"https://www.youtube.com/results?search_query=%D9%85%D8%AD%D9%85%D8%AF+%D8%AE%D9%8A%D8%A7%D9%84+%D8%AC%D8%B1%D8%A7%D9%81%D9%8A%D9%83+%D8%AF%D9%8A%D8%B2%D8%A7%D9%8A%D9%86", d:"دروس عملية في إن ديزاين وفوتوشوب وإليستريتور"},
+      {label:"NassmatGFX", url:"https://www.youtube.com/results?search_query=NassmatGFX", d:"دروس تصميم شعارات وتصميم بفوتوشوب وإليستريتور للمبتدئين"},
+      {label:"Yousif TUT", url:"https://www.youtube.com/results?search_query=Yousif+TUT+%D9%81%D9%88%D8%AA%D9%88%D8%B4%D9%88%D8%A8", d:"تأثيرات وتعديل صور بفوتوشوب بالعربي"}
+    ],
+    boundaries: [
+      "تجنّب تصميم أي محتوى فيه صور نساء أو محتوى غير محتشم",
+      "الابتعاد عن تصميم مواد ترويجية لمنتجات محرّمة",
+      "دي اعتبارات عامة وفيها نقط عليها خلاف بين أهل العلم — راجعي شيخ موثوق بالنسبة لحالتك الخاصة"
+    ],
+    timeline: "من 3 لـ6 شهور للأساسيات وإتقان الأدوات، ومن 6 لـ10 شهور لبناء بورتفوليو يقدر يجيب عملاء حقيقيين.",
+    job: "تصميم بوستات سوشيال ميديا للمتاجر الصغيرة، أو Freelance Graphic Designer عن طريق مستقل وUpwork وInstagram نفسه كواجهة عرض.",
+    firstStep: { text: "افتحي قناة عمرو عطاالله دلوقتي وابدئي أول درس فوتوشوب أو إليستريتور من الصفر.", url: "https://www.youtube.com/@AmrAtallah", linkLabel: "ابدئي أول درس تصميم دلوقتي" },
+    salary: { freelance: "تصميم جرافيك مبتدئ (لوجو، بوستات سوشيال ميديا) على مستقل/خمسات: غالبًا 10–30$ للتصميم الواحد في البداية، وترتفع لـ100–500$ للمشروع (هوية بصرية كاملة مثلاً) مع بناء بورتفوليو قوي وتقييمات.", local: "وظيفة مصممة جرافيك مبتدئة بدوام كامل في مصر: غالبًا من 4,000 لـ7,000 جنيه شهريًا." },
+    planSteps: [
+      "خدي كورس كانفا أو فوتوشوب من قناة عمرو عطاالله من الصفر",
+      "صمّمي 10 بوستات تدريبية لعلامة تجارية وهمية",
+      "ابدئي بناء هوية بصرية بسيطة (ألوان وخطوط ثابتة)",
+      "اعملي بورتفوليو على Instagram أو Behance",
+      "قدّمي على أول شغلانة تصميم بسيطة"
+    ]
+  },
+  translation: {
+    title: "الترجمة",
+    tag: "بتحسي إن كل لغة ليها روح مختلفة",
+    feedback: "بتحسي بالفروق الدقيقة بين اللغات، ومش بس بتنقلي كلمة بكلمة — بتحاولي توصلي المعنى والإحساس. دي أهم صفة في المترجم الكويس.",
+    basics: [
+      "الفرق بين الترجمة الحرفية والترجمة بالمعنى (Localization)",
+      "أساسيات الترجمة العامة (General) قبل التخصص",
+      "التخصصات المطلوبة في السوق: ترجمة تجارية، تقنية، تسويقية، أدبية",
+      "استخدام أدوات مساعدة زي القواميس المتخصصة وأدوات الـ CAT tools",
+      "أساسيات المراجعة اللغوية (Proofreading) بعد الترجمة",
+      "بناء قاموس مصطلحات شخصي في مجال تتخصصي فيه"
+    ],
+    platforms: [
+      {label:"منصة رواق — مساقات في الترجمة واللغويات", url:"https://www.rwaq.org", d:"مساقات أكاديمية منظمة ومجانية بالكامل"},
+      {label:"ProZ.com", url:"https://www.proz.com", d:"أكبر مجتمع مترجمين مستقلين في العالم، فيه منتدى ومصطلحات مجانية وفرص شغل"},
+      {label:"OmegaT", url:"https://omegat.org", d:"أداة CAT tool مجانية بالكامل مفتوحة المصدر، بديل للأدوات المدفوعة"}
+    ],
+    youtube: [],
+    boundaries: [
+      "رفض ترجمة محتوى محرّم صراحة (روايات فيها مشاهد غير لائقة، مواد ترويجية للربا أو القمار)",
+      "الأمانة الكاملة في نقل المعنى من غير تحريف يغيّر المقصود",
+      "الحفاظ على سرية أي مستندات خاصة بالعميل"
+    ],
+    timeline: "من 3 لـ6 شهور عشان تبني أساس قوي في زوج لغوي واحد، ومن 6 لـ12 شهر لبناء سمعة تجيب عملاء بشكل مستمر.",
+    job: "منصات فريلانس عامة زي مستقل وUpwork وFreelancer.com، وكمان مكاتب الترجمة الصغيرة اللي بتوظف عن بُعد بالساعة أو بالمشروع.",
+    firstStep: { text: "افتحي منصة ProZ.com دلوقتي وابدئي تصفحي قسم المصطلحات والمنتدى للتعرف على السوق قبل أول ترجمة تجريبية.", url: "https://www.proz.com", linkLabel: "افتحي ProZ.com دلوقتي" },
+    salary: { freelance: "ترجمة عربي-إنجليزي عامة للمبتدئات: غالبًا 3–8$ لكل 1000 كلمة في البداية على مستقل/خمسات، وترتفع لـ15–40$ لكل 1000 كلمة في التخصصات (قانونية، طبية، تقنية) مع الخبرة.", local: "وظيفة مترجمة مبتدئة بدوام كامل في مصر: غالبًا من 4,000 لـ7,000 جنيه شهريًا." },
+    planSteps: [
+      "حددي زوج اللغات والتخصص اللي هتبدئي فيه",
+      "ترجمي 3 نصوص قصيرة كتدريب وراجعيهم كويس",
+      "نزّلي وجربي أداة OmegaT المجانية",
+      "اعملي بورتفوليو صغير فيه نماذج ترجمة",
+      "قدّمي على أول مشروع ترجمة بسيط على منصة فريلانس"
+    ]
+  },
+  va: {
+    title: "المساعدة الافتراضية وخدمة العملاء",
+    tag: "بتحبي تنظمي وترتبي وتردي بسرعة وود",
+    feedback: "عندك ميل للتنظيم، وطريقتك في الرد على الناس هادية ومرتبة. ده أساس شغل المساعدة الافتراضية وخدمة العملاء عن بُعد.",
+    basics: [
+      "أساسيات إدارة الوقت والمهام (To-do lists, تقويم، تذكيرات)",
+      "أساسيات الرد على العملاء بأسلوب مهني وودود",
+      "التعامل مع أدوات زي Google Calendar وTrello وNotion",
+      "أساسيات كتابة الإيميلات الرسمية",
+      "التعامل مع شكاوى العملاء بهدوء واحترافية",
+      "أساسيات إدارة حسابات السوشيال ميديا الأساسية (رد على تعليقات ورسائل)"
+    ],
+    platforms: [
+      {label:"Google Workspace Learning Center", url:"https://support.google.com/a/users/", d:"دليل مجاني رسمي لاستخدام Calendar وDrive وGmail باحترافية"},
+      {label:"HubSpot Academy — شهادة مجانية في خدمة العملاء", url:"https://academy.hubspot.com/courses/customer-service", d:"شهادة دولية مجانية تقدري تحطيها في سيرتك الذاتية"}
+    ],
+    youtube: [],
+    boundaries: [
+      "الابتعاد عن العمل لصالح أنشطة محرّمة (مواقع تعارف، مقامرة، شركات ربوية)",
+      "الحفاظ على حدود التواصل المهني، حتى لو كان العميل رجل، والالتزام بالوضوح والاحترافية في كل رسالة",
+      "الأمانة في تسجيل ساعات العمل الفعلية والمهام المنجزة"
+    ],
+    timeline: "من شهر لـ3 شهور تقريبًا عشان تبدئي، وده من أسرع المسارات اللي تقدري تدخلي بيها سوق العمل عن بُعد.",
+    job: "شغل Virtual Assistant أو Customer Support عن بُعد لشركات صغيرة ومتاجر أونلاين، غالبًا عن طريق مستقل أو جروبات فيسبوك متخصصة أو LinkedIn.",
+    firstStep: { text: "افتحي دليل Google Workspace الرسمي دلوقتي وابدئي بجزء Calendar، أول أداة هتحتاجيها فعليًا في أي شغلانة VA.", url: "https://support.google.com/a/users/", linkLabel: "افتحي دليل Google دلوقتي" },
+    salary: { freelance: "مساعدة افتراضية (VA) بدوام جزئي عن بُعد: غالبًا 3–8$ في الساعة للمبتدئات، وترتفع لـ8–15$ في الساعة مع الخبرة والتخصص (إدارة تقويم، رد على عملاء بالإنجليزي).", local: "وظيفة Customer Service/VA بدوام كامل في مصر (شركات الـ Outsourcing): غالبًا من 6,000 لـ12,000 جنيه شهريًا، وترتفع أكتر للي بتتكلم لغة زي الهولندي أو الألماني." },
+    planSteps: [
+      "اتعلمي أساسيات Google Calendar وTrello من دليل Google الرسمي",
+      "درّبي نفسك على الرد على 5 رسائل عميل وهمية بأسلوب مهني",
+      "خدي شهادة HubSpot المجانية في خدمة العملاء",
+      "اعملي سيرة ذاتية مختصرة تركز على مهارات التنظيم والتواصل",
+      "قدّمي على أول شغلانة Virtual Assistant بدوام جزئي"
+    ]
+  },
+  tutoring: {
+    title: "التدريس والشرح عن بُعد",
+    tag: "بتحبي توصلي معلومة لحد تاني وتشوفيه فهم",
+    feedback: "بتستمتعي وأنتِ بتشرحي لحد حاجة صعبة وتشوفيها بقت واضحة قدامه. دي موهبة أساسها الصبر والقدرة على تبسيط الأفكار.",
+    basics: [
+      "أساسيات تبسيط المعلومة لمستويات مختلفة من الفهم",
+      "التخطيط لدرس أو جلسة شرح بشكل منظم (بداية، شرح، تلخيص)",
+      "أساسيات استخدام أدوات الشرح عن بُعد (Zoom, Google Meet, السبورة الرقمية)",
+      "التعامل مع أسئلة الطلاب وتشجيعهم من غير إحراج",
+      "أساسيات تصميم مواد تعليمية بسيطة (شرائح، ملخصات)"
+    ],
+    platforms: [
+      {label:"منصة رواق — مساقات عن طرق التدريس وأساليب الشرح", url:"https://www.rwaq.org", d:"مساقات أكاديمية منظمة ومجانية بالكامل"},
+      {label:"Google for Education — مركز تدريب المعلمين المجاني", url:"https://teachercenter.withgoogle.com", d:"دورات مجانية رسمية عن التدريس عن بُعد واستخدام Google Meet وClassroom"},
+      {label:"منصة إدراك — مساقات في التعليم وطرق التدريس", url:"https://www.edraak.org", d:"شرح عملي بالعربية من أساتذة متخصصين"}
+    ],
+    youtube: [],
+    boundaries: [
+      "الحرص على حدود شرعية واضحة لو الطالب شاب أو رجل (استخدام كاميرا محتشمة أو تسجيل صوتي بس حسب الحاجة)",
+      "الأمانة في تقييم مستوى الطالب من غير مبالغة أو تحبيط",
+      "الابتعاد عن تدريس مواد أو مناهج تحتوي على مخالفات شرعية واضحة"
+    ],
+    timeline: "من شهرين لـ4 شهور عشان تجهزي مادة أو مجال تدريسك، وتقدري تبدئي بجلسات تجريبية مجانية قبل ما تسعّري شغلك.",
+    job: "منصات تدريس عن بُعد عربية وعالمية، أو مجموعات دعم دراسي على فيسبوك وتيليجرام، أو حتى تدريس أطفال الجيران والمعارف كبداية.",
+    firstStep: { text: "افتحي مركز تدريب المعلمين المجاني من Google for Education دلوقتي وابدئي أول دورة فيه عن التدريس عن بُعد.", url: "https://teachercenter.withgoogle.com", linkLabel: "ابدئي دورة Google للمعلمين دلوقتي" },
+    salary: { freelance: "تدريس/شرح عن بُعد للمبتدئات: غالبًا 3–8$ في الساعة في البداية (خصوصًا مواد مدرسية أو دعم لغوي)، وترتفع لـ10–20$ في الساعة مع بناء سمعة وتخصص واضح.", local: "دروس خصوصية محلية في مصر: تتفاوت جدًا حسب المادة والمرحلة، لكن غالبًا من 100–300 جنيه للحصة الواحدة." },
+    planSteps: [
+      "حددي المادة أو المهارة اللي هتدرّسيها",
+      "جهّزي خطة درس تجريبي واحد كامل",
+      "جربي تشرحي الدرس لصديقة أو فرد من العيلة وخدي فيدباك",
+      "اعملي صفحة أو بوست بسيط يعرّف بخدمتك التعليمية",
+      "قدّمي أول جلسة تجريبية مجانية أو بسعر رمزي"
+    ]
+  },
+  quran: {
+    title: "تحفيظ وتعليم القرآن والعربية للأعاجم",
+    tag: "بتحبي إنك توصلي القرآن والعربية لناس بيبدأوا من الصفر",
+    feedback: "بتحبي إنك تنقلي حب القرآن واللغة العربية لناس مش بتتكلمها أصلاً، ودي رسالة قبل ما تكون مهنة. المجال ده بيحتاج إتقان فعلي للمادة العلمية، وصبر كبير مع طالب بيبدأ من الصفر تمامًا، وقدرة على التبسيط بلغة تانية غير العربية أحيانًا.",
+    basics: [
+      "إتقان التجويد بشكل عملي وصحيح قبل ما تبدئي تعلّميه لحد تاني",
+      "كتاب نور البيان: منهج تدريجي لتعليم الحروف والحركات للمبتدئين تمامًا",
+      "كتاب العربية بين يديك: منهج تدريجي لتعليم اللغة العربية لغير الناطقين بيها",
+      "أساسيات المواد الإسلامية (Islamic Studies) المطلوبة عادة في تدريس الأعاجم",
+      "التدريس باللغة اللي هتشتغلي بيها (عربي أو إنجليزي) حسب جمهورك المستهدف",
+      "أساسيات استخدام Zoom والتسجيل الصوتي في جلسات التدريس عن بُعد"
+    ],
+    platforms: [
+      {label:"مجموعة تجويد (بالعربي)", url:"https://t.me/+2U_7_X7KMkI0YzE0", d:"مواد ومصادر لتعلّم وتعليم التجويد"},
+      {label:"مجموعة تجويد (بالإنجليزي)", url:"https://t.me/+cwsAIQ04JpcwODY0", d:"لو هتدرّسي التجويد لطلاب بالإنجليزي"},
+      {label:"مجموعة نور البيان (بالعربي)", url:"https://t.me/+REFrFjKBjr05MDM8", d:"مواد منهج نور البيان لتعليم الحروف والحركات"},
+      {label:"مجموعة نور البيان (بالإنجليزي)", url:"https://t.me/+Pxb0LbyoghViZGM0", d:"نفس المنهج لو هتدرّسي بالإنجليزي"},
+      {label:"مجموعة العربية بين يديك (بالعربي)", url:"https://t.me/+0X55XPniMvpiNDE0", d:"مواد تعليم اللغة العربية لغير الناطقين بيها"},
+      {label:"مجموعة العربية بين يديك (بالإنجليزي)", url:"https://t.me/+kzyH0nOOlSkwZDFk", d:"لو هتدرّسي المنهج ده بالإنجليزي"},
+      {label:"مجموعة الإسلاميك", url:"https://t.me/+cCSxDwhKQAwwYjRk", d:"مواد المنهج الإسلامي المطلوبة في تدريس الأعاجم"}
+    ],
+    youtube: [],
+    boundaries: [
+      "الأمانة في نقل الأحكام الشرعية والتجويدية زي ما اتعلمتيها بالضبط، من غير اجتهاد شخصي في نقطة مش متأكدة منها — ولو اتلخبطتِ في حكم معين، ارجعي لمصدر موثوق أو معلم متمكن قبل ما تعلّميه لحد تاني",
+      "الحرص على حدود شرعية واضحة لو الطالب شاب أو رجل (كاميرا محتشمة أو الاكتفاء بالصوت حسب الحاجة)",
+      "الصدق في وصف خبرتك: لو مقدمتيش دروس فعلية بأجر بعد، وصفي اللي عملتيه بأنك 'شرحتِ' الدروس دي كتدريب، مش إنك 'اشتغلتِ' فيها فعلاً — الفرق مهم في التعامل مع أي جهة توظيف"
+    ],
+    timeline: "من 3 لـ6 شهور تقريبًا عشان تتقني الأساسيات في المواد الأربعة (تجويد، نور البيان، العربية بين يديك، إسلاميك) وتبني تسجيلات شرح تقدري تعرضيها كخبرة عملية.",
+    job: "منصات ومراكز تدريس قرآن وعربية عن بُعد للأعاجم، ومجموعات تليجرام متخصصة بتنشر فرص تدريس بشكل مستمر. المسار ده مبني على خطوات عملية جربها فعلاً متخصصون في المجال، مش مجرد نظري.",
+    firstStep: { text: "افتحي مجموعة نور البيان دلوقتي وابدئي بأول باب في الكتاب، وسجلي لنفسك شرح تجريبي بصوتك على نفس الباب.", url: "https://t.me/+REFrFjKBjr05MDM8", linkLabel: "افتحي مجموعة نور البيان دلوقتي" },
+    salary: { freelance: "تدريس قرآن وعربية للأعاجم عن بُعد: إعلانات التوظيف الفعلية بتتراوح غالبًا بين 2–3$ في الساعة للمعلمات المبتدئات في مراكز التدريس الجماعي، وترتفع لـ8–25$ في الساعة في مراكز أو مع طلاب مباشرين حسب الخبرة والإجازات العلمية المعتمدة.", local: "دوام كامل في أكاديمية تحفيظ عن بُعد بعد اكتساب خبرة: غالبًا من 400 لـ800$ شهريًا حسب الأكاديمية ومستوى الخبرة." },
+    planSteps: [
+      "اختاري مادة تبدئي بيها (مثلاً: باب السكون من نور البيان) وذاكريها كويس من الكتاب",
+      "اسمعي شرح الدرس على يوتيوب بنفس اللغة اللي هتدرّسي بيها",
+      "افتحي Zoom، شاركي الكتاب على الشاشة، وسجلي نفسك وانتِ بتشرحي الدرس وكأن قدامك طالب فعلي",
+      "راجعي التسجيل واكتبي في ورقة كل كلمة اتلخبطتِ فيها أو نقطة ضعف في الشرح",
+      "ذاكري الكلمات والجمل اللي وقعت منك، وكرري نفس الخطوات مع باقي المواد",
+      "احتفظي بأفضل التسجيلات كبورتفوليو تقدري تبعتيه لأي جهة توظيف كدليل عملي على خبرتك"
+    ]
+  },
+  sewing: {
+    title: "الخياطة والتفصيل",
+    tag: "بتحبي شغل إيدك وإنك تشوفي حاجة اتعملت بإيدك من الصفر",
+    feedback: "بتحبي المهارات اليدوية اللي بتشوفي نتيجتها قدامك بالعين، والخياطة من أقدم وأثبت المهارات اللي ممكن تبدأي بيها مشروع من البيت من غير رأس مال كبير في الأول.",
+    basics: [
+      "التعرف على أدوات الخياطة الأساسية (ماكينة، مقص قماش، متر، دبابيس) واستخدامها الصحيح",
+      "أخذ المقاسات بشكل صحيح ودقيق (أهم خطوة قبل أي قصة)",
+      "أساسيات عمل الباترون (الباتيرون) للموديلات البسيطة قبل التعقيد",
+      "الغرز الأساسية بالماكينة والتريكو باليد",
+      "تفصيل قطع بسيطة الأول (تنورة، بلوزة) قبل الفساتين والموديلات المعقدة",
+      "أساسيات التشطيبات (السوستة، الحياكة، الكبك) اللي بتفرق في شكل القطعة النهائي",
+      "التعامل مع أنواع أقمشة مختلفة (قطن، شيفون، جينز) لأن كل نوع بيحتاج طريقة تعامل مختلفة"
+    ],
+    platforms: [
+      {label:"منصة يوتيوب — قوائم تشغيل مجانية منظمة", url:"https://www.youtube.com", d:"أغلب تعليم الخياطة الجيد مجاني ومباشر على يوتيوب، مفيش حاجة تستنى كورس مدفوع عشانها"}
+    ],
+    youtube: [
+      {label:"لبنى الخولي — لتعليم التفصيل والخياطة", url:"https://www.youtube.com/results?search_query=%D9%84%D8%A8%D9%86%D9%89+%D8%A7%D9%84%D8%AE%D9%88%D9%84%D9%8A+%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85+%D8%A7%D9%84%D8%AA%D9%81%D8%B5%D9%8A%D9%84+%D9%88%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D8%B7%D8%A9", d:"قناة مصرية بتقدم الخياطة كمشروع عملي بسيط بدون تكاليف كبيرة، بشرح واضح بالعامية المصرية يناسب المبتدئات تمامًا"},
+      {label:"مريومة — لتعليم الخياطة والتفصيل وإعادة التدوير", url:"https://www.youtube.com/results?search_query=%D9%85%D8%B1%D9%8A%D9%88%D9%85%D8%A9+%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85+%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D8%B7%D8%A9+%D9%88%D8%A7%D9%84%D8%AA%D9%81%D8%B5%D9%8A%D9%84", d:"قناة بتضيف فكرة إعادة تدوير القماش القديم لقطع جديدة، مفيدة لو حابة تبدئي برأس مال أقل من الصفر"}
+    ],
+    boundaries: [
+      "الحرص على إن التصميمات اللي بتفصليها أو بتشتغلي عليها محتشمة ومناسبة للضوابط الشرعية، حتى لو العميلة طلبت غير كده",
+      "الأمانة في المواعيد والمقاسات مع العميلة، ولو حصل تأخير بلغيها بدري بدل ما تستخبي",
+      "توضيح السعر والتفاصيل (نوع القماش، عدد التعديلات المسموح بيها) قبل البدء عشان تتجنبي أي خلاف بعدين"
+    ],
+    timeline: "من 3 لـ6 شهور عشان تتقني الأساسيات وتقدري تفصلي قطع بسيطة باحتراف، ومن 8 لـ12 شهر عشان توصلي لمستوى تقدري تاخدي بيه طلبات فساتين وموديلات أعقد.",
+    job: "شغل مباشر من البيت (تفصيل حسب الطلب لجيران وعائلة ومعارف)، أو عرض الشغل على صفحات فيسبوك وإنستجرام محلية، وممكن لاحقًا فتح صفحة أو محل صغير لو المشروع كبر.",
+    firstStep: { text: "افتحي قناة لبنى الخولي لتعليم التفصيل والخياطة دلوقتي، وابدئي بأول درس في أخذ المقاسات — دي نقطة البداية الصح قبل أي قصة.", url: "https://www.youtube.com/results?search_query=%D9%84%D8%A8%D9%86%D9%89+%D8%A7%D9%84%D8%AE%D9%88%D9%84%D9%8A+%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85+%D8%A7%D9%84%D8%AA%D9%81%D8%B5%D9%8A%D9%84+%D9%88%D8%A7%D9%84%D8%AE%D9%8A%D8%A7%D8%B7%D8%A9", linkLabel: "ابدئي بدرس أخذ المقاسات" },
+    salary: { freelance: "خياطة مبتدئة تشتغل من البيت بطلبات فردية: غالبًا 50–200 جنيه للقطعة البسيطة (تنورة/بلوزة)، وترتفع لـ300–1000+ جنيه للفستان حسب التعقيد وسمعة الخياطة.", local: "شغل في ورشة أو أتيليه خياطة بمصر كمبتدئة: غالبًا من 3,000 لـ6,000 جنيه شهريًا، وترتفع مع الخبرة والتخصص." },
+    planSteps: [
+      "اشتري أو جهزي أدوات الخياطة الأساسية (مقص، متر، إبر، ماكينة لو متاحة)",
+      "اتعلمي أخذ المقاسات بشكل صحيح وسجليها لنفسك ولصديقة كتمرين",
+      "خدي أول 5 دروس من قناة لبنى الخولي لتعليم التفصيل والخياطة عن الباترون الأساسي",
+      "فصّلي قطعة بسيطة (تنورة أو بلوزة) بنفسك من البداية للنهاية",
+      "صوري شغلك بجودة كويسة واعرضيه على صفحة شخصية أو لمعارفك كبداية"
+    ]
+  },
+  cooking: {
+    title: "الطبخ الاحترافي والحلويات",
+    tag: "بتحبي تجربي وصفات جديدة وتشوفي البهجة على وش اللي بياكل شغلك",
+    feedback: "بتحبي الطبخ مش بس كواجب يومي، لكن كمهارة بتحبي تتقنيها وتجربي فيها. المجال ده من أسهل المجالات إنك تبدئي فيه من البيت برأس مال بسيط، وبيتحول لمصدر دخل حقيقي لو التزمتِ بالجودة والثبات.",
+    basics: [
+      "أساسيات السلامة الغذائية والنظافة في التعامل مع الأكل (مهم جدًا لو هتبيعي)",
+      "إتقان 3-5 وصفات أساسية بإحكام تام قبل التوسع (مش عشرين وصفة نص نص)",
+      "حساب تكلفة الوصفة بدقة (مكونات + وقت + غاز/كهرباء) عشان تسعّري صح",
+      "أساسيات التغليف والتقديم (الشكل بيفرق في قرار الشراء زي الطعم بالظبط)",
+      "التعامل مع طلبات خاصة (حساسية، نباتي، سكر) لأنها بتوسع قاعدة عملائك",
+      "أساسيات التسويق البسيط للأكل (صور، وصف شهي، عرض واضح للسعر والمكونات)"
+    ],
+    platforms: [
+      {label:"منصة يوتيوب — قوائم تشغيل مجانية منظمة", url:"https://www.youtube.com", d:"أغلب تعليم الطبخ والحلويات الجيد مجاني ومباشر على يوتيوب"}
+    ],
+    youtube: [
+      {label:"سنة أولى مطبخ", url:"https://www.youtube.com/results?search_query=%D8%B3%D9%86%D8%A9+%D8%A3%D9%88%D9%84%D9%89+%D9%85%D8%B7%D8%A8%D8%AE", d:"قناة مصرية بأكثر من مليون مشترك، وصفات مصرية وعالمية سهلة وقصيرة ومناسبة جدًا لمن بتبدأ من الصفر"},
+      {label:"أسرار المطبخ مع سمر", url:"https://www.youtube.com/results?search_query=%D8%A3%D8%B3%D8%B1%D8%A7%D8%B1+%D8%A7%D9%84%D9%85%D8%B7%D8%A8%D8%AE+%D9%85%D8%B9+%D8%B3%D9%85%D8%B1", d:"من أكبر قنوات الطبخ المصرية بملايين المشتركين، وصفات بيتية بسيطة بمكونات اقتصادية"},
+      {label:"سارة عبد السلام — سارة في المطبخ", url:"https://www.youtube.com/results?search_query=%D8%B3%D8%A7%D8%B1%D8%A9+%D9%81%D9%8A+%D8%A7%D9%84%D9%85%D8%B7%D8%A8%D8%AE", d:"قناة معروفة بوصفات بسيطة ومكونات اقتصادية ونتيجة مضمونة"},
+      {label:"هبة أبو الخير", url:"https://www.youtube.com/results?search_query=%D9%87%D8%A8%D8%A9+%D8%A3%D8%A8%D9%88+%D8%A7%D9%84%D8%AE%D9%8A%D8%B1", d:"شرح مبسط وواضح، مناسب جدًا للمبتدئات في الحلويات والمعجنات"}
+    ],
+    boundaries: [
+      "الالتزام بالنظافة والسلامة الغذائية الكاملة، خصوصًا لو هتبيعي للناس — أي إهمال هنا بيأثر على صحة الناس مباشرة",
+      "الوضوح التام في المكونات المستخدمة (خصوصًا لو فيها مكسبات طعم أو مواد حافظة) عشان العميل ياخد قراره وهو عارف",
+      "تجنّب الوعود المبالغ فيها عن فوائد صحية للأكل من غير أساس علمي حقيقي"
+    ],
+    timeline: "من شهرين لـ4 شهور عشان تتقني عدد وصفات ثابتة بجودة عالية، ومن 6 لـ12 شهر عشان تبني قاعدة عملاء واسم معروف في محيطك.",
+    job: "بيع مباشر لمعارف وجيران، عرض المنتجات على صفحة فيسبوك/إنستجرام شخصية، أو التسجيل في تطبيقات توصيل أكل منزلي محلية لو متاحة في منطقتك.",
+    firstStep: { text: "اختاري وصفة واحدة بس تحبيها، واتفرجي على شرحها في قناة سنة أولى مطبخ وجربيها النهاردة قبل أي حاجة تانية.", url: "https://www.youtube.com/results?search_query=%D8%B3%D9%86%D8%A9+%D8%A3%D9%88%D9%84%D9%89+%D9%85%D8%B7%D8%A8%D8%AE", linkLabel: "افتحي قناة سنة أولى مطبخ وابدئي" },
+    salary: { freelance: "بيع أكل/حلويات منزلي كمشروع صغير: بيختلف جدًا حسب المنتج والمنطقة، لكن غالبًا هامش الربح الصافي بيتراوح بين 30–50% من سعر البيع بعد خصم تكلفة المكونات.", local: "شغل مساعدة شيف أو في مطبخ احترافي بمصر كمبتدئة: غالبًا من 3,500 لـ6,000 جنيه شهريًا، وترتفع مع التخصص (حلواني، شيف معجنات)." },
+    planSteps: [
+      "اختاري 3 وصفات تحبيها وجربيها في البيت لحد ما تظبطيها 100%",
+      "احسبي تكلفة كل وصفة بالظبط (مكونات + وقت) وحطي سعر بيع منطقي",
+      "صوري المنتج النهائي بصورة واضحة وجذابة بضوء طبيعي",
+      "اعرضي المنتج على صفحتك الشخصية أو لمعارفك القريبين كبداية",
+      "اجمعي فيدباك من أول 5 عملاء وطوّري بناءً عليه"
+    ]
+  },
+  programming: {
+    title: "البرمجة وتطوير البرمجيات",
+    tag: "بتحبي حل المشاكل بمنطق واضح وبتستمتعي وانتِ بتشوفي حاجة اشتغلت زي ما خططتيلها",
+    feedback: "بتحبي التفكير المنطقي المتسلسل، وبتستمتعي بلحظة إن الكود اشتغل بعد ما كان فيه مشكلة. المجال ده بيحتاج صبر أكتر من أي مجال تاني في البداية، لكنه من أعلى المجالات دخلًا على المدى المتوسط والطويل. والبرمجة مش تخصص واحد — هي مظلة كبيرة فيها كذا مجال مختلف تمامًا عن بعضه في طريقة التفكير وسوق الشغل، وأهم قرار هتاخديه بعد الأساسيات مش 'هل أكمل ولا لأ' لكن 'أنهي مجال جواها يناسبني'.",
+    specializations: [
+      {
+        name: "تطوير الواجهات الأمامية (Front-End Web)",
+        desc: "بتبني الجزء اللي المستخدم بيشوفه ويتعامل معاه في المتصفح مباشرة: التصميم، الألوان، الأزرار، وتفاعل الصفحة معاه لحظة بلحظة.",
+        tools: "HTML، CSS، JavaScript، ثم مكتبة زي React بعد التمكن من الأساسيات",
+        forWho: "مناسب لو بتحبي الجانب البصري والتصميم زي ما بتحبي المنطق، وحابة تشوفي نتيجة شغلك بعينك فورًا",
+        note: "أسهل التخصصات دخولًا وأكتر طلب في سوق الفريلانس العربي للمبتدئات تحديدًا"
+      },
+      {
+        name: "تطوير الخلفية (Back-End Web)",
+        desc: "بتبني الجزء اللي المستخدم مش بيشوفه: قواعد البيانات، منطق التطبيق، وإزاي المعلومات بتتخزن وتتحرك بين السيرفر والمستخدم.",
+        tools: "Python (Django/Flask) أو Node.js أو PHP، مع قواعد بيانات زي MySQL أو MongoDB",
+        forWho: "مناسب لو بتحبي المنطق والتنظيم أكتر من الشكل البصري، وبتستمتعي بحل مشاكل 'إزاي النظام هيشتغل' مش 'هيبان إزاي'",
+        note: "منحنى تعلم أصعب شوية من الواجهات الأمامية في البداية، لكن غالبًا أعلى في الأجر مع الخبرة"
+      },
+      {
+        name: "تطوير تطبيقات الموبايل",
+        desc: "بتبني تطبيقات لأجهزة الأندرويد والآيفون، سواء تطبيق مستقل لكل نظام أو تطبيق واحد يشتغل على الاتنين.",
+        tools: "Flutter (Dart) أو React Native للتطبيقات اللي تشتغل على أندرويد وآيفون بكود واحد، أو Kotlin للأندرويد تحديدًا",
+        forWho: "مناسب لو حابة مجال بيه طلب متزايد ومش مشبع زي الويب، وعندك صبر على تعلم أدوات ومفاهيم إضافية فوق الأساسيات",
+        note: "غالبًا محتاجة أساس برمجي عام كويس الأول قبل ما تدخلي فيه مباشرة"
+      },
+      {
+        name: "تحليل البيانات وعلم البيانات (Data Analysis / Data Science)",
+        desc: "بتاخدي بيانات خام (أرقام، جداول، استبيانات) وتحوّليها لمعلومة مفيدة ورسوم بيانية تساعد في قرار حقيقي — مجال قريب جدًا من خلفيتك في علم الاجتماع والتعامل مع بيانات بحثية.",
+        tools: "Python (مكتبات زي pandas وmatplotlib) أو Excel المتقدم وSQL كبداية، وأدوات تصور بيانات زي Power BI",
+        forWho: "مناسب جدًا لو عندك خلفية بحثية أو إحصائية (زي دراستك في السوسيولوجيا)، وبتحبي استخلاص الأنماط من الأرقام أكتر من بناء واجهات",
+        note: "من أقرب التخصصات لخلفيتك الأكاديمية، ومنحنى الدخول فيه أسهل نسبيًا لو عندك أساس بحثي بالفعل"
+      },
+      {
+        name: "البرمجة العامة والأتمتة (Python / Automation)",
+        desc: "استخدام البرمجة لأتمتة مهام متكررة (زي تنظيم ملفات، سحب بيانات من الإنترنت، أو ربط أدوات ببعض) من غير ما تكوني متخصصة في ويب أو موبايل أو بيانات بالتحديد.",
+        tools: "Python بشكل أساسي، مع مكتبات حسب المهمة (automation scripts، web scraping بسيط)",
+        forWho: "مناسب كنقطة بداية عامة لو لسه مش متأكدة أنهي تخصص هيناسبك، لأن بايثون بيفتحلك الباب لأي تخصص تاني بعدين",
+        note: "أفضل نقطة بداية محايدة لو حاسة إنك محتاجة تجربي قبل ما تلتزمي بتخصص واحد"
+      }
+    ],
+    basics: [
+      "التفكير المنطقي وحل المشكلات (Problem Solving) قبل حفظ أي لغة برمجة معينة — ده الأساس المشترك بين كل التخصصات",
+      "اختيار نقطة بداية واحدة وعدم التشتت: HTML/CSS/JS لو حابة تطوير مواقع، أو Python لو حابة تحليل بيانات أو برمجة عامة أسهل في البداية",
+      "أساسيات JavaScript أو Python لإضافة منطق وتفاعل فعلي (مش بس صفحة ثابتة)",
+      "استخدام أدوات أساسية زي Git وGitHub لحفظ نسخ من شغلك ومتابعة تعديلاتك",
+      "بناء 2-3 مشاريع بسيطة بنفسك (صفحة شخصية، برنامج حاسبة، تحليل بيانات بسيط) قبل التقديم على أي شغل",
+      "بعد الأساس، تحديد تخصص واحد تتعمقي فيه من التخصصات الموضحة تحت (ويب أمامي / ويب خلفي / موبايل / بيانات / أتمتة) بدل ما تفضلي متشتتة بين الكل"
+    ],
+    platforms: [
+      {label:"freeCodeCamp", url:"https://www.freecodecamp.org", d:"منصة عالمية مجانية بالكامل فيها مسارات كاملة من الصفر للاحتراف (ويب، بايثون، تحليل بيانات) مع شهادات مجانية"},
+      {label:"MDN Web Docs", url:"https://developer.mozilla.org/ar/", d:"مرجع رسمي مجاني بالكامل لتطوير الويب (HTML, CSS, JavaScript) بدون أي كورسات مدفوعة أو اشتراكات"}
+    ],
+    youtube: [
+      {label:"Elzero Web School", url:"https://www.youtube.com/@ElzeroWebSchool", d:"قناة مصرية لصاحبها المبرمج أسامة الزيرو، من أعرق وأشهر قنوات تعليم تطوير الويب بالعربي بمتابعين بالملايين، كورسات كاملة ومجانية في HTML وCSS وJavaScript ومكتبات حديثة"},
+      {label:"Codezilla — إسلام محفوظ", url:"https://www.youtube.com/results?search_query=Codezilla+%D8%A5%D8%B3%D9%84%D8%A7%D9%85+%D9%85%D8%AD%D9%81%D9%88%D8%B8", d:"قناة لمبرمج مصري (عمل سابقًا في Udacity)، تركز على بايثون والبرمجة العامة وأساسيات الخوارزميات، مناسبة لو حابة تتوسعي بره الويب"},
+      {label:"AMIT Learning", url:"https://www.youtube.com/@AmitlearningEgypt", d:"مركز تدريب هندسي مصري (القاهرة) متخصص في البرمجة والأنظمة المدمجة وتطوير الموبايل، بمحتوى منظم ومهني"}
+    ],
+    boundaries: [
+      "الابتعاد عن بناء مواقع أو تطبيقات لأنشطة محرّمة صراحة (قمار، ربا، محتوى غير لائق)",
+      "الأمانة في وصف مستواك الفعلي للعميل، ومتوعديش بمشروع مستواه أعلى من قدرتك الحالية",
+      "احترام خصوصية بيانات المستخدمين لو الموقع أو التطبيق بياخد معلومات شخصية من حد"
+    ],
+    timeline: "من 4 لـ6 شهور عشان تتقني الأساسيات (منطق برمجي + لغة واحدة) وتبني أول مشروع كامل بنفسك، ومن 8 لـ12 شهر عشان تختاري تخصص وتبني بورتفوليو يفتح لك أول شغل حقيقي.",
+    job: "منصات فريلانس عربية زي مستقل وخمسات لمشاريع صغيرة، ومنصات عالمية زي Upwork، وشغل عن بُعد بدوام جزئي أو كامل في شركات تقنية صغيرة بعد بناء بورتفوليو قوي في التخصص اللي اخترتيه (ويب، موبايل، أو بيانات).",
+    firstStep: { text: "افتحي قناة Elzero Web School دلوقتي وابدئي أول درس في كورس HTML — دي نقطة البداية الصح لو حابة تبدئي بتطوير المواقع تحديدًا.", url: "https://www.youtube.com/@ElzeroWebSchool", linkLabel: "ابدئي كورس HTML من Elzero" },
+    salary: { freelance: "مبرمجة مبتدئة على مستقل/خمسات: غالبًا 500–2000 جنيه للمشروع الصغير في البداية، وترتفع لـ300–1000$ شهريًا مع بناء بورتفوليو وخبرة حقيقية.", local: "وظيفة مبرمجة مبتدئة (Junior) بدوام كامل في مصر: غالبًا من 6,000 لـ12,000 جنيه شهريًا حسب الشركة والتخصص والتقنيات المطلوبة." },
+    planSteps: [
+      "جربي درس أو اتنين من HTML (ويب) ودرس أو اتنين من بايثون (برمجة عامة)، وشوفي أنهي منهم حاسة إنه أقرب لطريقة تفكيرك",
+      "بناءً على اختيارك، خدي كورس أساسي كامل: HTML/CSS/JS من Elzero لو اخترتي الويب، أو بايثون من Codezilla لو اخترتي البرمجة العامة",
+      "ابني مشروع بسيط بيوضح اللي اتعلمتيه (صفحة شخصية أو برنامج صغير)",
+      "اتعلمي أساسيات Git وارفعي مشروعك على GitHub",
+      "ابني 2-3 مشاريع صغيرة تانية وحطيهم في بورتفوليو واضح",
+      "افتحي حساب على مستقل أو خمسات وقدّمي على أول مشروع صغير"
+    ]
+  }
+};
+
+const TRACK_ORDER = ["writing","research","data","marketing","design","translation","va","tutoring","quran","sewing","cooking","programming"];
+/* sewing & cooking are excluded from the quiz results/ranking on request — kept in TRACKS/library data only, never shown as a quiz outcome */
+const RESULT_TRACKS = TRACK_ORDER.filter(k => k !== "sewing" && k !== "cooking");
+
+
+/* ---------------------------------------------------------
+   DATA: QUIZ QUESTIONS
+   Each option carries points toward one or more tracks.
+--------------------------------------------------------- */
+const QUESTIONS = [
+  { cat:"مواقف يومية", q:"صحبتك بتحاول تعرّف بمنتجها الجديد لناس متعرفهوش، وطلبت رأيك: تبدأ بإيه؟", options:[
+    {t:"تدور على أقرب كلمة أو تعبير يوصل الإحساس بتاعه بدقة", s:{translation:3}},
+    {t:"تشرحلهم بصبر وبساطة الفايدة اللي هيحسوا بيها", s:{tutoring:3}},
+    {t:"ترتب جدول زمني واضح لمواعيد النشر والمتابعة", s:{va:3}},
+    {t:"تدور على الزاوية اللي هتخلي الناس تتوقف وتلاحظه", s:{marketing:3}}
+  ]},
+  { cat:"مواقف يومية", q:"لقيتِ نفسك في نص نقاش بين صحابك، كل واحدة عندها رأي مختلف. بتساهمي إزاي عادةً؟", options:[
+    {t:"بحاول ألاقي حل وسط منطقي يجمع الآراء بترتيب", s:{va:3}},
+    {t:"بسأل عن مصدر كل رأي قبل ما أحكم عليه", s:{research:3}},
+    {t:"بلاحظ إمتى الكلام بيبقى مقنع وإمتى لأ", s:{programming:3}},
+    {t:"بحاول أفهم كل واحدة بتقصد إيه بالظبط من كلامها", s:{translation:3}}
+  ]},
+  { cat:"مواقف يومية", q:"حد صغير في العيلة سألك سؤال محرج شوية عن حاجة دينية، وانتِ مش متأكدة تمامًا من الإجابة. بتعملي إيه؟", options:[
+    {t:"بقوله هدور على إجابة دقيقة وأرجعله بيها بدل ما أخمن", s:{quran:3}},
+    {t:"بحاول أجاوبه بطريقة بسيطة تناسب سنه من غير تعقيد", s:{tutoring:3}},
+    {t:"بسأله هو فاهم منها إيه هو الأول", s:{data:3}},
+    {t:"بحوّل الموضوع لحد أكبر يجاوبه بدل مني", s:{va:3}}
+  ]},
+  { cat:"مواقف يومية", q:"شوفتِ إعلان أو بوستر وحسيتيه غريب شوية، بس مش قادرة تحددي المشكلة بالظبط. أول حاجة بتلاحظيها؟", options:[
+    {t:"الألوان والمسافات، فيه حاجة مش متناسقة بصريًا", s:{design:3}},
+    {t:"الكلام نفسه مش مقنع بما فيه الكفاية", s:{marketing:3}},
+    {t:"الفكرة مش واضحة، محتاجة صياغة أوضح", s:{writing:3}},
+    {t:"حاسة إن في كلمة تانية كانت تودّي نفس الإحساس أحسن من اللي اتقالت", s:{translation:3}}
+  ]},
+  { cat:"مواقف يومية", q:"معاكِ يوم فيه عدة مهام صغيرة (رسايل، مواعيد، ملفات)، وكل مهمة بتاخد وقت مختلف. بتبدأي إزاي؟", options:[
+    {t:"برتب أولوياتي في ليستة وأمشي عليها بنظام", s:{va:3}},
+    {t:"بنظم الملفات في جدول واضح الأول", s:{data:3}},
+    {t:"بفكر في أسرع طريقة أوتوماتيك تخلص جزء منها", s:{programming:3}},
+    {t:"براجع كل حاجة كويس قبل ما أبعتها لحد", s:{research:3}}
+  ]},
+  { cat:"مواقف يومية", q:"سمعتِ شخصين بيتكلموا بلغتين مختلفتين وحاولتي تفهمي الموضوع من غير ما حد يترجملك. حصل معاكِ إيه؟", options:[
+    {t:"استنتجت المعنى العام من نبرة الصوت والسياق", s:{translation:3}},
+    {t:"دورتِ بعدين على معنى الكلمات اللي مفهمتيهاش", s:{research:3}},
+    {t:"حاولتِ تتخيلي إزاي كانت هتتقال بلغتك لو انتِ اللي بتحكيها", s:{writing:3}},
+    {t:"حبيتي تتأكدي من كل كلمة زي ما اتقالت بالظبط من غير ما تفوتك حاجة", s:{quran:3}}
+  ]},
+  { cat:"مواقف يومية", q:"معاكِ ورقة فيها أرقام (مصاريف أو درجات) وفيها حاجة مش متسقة. بتعملي إيه؟", options:[
+    {t:"بقارن رقم برقم لحد ما ألاقي فين بالظبط الاختلاف", s:{data:3}},
+    {t:"بفكر في خطوات منطقية أوصل بيها لمصدر الخطأ بسرعة", s:{programming:3}},
+    {t:"بسأل اللي كتبها يوضحلي هو قصد إيه", s:{va:3}},
+    {t:"براجع كل رقم زي ما هو من غير ما أغير فيه حاجة من عندي", s:{quran:3}}
+  ]},
+  { cat:"مواقف يومية", q:"حد قريب منك حاول يفهم حاجة كذا مرة وطلعله لسه تايه فيها. بتعملي إيه؟", options:[
+    {t:"بجرب أشرحها بطريقة مختلفة كل مرة لحد ما تظبط", s:{tutoring:3}},
+    {t:"بكتبله خطوات مرتبة يقدر يرجعلها براحته", s:{writing:3}},
+    {t:"بسأله فين بالظبط النقطة اللي بتلخبطه", s:{research:3}},
+    {t:"بحاول ألاقي تشبيه من عالمه هو يقرّبله المعنى أكتر", s:{translation:3}}
+  ]},
+  { cat:"مواقف يومية", q:"عندك فكرة أو منتج وعايزة ناس كتير يلاحظوها وسط زحمة حاجات شبهها. بتعملي إيه؟", options:[
+    {t:"بدور على الزاوية اللي بتميزها عن أي حاجة تانية", s:{marketing:3}},
+    {t:"بحسّن شكلها البصري الأول قبل أي حاجة", s:{design:3}},
+    {t:"بكتب وصف قصير يوصل الفكرة بوضوح شديد", s:{writing:3}},
+    {t:"بحدد بدقة مين بالظبط الفئة اللي المفروض تشوفها", s:{data:3}}
+  ]},
+  { cat:"مواقف يومية", q:"صحبتك جاتلك تشتكي إن مشروعها الصغير مش بيوصل لعملاء جداد. بتساعديها بإيه؟", options:[
+    {t:"بساعدها ترتب مصاريفها وأرباحها في جدول واضح الأول", s:{data:3}},
+    {t:"بديها أفكار تجيب بيها عملاء جداد", s:{marketing:3}},
+    {t:"بساعدها ترد على رسايل عملائها بشكل أسرع وأمنظم", s:{va:3}},
+    {t:"بشوف صفحتها ولو فيها حاجة بصرية محتاجة تتظبط", s:{design:3}}
+  ]},
+  { cat:"مواقف يومية", q:"سألك حد: «لو معاكِ فلوس تكفي كورس واحد بس دلوقتي، هتختاري إيه؟»، وحطلك خيارات مبنية على طبعك مش على اسم كورس. بتختاري إيه؟", options:[
+    {t:"حاجة تعلمك إزاي توصلي معنى بدقة بين لغتين", s:{translation:3}},
+    {t:"حاجة تعلمك إزاي تحلي مشكلة بخطوات منطقية", s:{programming:3}},
+    {t:"حاجة تعلمك إزاي تنظمي وقتك ومهامك باحترافية", s:{va:3}},
+    {t:"حاجة تعلمك إزاي تفهمي وتتقني علم ثابت بدقة", s:{quran:3}}
+  ]},
+  { cat:"مواقف يومية", q:"بتراجعي شغل حد تاني (نص، جدول، تصميم) قبل ما يتسلّم. إيه أكتر حاجة بتدققي فيها بطبعك؟", options:[
+    {t:"دقة نقل المعنى من غير ما يضيع حاجة من الأصل", s:{translation:3}},
+    {t:"دقة الأرقام والتفاصيل", s:{data:3}},
+    {t:"إن كل حاجة اتقالت أو اتكتبت صح من غير أخطاء في المعلومة الأساسية", s:{quran:3}},
+    {t:"شكله العام وترتيبه البصري", s:{design:3}}
+  ]},
+  { cat:"مواقف يومية", q:"لقيتِ معلومة غريبة اتنشرت بسرعة بين معارفك قبل ما حد يتأكد منها. بتعملي إيه؟", options:[
+    {t:"بدور فورًا على مصدرها الأصلي قبل ما أصدقها", s:{research:3}},
+    {t:"بفكر إزاي أوصفها بطريقة أوضح لو هحكيها لحد", s:{marketing:3}},
+    {t:"بحاول أفهم ليه الناس صدقوها بالسرعة دي", s:{tutoring:3}},
+    {t:"بسأل حد متعلم في الموضوع قبل ما أاخد موقف", s:{quran:3}}
+  ]},
+  { cat:"مواقف يومية", q:"معاكِ مهمة لازم تتعمل بنظام ثابت من غير مجال للتجربة أو التعديل الشخصي فيها. إيه إحساسك؟", options:[
+    {t:"مرتاحة، بحب الأنظمة اللي ليها خطوات واضحة أمشي عليها بدقة", s:{quran:3}},
+    {t:"بفضل لو فيه جزء بصري أو إبداعي أقدر أضيفه", s:{design:3}},
+    {t:"بحاول ألاقي طريقة أسرع أو أوتوماتيك أخلصها بيها", s:{programming:3}},
+    {t:"بنفذها بس بحس إنها محتاجة تنظيم زيادة عني", s:{va:3}}
+  ]},
+  { cat:"مواقف يومية", q:"بتشوفي مشروع ناجح لبنت تانية، إيه أكتر حاجة فيه بتلفت نظرك بطبعك؟", options:[
+    {t:"الكلام والمحتوى اللي بتكتبه بيوصل بسهولة", s:{writing:3}},
+    {t:"تنظيمها ومتابعتها الدقيقة لكل التفاصيل", s:{va:3}},
+    {t:"قدرتها على شرح فكرتها لأي حد بسهولة", s:{tutoring:3}},
+    {t:"طريقة تفكيرها المنظمة في حل أي مشكلة تقابلها", s:{programming:3}}
+  ]},
+  { cat:"مواقف يومية", q:"بتحاولي تحفظي أو تتقني حاجة محتاجة تكرار كتير قبل ما تثبت في دماغك. إيه إحساسك؟", options:[
+    {t:"بستمتع بالتكرار نفسه، كل مرة بحس إني فاهمة أعمق", s:{quran:3}},
+    {t:"بدور على طريقة تانية غير التكرار تخليني أفهم أسرع", s:{tutoring:3}},
+    {t:"بحولها لخطوات مكتوبة أرجعلها بدل ما أكررها كلام", s:{writing:3}},
+    {t:"بحاول ألاقي نمط منطقي يسهّل عليا حفظها", s:{programming:3}}
+  ]},
+  { cat:"مواقف يومية", q:"حد سألك رأيك في تصميم أو شكل حاجة، وانتِ حسيتي إنه تمام بس مش قادرة تقوليله السبب بالظبط. بتعملي إيه؟", options:[
+    {t:"بدقق في التفاصيل (الألوان، الخطوط) لحد ما ألاقي السبب", s:{design:3}},
+    {t:"بجاوبه بصدق إني مش قادرة أحدد السبب دلوقتي وهرجعله", s:{research:3}},
+    {t:"بدور على صياغة توصل بيها الإحساس مش بس المعلومة", s:{translation:3}},
+    {t:"بسأله هو عايز الشكل ده يوصل لمين بالظبط", s:{marketing:3}}
+  ]},
+  { cat:"مواقف يومية", q:"صحبتك بتحاول تشرح فكرة معقدة لحد أول مرة يسمع عنها. لو كنتِ مكانها، هتركزي على إيه؟", options:[
+    {t:"مثال بسيط قريب من حياته قبل التفاصيل المعقدة", s:{tutoring:3}},
+    {t:"ترتيب الأفكار في نص واضح يقدر يرجعله", s:{writing:3}},
+    {t:"إني أتأكد إن كل معلومة قالها دقيقة ومظبوطة", s:{research:3}},
+    {t:"ترجمة الفكرة لكلمات بسيطة يفهمها من أول مرة", s:{translation:3}}
+  ]},
+  { cat:"مواقف يومية", q:"لقيتِ صفحة أو موقع فيه معلومات كتير بس شكله متلخبط ومحتاج ترتيب. إيه أول حاجة تفكري تعمليها؟", options:[
+    {t:"أعيد صياغة الكلام يبقى أوضح وأقصر", s:{writing:3}},
+    {t:"أرجع لمصدر كل معلومة أتأكد إنها صح", s:{research:3}},
+    {t:"أعيد ترتيب الشكل والألوان يبقوا مريحين للعين", s:{design:3}},
+    {t:"أفهم إمتى الناس بتقفل الصفحة عشان أعرف المشكلة فين", s:{marketing:3}}
+  ]},
+  { cat:"مواقف يومية", q:"عندك يوم فاضي وحابة تتعلمي حاجة جديدة تناسب طبعك، مش حاجة عشوائية. هتميلي لإيه؟", options:[
+    {t:"حاجة قائمة على المنطق والقواعد الصارمة", s:{programming:3}},
+    {t:"حاجة قائمة على الشكل والجمال البصري", s:{design:3}},
+    {t:"حاجة قائمة على إقناع وتأثير في الناس", s:{marketing:3}},
+    {t:"حاجة قائمة على تنظيم وترتيب حياة أو شغل حد", s:{va:3}}
+  ]},
+  { cat:"مواقف يومية", q:"بتقري بوست أو مقال طويل، إيه اللي بيخليكِ تكمليه لآخره بطبعك؟", options:[
+    {t:"لو حسيتي إنه متكتوب بعناية وأسلوب واضح", s:{writing:3}},
+    {t:"لو فيه أرقام أو دليل حقيقي بيدعم الكلام", s:{data:3}},
+    {t:"لو بيشرحلك حاجة صعبة بطريقة مبسطة جدًا", s:{tutoring:3}},
+    {t:"لو حسيتي إنه اتراجع بدقة ومفيهوش أي معلومة غلط", s:{quran:3}}
+  ]},
+  { cat:"مواقف يومية", q:"طلب منك حد تساعديه يرتب مواعيده لأسبوع كامل، وفيه تعارض بين حاجتين. بتعملي إيه؟", options:[
+    {t:"بحسم التعارض بنفسي بناءً على الأهم وأبلغه بالقرار", s:{va:3}},
+    {t:"بحاول ألاقي حل تالت محدش فكر فيه أصلاً", s:{research:3}},
+    {t:"بحط الجدول في شكل منظم وواضح بصريًا يسهل متابعته", s:{design:3}},
+    {t:"بفكر لو فيه طريقة أوتوماتيك تنظملها من غير تدخل يدوي كل مرة", s:{programming:3}}
+  ]},
+  { cat:"مواقف يومية", q:"حد قالك حاجة بلغة تانية وانتِ فهمتي المعنى العام بس مش كل كلمة بالظبط. بتعملي إيه بعدين؟", options:[
+    {t:"بدور على معنى الكلمات اللي فاتتني وقت ما أفضى", s:{translation:3}},
+    {t:"بفتكر الموقف وأحاول أستفيد منه في مرة جاية", s:{tutoring:3}},
+    {t:"بكتب اللي فهمته في نقاط عشان ميضيعش مني", s:{writing:3}},
+    {t:"بسيبه، مش كل التفاصيل الصغيرة محتاجة متابعة", s:{marketing:3}}
+  ]},
+  { cat:"مواقف يومية", q:"بتحطي بوست على صفحتك وحسيتي إنه مبيجيبش تفاعل زي المتوقع. بتعملي إيه؟", options:[
+    {t:"بجرب صياغة أو زاوية تانية للكلام المرفق بيه", s:{marketing:3}},
+    {t:"براجع البيانات: إمتى وقت النشر اللي بيجيب تفاعل أكتر", s:{data:3}},
+    {t:"بسأل ناس رأيهم بصراحة ليه محصلش تفاعل", s:{research:3}},
+    {t:"بغير شكل الصورة أو التصميم اللي حواليه", s:{design:3}}
+  ]},
+  { cat:"مواقف يومية", q:"حد فشل يفهم نفس النقطة أكتر من مرة رغم إنك شرحتيها بوضوح من وجهة نظرك. بتفكري إيه؟", options:[
+    {t:"يمكن الطريقة اللي شرحت بيها مش الأنسب له، محتاجة أغيرها", s:{tutoring:3}},
+    {t:"يمكن الصياغة نفسها مش واضحة زي ما كنت متخيلة", s:{design:3}},
+    {t:"محتاجة أتأكد إني فاهمة الموضوع صح مية بالمية الأول", s:{quran:3}},
+    {t:"يمكن لو حولتها لأرقام أو مثال عملي هيبقى أسهل عليه", s:{data:3}}
+  ]},
+  { cat:"مواقف يومية", q:"معاكِ قرار مهم ومعاكِ وقت كافي تاخديه بهدوء. بتتحرّكي إزاي بطبعك؟", options:[
+    {t:"بقرا وبقارن خيارات كتير قبل ما أوصل لقرار نهائي", s:{research:3}},
+    {t:"بحط كل الخيارات في جدول أقارن بيه بالأرقام", s:{data:3}},
+    {t:"بسأل حد يشرحلي وجهة نظر مختلفة عن اللي أنا شايفاه", s:{tutoring:3}},
+    {t:"بفكر مين هيتأثر بالقرار ده وإزاي أوصله بشكل مناسب", s:{marketing:3}}
+  ]},
+  { cat:"مواقف يومية", q:"شوفتِ هوية بصرية (ألوان وخطوط) لمشروع صغير وحسيتيها غير متناسقة. بتلاحظي إيه أكتر؟", options:[
+    {t:"الألوان والخطوط نفسها مش متناسقة مع بعض", s:{design:3}},
+    {t:"الاسم أو الرسالة المكتوبة مش واضحة بما فيه الكفاية", s:{writing:3}},
+    {t:"مفيش نظام ثابت اتبع في بناء الهوية دي من الأساس", s:{programming:3}},
+    {t:"الفكرة العامة مش مقنعة، مش بس مسألة شكل", s:{marketing:3}}
+  ]},
+  { cat:"مواقف يومية", q:"بتساعدي صحبتك تجهز لمناسبة، وكل واحدة هتاخد مهمة. إيه المهمة اللي هتناسب طبعك أكتر؟", options:[
+    {t:"تكتبي الدعوة أو الكلام اللي هيتقال في المناسبة", s:{writing:3}},
+    {t:"ترتبي الميزانية والحسابات بدقة", s:{data:3}},
+    {t:"تترجمي كلام لضيوف بيتكلموا لغة تانية", s:{translation:3}},
+    {t:"تقولي دعاء أو كلمة مناسبة للحظة", s:{quran:3}}
+  ]},
+  { cat:"مواقف يومية", q:"قدامك مشكلة معقدة وحسيتِ إن فيه خطوات منطقية لازم تتبعيها بالترتيب. إيه إحساسك بطبعك؟", options:[
+    {t:"بستمتع فعلاً بتفكيكها لخطوات صغيرة أتبعها واحدة واحدة", s:{programming:3}},
+    {t:"بحاول أشرح المشكلة لنفسي بكلام بسيط الأول عشان أفهمها", s:{tutoring:3}},
+    {t:"بدور على حالات شبهها حصلت قبل كده كمرجع", s:{research:3}},
+    {t:"بحولها لأرقام أو جدول يوضحلي حجم المشكلة بالظبط", s:{data:3}}
+  ]},
+  { cat:"مواقف يومية", q:"لو مطلوب منك تختاري «الأثر» اللي حابة تسيبيه من شغلك في المستقبل، هتميلي لإيه؟", options:[
+    {t:"إني أوصل ثقافة أو معنى بين ناس بيتكلموا لغات مختلفة", s:{translation:3}},
+    {t:"إني أنقل علم ثابت بأمانة زي ما اتعلمته بالظبط", s:{quran:3}},
+    {t:"إني أبني حاجة تحل مشكلة عملية حقيقية للناس", s:{programming:3}},
+    {t:"إني أخلي حياة أو شغل حد تاني أسهل وأمنظم", s:{va:3}}
+  ]}
+];
+/* ---------------------------------------------------------
+   DATA: ENGLISH LEVEL TEST (comprehensive A1 -> C1, 60 MCQ)
+   No hints or level labels are shown during the test.
+--------------------------------------------------------- */
+const ENGLISH_QUESTIONS = [
+  {cat:"Grammar & Use of English", q:"I ___ a student.", options:["am","is","are","be"], correct:0, level:1},
+  {cat:"Grammar & Use of English", q:"She ___ coffee every morning.", options:["drink","drinks","drinking","drank"], correct:1, level:1},
+  {cat:"Grammar & Use of English", q:"They ___ at home yesterday.", options:["are","were","was","be"], correct:1, level:1},
+  {cat:"Grammar & Use of English", q:"Look! The baby ___.", options:["cries","cried","is crying","cry"], correct:2, level:1},
+  {cat:"Grammar & Use of English", q:"I haven't seen him ___ Monday.", options:["for","since","during","from"], correct:1, level:2},
+  {cat:"Grammar & Use of English", q:"There ___ some milk in the fridge.", options:["are","be","is","have"], correct:2, level:1},
+  {cat:"Grammar & Use of English", q:"If I have time tomorrow, I ___ you.", options:["call","called","will call","would call"], correct:2, level:2},
+  {cat:"Grammar & Use of English", q:"When I arrived, she ___ dinner.", options:["cooked","was cooking","has cooked","cooks"], correct:1, level:2},
+  {cat:"Grammar & Use of English", q:"I've never ___ to London.", options:["go","went","been","being"], correct:2, level:2},
+  {cat:"Grammar & Use of English", q:"He said that he ___ tired.", options:["is","was","has","will"], correct:1, level:2},
+  {cat:"Grammar & Use of English", q:"This is the woman ___ helped me yesterday.", options:["which","whose","who","where"], correct:2, level:2},
+  {cat:"Grammar & Use of English", q:"I wish I ___ more free time.", options:["have","had","will have","would have"], correct:1, level:3},
+  {cat:"Grammar & Use of English", q:"You ___ smoke here. It's forbidden.", options:["don't have to","shouldn't","mustn't","wouldn't"], correct:2, level:3},
+  {cat:"Grammar & Use of English", q:"By the time we arrived, the meeting ___.", options:["started","has started","had started","starts"], correct:2, level:3},
+  {cat:"Grammar & Use of English", q:"I'm not used to ___ early.", options:["wake up","waking up","woke up","have woken up"], correct:1, level:3},
+  {cat:"Grammar & Use of English", q:"If I ___ you, I would accept the offer.", options:["am","were","had been","would be"], correct:1, level:3},
+  {cat:"Grammar & Use of English", q:"She asked me where ___.", options:["do I live","did I live","I lived","I live"], correct:2, level:3},
+  {cat:"Grammar & Use of English", q:"The report needs ___.", options:["revise","to revise","revising","revised"], correct:2, level:4},
+  {cat:"Grammar & Use of English", q:"Rarely ___ such a beautiful place.", options:["I have seen","have I seen","I saw","did I have seen"], correct:1, level:4},
+  {cat:"Grammar & Use of English", q:"Had I known about the problem, I ___ you.", options:["would tell","would have told","told","had told"], correct:1, level:4},
+
+  {cat:"Vocabulary & Collocations", q:"I was very tired, so I decided to ___ a break.", options:["do","make","take","get"], correct:2, level:1},
+  {cat:"Vocabulary & Collocations", q:"She was ___ about whether to accept the job.", options:["hesitant","determined","certain","confident"], correct:0, level:2},
+  {cat:"Vocabulary & Collocations", q:"The meeting was ___ because the manager was ill.", options:["called off","called up","called in","called out"], correct:0, level:2},
+  {cat:"Vocabulary & Collocations", q:"He doesn't earn much, but he manages to ___.", options:["make ends meet","meet the ends","make the ends","make ends"], correct:0, level:3},
+  {cat:"Vocabulary & Collocations", q:"The instructions were extremely ___, so nobody knew what to do.", options:["precise","vague","accurate","explicit"], correct:1, level:2},
+  {cat:"Vocabulary & Collocations", q:"The company had to ___ several employees because of financial problems.", options:["turn down","lay off","put away","take over"], correct:1, level:3},
+  {cat:"Vocabulary & Collocations", q:"The new policy aims to ___ the effects of inflation.", options:["mitigate","provoke","undergo","obstruct"], correct:0, level:4},
+  {cat:"Vocabulary & Collocations", q:"His behavior was completely ___; nobody could predict what he would do next.", options:["consistent","deliberate","erratic","reliable"], correct:2, level:4},
+  {cat:"Vocabulary & Collocations", q:"The evidence ___ doubt on his explanation.", options:["made","cast","put","gave"], correct:1, level:3},
+  {cat:"Vocabulary & Collocations", q:"The success of the project will ___ on securing enough funding.", options:["depend","hinge","both A and B","rely on"], correct:2, level:4},
+  {cat:"Vocabulary & Collocations", q:"His argument doesn't really ___ close examination.", options:["stand up to","stand by","stand for","stand with"], correct:0, level:4},
+  {cat:"Vocabulary & Collocations", q:"The company needs to ___ its strategy.", options:["reassess","reassessment","assess again it","rethink about"], correct:0, level:3},
+  {cat:"Vocabulary & Collocations", q:"Her comments were a ___ criticism of the government's policy.", options:["subtle","fragile","discreet","obscure"], correct:0, level:4},
+  {cat:"Vocabulary & Collocations", q:"The report provides a ___ overview of the situation.", options:["comprehensive","comprehensible","comprehensive enoughly","comprehending"], correct:0, level:3},
+  {cat:"Vocabulary & Collocations", q:"The minister gave an ___ answer, avoiding a clear commitment.", options:["unequivocal","equivocal","definitive","explicit"], correct:1, level:5},
+  {cat:"Vocabulary & Collocations", q:"The proposal was rejected on the ___ that it was too expensive.", options:["reasons","grounds","foundations","causes"], correct:1, level:3},
+  {cat:"Vocabulary & Collocations", q:"The researchers were careful not to ___ conclusions from limited evidence.", options:["draw","make","take","do"], correct:0, level:3},
+  {cat:"Vocabulary & Collocations", q:"The politician's statement did little to ___ concerns about the situation.", options:["allay","provoke","intensify","generate"], correct:0, level:5},
+  {cat:"Vocabulary & Collocations", q:"The evidence is not ___ enough to prove the theory.", options:["conclusive","convenient","consecutive","comprehensive"], correct:0, level:4},
+  {cat:"Vocabulary & Collocations", q:"The findings are ___ with previous research.", options:["compatible","obedient","dependent","submissive"], correct:0, level:3},
+
+  {cat:"Reading & Inference", passage:"Sarah had considered leaving her job for several months. The salary was reasonable, but she felt there was little opportunity for professional growth. When another company offered her a position with slightly lower pay but significantly greater responsibility, she accepted it without much hesitation.", q:"Why did Sarah accept the new job?", options:["It paid considerably more.","She wanted greater career development.","Her previous employer asked her to leave.","The new job had fewer responsibilities."], correct:1, level:3},
+  {cat:"Reading & Inference", passage:"Although online education has made learning more accessible, accessibility alone does not guarantee effective learning. Students who lack self-discipline may struggle to keep up with coursework, while others may miss the interaction and immediate feedback provided by traditional classrooms.", q:"What is the main idea?", options:["Online education is always better than traditional education.","Online education has no disadvantages.","Online education offers benefits but also presents challenges.","Traditional classrooms should be replaced."], correct:2, level:3},
+  {cat:"Reading & Inference", passage:"The company initially presented the restructuring as a temporary measure. However, six months later, several departments had been permanently eliminated, and dozens of employees had been made redundant.", q:"What can we infer?", options:["The restructuring was smaller than expected.","The company's actions went beyond what was initially announced.","No employees lost their jobs.","The restructuring ended after one month."], correct:1, level:4},
+  {cat:"Reading & Inference", passage:"Many people assume that technological progress automatically improves people's quality of life. Yet technological innovation can also create new forms of dependence, inequality, and social pressure. The relationship between technology and well-being is therefore more complicated than it might initially appear.", q:"What does the writer suggest?", options:["Technology always harms society.","Technology has no effect on quality of life.","The effects of technology are not entirely positive or straightforward.","Technological progress should be stopped."], correct:2, level:4},
+  {cat:"Reading & Inference", passage:"The proposal was initially met with enthusiasm. As the details became clearer, however, concerns began to emerge about its financial feasibility. By the time the committee voted, support had fallen considerably.", q:"What happened?", options:["Support increased after the details were revealed.","The proposal was immediately rejected.","People became less supportive after considering the financial implications.","The financial concerns were completely resolved."], correct:2, level:4},
+
+  {cat:"Meaning & Nuance", q:"\u201cI wouldn't go so far as to say that he's incompetent.\u201d This means:", options:["He is definitely incompetent.","The speaker thinks he may have weaknesses but wouldn't call him incompetent.","The speaker thinks he is extremely competent.","The speaker has never met him."], correct:1, level:4},
+  {cat:"Meaning & Nuance", q:"\u201cIt's not that I don't appreciate your help; I just think we need another approach.\u201d The speaker:", options:["Is rejecting the person's help completely.","Appreciates the help but disagrees with the method.","Doesn't understand the situation.","Wants the person to leave."], correct:1, level:3},
+  {cat:"Meaning & Nuance", q:"\u201cThe plan falls short of expectations.\u201d This means:", options:["It exceeds expectations.","It meets expectations perfectly.","It doesn't reach the expected standard.","Nobody has evaluated it."], correct:2, level:3},
+  {cat:"Meaning & Nuance", q:"\u201cHe appears to have overlooked a significant detail.\u201d This suggests:", options:["He deliberately ignored it.","He probably failed to notice it.","He invented it.","He explained it perfectly."], correct:1, level:4},
+  {cat:"Meaning & Nuance", q:"\u201cThe issue is by no means resolved.\u201d This means:", options:["The issue is completely resolved.","The issue is almost resolved.","The issue is certainly not resolved.","Nobody knows what the issue is."], correct:2, level:3},
+
+  {cat:"Advanced (C1-style)", q:"Much as I ___ to help, there was nothing I could do.", options:["wanted","have wanted","would want","had wanted"], correct:0, level:5},
+  {cat:"Advanced (C1-style)", q:"It is imperative that every employee ___ the regulations.", options:["follows","followed","follow","will follow"], correct:2, level:5},
+  {cat:"Advanced (C1-style)", q:"The extent to ___ the decision was politically motivated remains unclear.", options:["what","which","that","whom"], correct:1, level:4},
+  {cat:"Advanced (C1-style)", q:"No sooner ___ the announcement than the company's shares began to fall.", options:["they made","had they made","they had made","did they make"], correct:1, level:5},
+  {cat:"Advanced (C1-style)", q:"The explanation was plausible, but there was insufficient evidence to ___ it.", options:["substantiate","constitute","formulate","consolidate"], correct:0, level:5},
+  {cat:"Advanced (C1-style)", q:"The policy may have some benefits, but these are ___ by its considerable drawbacks.", options:["outweighed","overcome","exceeded","surpassed"], correct:0, level:4},
+  {cat:"Advanced (C1-style)", q:"The CEO's comments were carefully worded to ___ any suggestion that the company was in financial trouble.", options:["dispel","disperse","discard","dismiss"], correct:0, level:5},
+  {cat:"Advanced (C1-style)", q:"The argument is not without merit, but it fails to ___ the broader implications.", options:["account for","consist of","result in","come across"], correct:0, level:4},
+  {cat:"Advanced (C1-style)", q:"Were the government ___ the proposal, several industries would be affected.", options:["to approve","approving","approved","have approved"], correct:0, level:5},
+  {cat:"Advanced (C1-style)", q:"Which sentence is the most natural and grammatically accurate?", options:["Despite of being tired, she continued to work.","Despite being tired, she continued working.","Despite she was tired, she continued working.","Despite of her tiredness, she continued to worked."], correct:1, level:3}
+];
+
+const ENGLISH_LEVELS = [
+  {
+    code:"A1", min:0, max:0.35,
+    title:"مستوى مبتدئة (A1)",
+    desc:"عندك أساس بسيط جدًا من الإنجليزي، والتركيز دلوقتي لازم يكون على المفردات والقواعد الأساسية قبل أي حاجة تانية.",
+    plan:[
+      "خصصي 20-30 دقيقة يوميًا لحفظ 10 كلمات جديدة مرتبطة بالحياة اليومية",
+      "ابدئي بقواعد الأزمنة البسيطة: Present Simple و Present Continuous",
+      "اسمعي جمل قصيرة وكرريها بصوت عالي (Shadowing) 10 دقايق يوميًا",
+      "لسه بدري على أي استخدام مهني للإنجليزي — ركزي الأول على الأساس شهرين لـ3 شهور"
+    ],
+    resources:[
+      {label:"قناة ذا أمريكان إنجلش (The American English) — إبراهيم عادل", url:"https://www.youtube.com/@TheAmericanEnglish", d:"من أشهر القنوات العربية لتعليم الإنجليزي من الصفر مجانًا بالكامل"},
+      {label:"British Council LearnEnglish", url:"https://learnenglish.britishcouncil.org", d:"تمارين مجانية رسمية للمبتدئين مقسمة بالمستوى"}
+    ]
+  },
+  {
+    code:"A2", min:0.35, max:0.55,
+    title:"مستوى أساسي (A2)",
+    desc:"قادرة تكوّني جمل بسيطة صح، لكن لسه محتاجة تثبتي القواعد وتوسّعي المفردات عشان تقدري تتكلمي بثقة.",
+    plan:[
+      "راجعي كل الأزمنة الأساسية (Present, Past, Future Simple) وطبقي عليها جمل من حياتك اليومية",
+      "وسّعي مفرداتك في مواضيع عامة: العمل، السفر، التسوق، العائلة",
+      "اتمرني على جمل قصيرة للتعريف بنفسك ووصف يومك، واتسجلي وانتي بتقوليها وسمعي نفسك",
+      "خصصي شهرين لـ3 شهور تقريبًا قبل ما تنتقلي لمستوى أعلى"
+    ],
+    resources:[
+      {label:"قناة ذا أمريكان إنجلش — سلسلة القواعد والمحادثة", url:"https://www.youtube.com/@TheAmericanEnglish", d:"دروس منظمة تبدأ من الأساسيات لحد المحادثة"},
+      {label:"BBC Learning English — 6 Minute English", url:"https://www.bbc.co.uk/learningenglish", d:"حلقات صوتية قصيرة مجانية مع نص مكتوب"}
+    ]
+  },
+  {
+    code:"B1", min:0.55, max:0.72,
+    title:"مستوى متوسط (B1)",
+    desc:"ده مستوى كويس فعلاً للتواصل اليومي والمهام الروتينية في الشغل، بس محتاجة تشتغلي على الطلاقة والثقة في الكلام السريع.",
+    plan:[
+      "اتمرني يوميًا على وصف مواقف ورأيك فيها بالإنجليزي (STAR method لو هتقدمي على مقابلات)",
+      "اعملي Shadowing لفيديوهات أو بودكاست بسيط 15 دقيقة يوميًا",
+      "وسّعي مفردات التعبير عن الرأي والاعتذار والتفاوض المهذب",
+      "سجلي صوتك وانتي بتردي على سؤال أو سيناريو، واسمعيه وصححي النطق والتنغيم"
+    ],
+    resources:[
+      {label:"قناة ذا أمريكان إنجلش — دروس المحادثة والاستماع", url:"https://www.youtube.com/@TheAmericanEnglish", d:"مناسبة لصقل مستوى متوسط قبل الانتقال لطلاقة أعلى"},
+      {label:"EF SET — اختبار إنجليزي رسمي مجاني بالكامل يديكي درجة CEFR دقيقة", url:"https://www.efset.org/ar/", d:"يفيدك تاخديه كتأكيد إضافي على نتيجة اختبارنا هنا"}
+    ]
+  },
+  {
+    code:"B2", min:0.72, max:0.88,
+    title:"مستوى فوق المتوسط (B2)",
+    desc:"مستوى قوي، تقدري تتكلمي بثقة في مواضيع متنوعة، والتركيز دلوقتي يكون على الطلاقة والدقة في التفاصيل.",
+    plan:[
+      "اتمرني على لهجات مختلفة (أمريكي، بريطاني) حسب احتياجك",
+      "اتمرني على مواقف محاكاة (Mock conversations) كاملة بالإنجليزي مع صديقة أو بنفسك مسجلة",
+      "ركزي على تعبيرات الاعتراض والتفاوض المهذب في مواقف العمل أو الدراسة",
+      "طوري مفرداتك في مجال تخصصك أو اهتمامك (تقني، مالي، تجاري، أدبي)"
+    ],
+    resources:[
+      {label:"BBC Learning English — English at Work", url:"https://www.bbc.co.uk/learningenglish/english/features/english-at-work", d:"مواقف عمل حقيقية بالإنجليزي البريطاني مجانًا"},
+      {label:"EF SET — اختبار إنجليزي رسمي مجاني يديكي درجة CEFR دقيقة", url:"https://www.efset.org/ar/", d:"مفيد تاخديه قبل مقابلات الشغل مباشرة كإثبات مستوى"}
+    ]
+  },
+  {
+    code:"C1", min:0.88, max:1.01,
+    title:"مستوى متقدم (C1)",
+    desc:"مستوى ممتاز جدًا. تقدري تتعاملي مع أي محادثة معقدة بثقة، والفرق اللي هيميزك دلوقتي هو الدقة في التفاصيل الصغيرة والنبرة الطبيعية.",
+    plan:[
+      "ركزي على تفاصيل النطق الدقيقة والتنغيم عشان تبقي طبيعية زي الناطقين الأصليين",
+      "اتمرني على مواقف صعبة ومعقدة تتطلب تفاوض أو إقناع",
+      "جهزي أمثلة قوية ومنظمة بالإنجليزي لأي موقف رسمي (مقابلة، عرض تقديمي)",
+      "فكري تاخدي شهادة رسمية زي IELTS أو TOEFL لو محتاجة إثبات مستوى مكتوب"
+    ],
+    resources:[
+      {label:"EF SET — اختبار إنجليزي رسمي مجاني بالكامل يديكي درجة CEFR دقيقة", url:"https://www.efset.org/ar/", d:"يفيدك كإثبات مستوى موثق تحطيه في سيرتك الذاتية"},
+      {label:"BBC Learning English — English at Work", url:"https://www.bbc.co.uk/learningenglish/english/features/english-at-work", d:"لصقل التفاصيل الدقيقة في المواقف المهنية"}
+    ]
+  }
+];
+
+let englishAnswers = new Array(ENGLISH_QUESTIONS.length).fill(null);
+let currentEQ = 0;
+let englishTaken = false;
+
+function englishIntroHTML(){
+  return `
+    <span class="eyebrow">اختبار الإنجليزي</span>
+    <h2 style="margin-top:0;">اختبار شامل A1 → C1 — ${ENGLISH_QUESTIONS.length} سؤال اختيار من متعدد</h2>
+    <p class="muted">اختبار طويل وشامل بيغطي القواعد والمفردات والقراءة والفهم الدقيق للمعنى، من غير أي كتابة أو محادثة — كله اختيار من متعدد. الأسئلة متنوعة الصعوبة ومش هتشوفي مستوى كل سؤال ولا أي تلميح وانتِ بتحلي، عشان النتيجة تعكس مستواك الحقيقي بدقة. مش شهادة رسمية، لكنه هيديكي صورة واقعية عن مستواك (من A1 لحد C1) وخطة عملية بعدها.</p>
+    <button class="btn" id="startEnglishBtn">ابدئي اختبار الإنجليزي</button>
+    <div class="section-block">
+      <h4>حابة نتيجة رسمية موثقة؟ اختبارات مجانية معتمدة أونلاين</h4>
+      <ul class="res">
+        <li><a href="https://www.efset.org/ar/" target="_blank" rel="noopener">EF SET</a><span class="d">اختبار رسمي مجاني بالكامل من مؤسسة EF، بيديكي درجة CEFR دقيقة (من A1 لحد C2) في حوالي 50 دقيقة، وتقدري تحطي شهادته في سيرتك الذاتية</span></li>
+        <li><a href="https://www.britishcouncil.org/english/quick-placement-test" target="_blank" rel="noopener">British Council — Quick Placement Test</a><span class="d">اختبار تحديد مستوى سريع ومجاني من المجلس الثقافي البريطاني</span></li>
+        <li><a href="https://www.cambridgeenglish.org/test-your-english/" target="_blank" rel="noopener">Cambridge English — Test Your English</a><span class="d">اختبار مجاني قصير من كامبريدج بيديكي فكرة عن مستواك مقابل مستويات كامبريدج الرسمية</span></li>
+      </ul>
+      <p class="muted" style="font-size:0.85rem;">مفيد إنك تاخدي اختبارنا هنا الأول عشان الخطة والمصادر المقترحة، وبعدين تاخدي حد من دول لو محتاجة رقم رسمي موثق.</p>
+    </div>
+  `;
+}
+
+function startEnglishQuiz(){
+  englishAnswers = new Array(ENGLISH_QUESTIONS.length).fill(null);
+  currentEQ = 0;
+  renderEnglishQuiz();
+}
+
+function renderEnglishQuiz(){
+  const item = ENGLISH_QUESTIONS[currentEQ];
+  const picked = englishAnswers[currentEQ];
+  document.getElementById("english-body").innerHTML = `
+    <div class="quiz-progress">
+      <span class="qnum">سؤال ${currentEQ+1} من ${ENGLISH_QUESTIONS.length}</span>
+      <div class="bar"><span style="width:${Math.round(((currentEQ+1)/ENGLISH_QUESTIONS.length)*100)}%"></span></div>
+    </div>
+    ${item.passage ? `<div class="passage-box">${item.passage}</div>` : ""}
+    <h3 style="margin:8px 0 0; direction:ltr; text-align:right;">${item.q}</h3>
+    <div class="options">
+      ${item.options.map((o,i)=>`<button class="opt${picked===i?' picked':''}" data-i="${i}" style="direction:ltr; text-align:right;">${o}</button>`).join("")}
+    </div>
+    <div class="quiz-nav">
+      <button class="btn ghost small" id="eqBack" style="visibility:${currentEQ===0?'hidden':'visible'}">السؤال اللي فات</button>
+      <span></span>
+    </div>
+  `;
+  document.querySelectorAll("#english-body .opt").forEach(btn=>{
+    btn.addEventListener("click", ()=>{
+      englishAnswers[currentEQ] = parseInt(btn.dataset.i,10);
+      if(currentEQ < ENGLISH_QUESTIONS.length-1){
+        currentEQ++;
+        renderEnglishQuiz();
+      } else {
+        computeEnglishResult();
+      }
+    });
+  });
+  const backBtn = document.getElementById("eqBack");
+  if(backBtn) backBtn.addEventListener("click", ()=>{
+    if(currentEQ>0){ currentEQ--; renderEnglishQuiz(); }
+  });
+}
+
+function computeEnglishResult(){
+  let totalWeight = 0, gotWeight = 0;
+  const catStats = {};
+  ENGLISH_QUESTIONS.forEach((q,i)=>{
+    totalWeight += q.level;
+    if(!catStats[q.cat]) catStats[q.cat] = {got:0, total:0};
+    catStats[q.cat].total += 1;
+    if(englishAnswers[i]===q.correct){
+      gotWeight += q.level;
+      catStats[q.cat].got += 1;
+    }
+  });
+  const score = gotWeight/totalWeight;
+  const band = ENGLISH_LEVELS.find(l=> score>=l.min && score<l.max) || ENGLISH_LEVELS[ENGLISH_LEVELS.length-1];
+  englishTaken = true;
+
+  const catLabels = {
+    "Grammar & Use of English":"القواعد",
+    "Vocabulary & Collocations":"المفردات والتعبيرات",
+    "Reading & Inference":"القراءة والاستنتاج",
+    "Meaning & Nuance":"دقة فهم المعنى",
+    "Advanced (C1-style)":"أسئلة متقدمة"
+  };
+  const catRows = Object.entries(catStats).map(([cat,st])=>{
+    const pct = Math.round((st.got/st.total)*100);
+    return `<div class="rank-row">
+      <span class="rname">${catLabels[cat]||cat}</span>
+      <div class="rbar"><span style="width:${pct}%"></span></div>
+      <span class="rpct">${st.got}/${st.total}</span>
+    </div>`;
+  }).join("");
+
+  document.getElementById("english-body").innerHTML = `
+    <span class="match-badge">نتيجتك التقريبية</span>
+    <h2 style="margin:6px 0 4px;">${band.title}</h2>
+    <p>${band.desc}</p>
+    <div class="section-block">
+      <h4>أداءك في كل قسم</h4>
+      <div class="rank-list">${catRows}</div>
+    </div>
+    <div class="section-block">
+      <h4>خطتك التالية بناءً على مستواك</h4>
+      <ul class="tick">${band.plan.map(p=>`<li>${p}</li>`).join("")}</ul>
+    </div>
+    <div class="section-block">
+      <h4>مصادر مجانية تناسب مستواك دلوقتي</h4>
+      <ul class="res">${band.resources.map(r=>`<li><a href="${r.url}" target="_blank" rel="noopener">${r.label}</a><span class="d">${r.d}</span></li>`).join("")}</ul>
+    </div>
+    <p class="muted" style="font-size:0.85rem; margin-top:16px;">النتيجة دي تقريبية بتساعدك تعرفي نقطة انطلاقك، مش شهادة رسمية معتمدة — لو محتاجة إثبات مستوى موثق، اختبار EF SET المجاني في المصادر فوق هيديكي درجة رسمية.</p>
+    <button class="btn ghost small" id="retakeEnglishBtn" style="margin-top:14px;">أعيدي الاختبار</button>
+  `;
+  document.getElementById("retakeEnglishBtn").addEventListener("click", startEnglishQuiz);
+}
+
+/* ---------------------------------------------------------
+   DATA: CONFIRMATION TESTS (per track, real diagnostic)
+--------------------------------------------------------- */
+const CONFIRM = {
+  writing: {
+    subs: {
+      content_ads:{label:"كتابة محتوى تسويقي وإعلانات", desc:"شغلك هيكون التركيز على جمل قصيرة قوية تقنع القارئ ياخد فعل معين — بوستات، إعلانات، أوصاف منتجات."},
+      articles:{label:"مقالات وتدوين طويل", desc:"شغلك هيكون بناء أفكار متسلسلة في مقالات أطول تشد القارئ من أول جملة لآخر سطر."},
+      creative:{label:"كتابة إبداعية وقصصية", desc:"شغلك هيكون توظيف الخيال والسرد — قصص، خواطر، محتوى فيه إحساس مش بس معلومة."},
+      technical:{label:"كتابة تقنية وتوثيق", desc:"شغلك هيكون شرح خطوات ومعلومات بدقة ووضوح، من غير لخبطة، زي أدلة الاستخدام والتوثيق."}
+    },
+    questions:[
+      {q:"لو مطلوب منكِ وصف منتج في سطرين يقنع حد يشتريه، إيه اللي يشغلك أكتر؟", options:[
+        {t:"اختيار كلمة تخلق إحساس فوري بالرغبة", conf:3, sub:"content_ads"},
+        {t:"الدقة في وصف المواصفات بشكل واضح", conf:2, sub:"technical"},
+        {t:"هحس إني مرتاحة أكتر لو الموضوع أطول وأعمق", conf:1, sub:"articles"}
+      ]},
+      {q:"إيه اللي بيخليكِ تكملي مقال طويل لآخره؟", options:[
+        {t:"الأسلوب السردي وتسلسل الأفكار", conf:3, sub:"articles"},
+        {t:"المعلومة المفيدة نفسها، مش الأسلوب", conf:1, sub:"technical"},
+        {t:"لو فيه خيال أو قصة جوه الكلام", conf:2, sub:"creative"}
+      ]},
+      {q:"حد طلب منكِ تشرحيله خطوات استخدام تطبيق في نقاط، هتحسي بإيه؟", options:[
+        {t:"مهمة سهلة، بستمتع بالترتيب والوضوح", conf:3, sub:"technical"},
+        {t:"مملة شوية، مفضلة أكتب حاجة فيها إحساس", conf:1, sub:"creative"},
+        {t:"تمام، بس هحب أضيف نبرة تسويقية تخليها جذابة", conf:2, sub:"content_ads"}
+      ]},
+      {q:"لو طلب منكِ تكتبي خاطرة أو قصة قصيرة من خيالك؟", options:[
+        {t:"هتحمسي جدًا وهتلاقي نفسك تكتبي بسهولة", conf:3, sub:"creative"},
+        {t:"هتقعدي تفكري كتير من غير نقطة بداية واضحة", conf:1, sub:"technical"},
+        {t:"هعرف أعمل حاجة كويسة بس مش أكتر مجال بحبه", conf:1, sub:"articles"}
+      ]}
+    ]
+  },
+  research: {
+    subs: {
+      market_research:{label:"بحث السوق (Market Research)", desc:"شغلك هيكون فهم احتياج جمهور أو منافسة سوق قبل ما شركة تطلق منتج."},
+      academic:{label:"البحث الأكاديمي والمعمّق", desc:"شغلك هيكون التعمّق في مصادر ودراسات لاكتشاف معلومة دقيقة موثقة."},
+      reporting:{label:"تلخيص المعلومات وكتابة التقارير", desc:"شغلك هيكون تحويل كمية معلومات كبيرة لتقرير مرتب وواضح."},
+      ux_research:{label:"بحث تجربة المستخدم (UX Research)", desc:"شغلك هيكون فهم ليه الناس بتتصرف كده مع منتج أو خدمة معينة."}
+    },
+    questions:[
+      {q:"لو طلب منكِ تجيبي معلومة عن منافس تجاري لشركة، إيه أول حاجة تعمليها؟", options:[
+        {t:"أدور على تقارير وبيانات فعلية عن حصته في السوق", conf:3, sub:"market_research"},
+        {t:"أدور على أبحاث ودراسات منشورة عن المجال", conf:2, sub:"academic"},
+        {t:"أكلم ناس استخدموا خدمته وأسمع رأيهم", conf:2, sub:"ux_research"}
+      ]},
+      {q:"لو قدامك 10 صفحات محتاجة تتلخص في صفحة واحدة، إيه إحساسك؟", options:[
+        {t:"بحب التلخيص وترتيب الأفكار المهمة", conf:3, sub:"reporting"},
+        {t:"بفضل أفهم كل التفاصيل الأول قبل ما ألخص", conf:2, sub:"academic"},
+        {t:"بحاول أفهم القارئ محتاج إيه بالظبط قبل ما ألخص", conf:2, sub:"ux_research"}
+      ]},
+      {q:"لو حد قالك «الناس مش بتستخدم الموقع صح»، إيه اللي هتعمليه؟", options:[
+        {t:"أراقب وأسأل المستخدمين نفسهم عن تجربتهم", conf:3, sub:"ux_research"},
+        {t:"أدور على بيانات استخدام فعلية بالأرقام", conf:2, sub:"market_research"},
+        {t:"أراجع أبحاث سابقة عن نفس المشكلة", conf:2, sub:"academic"}
+      ]},
+      {q:"إيه أكتر حاجة بتحمسك في شغل بحثي؟", options:[
+        {t:"اكتشاف حاجة محدش لاحظها قبل كده في مصدر موثوق", conf:3, sub:"academic"},
+        {t:"فهم احتياج السوق قبل إطلاق منتج جديد", conf:3, sub:"market_research"},
+        {t:"فهم ليه المستخدم بيتصرف كده بالظبط", conf:3, sub:"ux_research"}
+      ]}
+    ]
+  },
+  data: {
+    subs: {
+      excel_analysis:{label:"تحليل بيانات وترتيبها (Excel)", desc:"شغلك هيكون تنظيف وترتيب بيانات فوضوية واكتشاف أنماط فيها."},
+      dashboards:{label:"تصور البيانات (Dashboards)", desc:"شغلك هيكون تحويل أرقام لرسومات وشاشات متابعة واضحة."},
+      financial:{label:"تحليل مالي", desc:"شغلك هيكون التركيز على الأرقام المالية: تكلفة، ربح، ميزانيات."},
+      stats:{label:"التحليل الإحصائي", desc:"شغلك هيكون اكتشاف علاقات وأنماط في البيانات وإثباتها بالأرقام."}
+    },
+    questions:[
+      {q:"لو قدامك جدول بيانات فيه آلاف الصفوف، إيه أول حاجة تعمليها؟", options:[
+        {t:"أرتبها وأفلترها عشان ألاقي الأنماط", conf:3, sub:"excel_analysis"},
+        {t:"أحوّلها لرسم بياني عشان أفهمها بصريًا بسرعة", conf:3, sub:"dashboards"},
+        {t:"أدور على الأرقام المالية المهمة فيها", conf:2, sub:"financial"}
+      ]},
+      {q:"إيه اللي بيشدك أكتر في الأرقام؟", options:[
+        {t:"اكتشاف علاقة بين رقمين مش متوقعة", conf:3, sub:"stats"},
+        {t:"تصميم شكل يوضح قصة البيانات بصريًا", conf:2, sub:"dashboards"},
+        {t:"حساب هل مشروع معين هيربح ولا يخسر", conf:3, sub:"financial"}
+      ]},
+      {q:"لو طلب منكِ تراجعي ميزانية شهرية لمشروع صغير، إيه إحساسك؟", options:[
+        {t:"مهمة ممتعة، بحب أتابع فين بتروح الفلوس", conf:3, sub:"financial"},
+        {t:"هقدر أعملها، بس مش أكتر حاجة بحبها", conf:1, sub:"excel_analysis"},
+        {t:"مش مهتمة، بفضل بيانات مالهاش علاقة بالفلوس", conf:1, sub:"stats"}
+      ]},
+      {q:"إيه أكتر حاجة بتحمسك في شغل البيانات؟", options:[
+        {t:"تنظيف بيانات فوضوية وترتيبها في جدول واضح", conf:3, sub:"excel_analysis"},
+        {t:"عمل لوحة متابعة (Dashboard) تتحدث تلقائيًا", conf:3, sub:"dashboards"},
+        {t:"استخدام الإحصاء للتأكد إن نتيجة مش صدفة", conf:3, sub:"stats"}
+      ]}
+    ]
+  },
+  marketing: {
+    subs: {
+      social_media:{label:"إدارة سوشيال ميديا ومحتوى", desc:"شغلك هيكون خلق محتوى يومي يشد المتابعين ويخليهم يتفاعلوا."},
+      ads:{label:"الإعلانات المدفوعة", desc:"شغلك هيكون تجربة إعلانات مختلفة وقياس أدائها بالأرقام."},
+      seo:{label:"تحسين محركات البحث (SEO)", desc:"شغلك هيكون فهم إزاي جوجل بيرتب المواقع وتحسين الظهور فيه."},
+      strategy:{label:"استراتيجية المحتوى", desc:"شغلك هيكون التخطيط الشامل: مين الجمهور، الرسالة، والتوقيت المناسب."}
+    },
+    questions:[
+      {q:"لو مسؤولة عن حساب سوشيال ميديا لبراند صغير، إيه أول حاجة تركزي عليها؟", options:[
+        {t:"شكل البوستات والتفاعل اليومي مع المتابعين", conf:3, sub:"social_media"},
+        {t:"خطة شهر كامل: هننشر إيه وإمتى وليه", conf:3, sub:"strategy"},
+        {t:"مراقبة أرقام الإعلانات المدفوعة وتحسين أدائها", conf:2, sub:"ads"}
+      ]},
+      {q:"إيه أكتر حاجة بتحمسك في التسويق؟", options:[
+        {t:"خلق محتوى يخلي الناس توقف وتتفاعل فورًا", conf:3, sub:"social_media"},
+        {t:"فهم إزاي جوجل بيرتب المواقع في نتائج البحث", conf:3, sub:"seo"},
+        {t:"تجربة إعلانات مختلفة ومقارنة أدائها بالأرقام", conf:3, sub:"ads"}
+      ]},
+      {q:"لو طلب منكِ تخططي لإطلاق منتج جديد تسويقيًا، إيه اللي هيشدك؟", options:[
+        {t:"بناء الخطة الكاملة: الجمهور، الرسالة، التوقيت", conf:3, sub:"strategy"},
+        {t:"كتابة الإعلانات نفسها اللي هتتفرج عليها الناس", conf:2, sub:"social_media"},
+        {t:"التأكد إن صفحة المنتج هتظهر في بحث جوجل", conf:2, sub:"seo"}
+      ]},
+      {q:"لو نجحتي في حاجة تسويقية، إيه اللي يديكي إحساس الفخر أكتر؟", options:[
+        {t:"بوست حقق تفاعل ضخم من غير ما تصرفي فلوس", conf:3, sub:"social_media"},
+        {t:"مقال ظهر في أول نتيجة بحث جوجل", conf:3, sub:"seo"},
+        {t:"إعلان حقق مبيعات أعلى من المتوقع", conf:3, sub:"ads"}
+      ]}
+    ]
+  },
+  design: {
+    subs: {
+      graphic:{label:"تصميم جرافيك عام", desc:"شغلك هيكون تصميمات بصرية متنوعة: بوستات، بروشورات، مطبوعات."},
+      ui_ux:{label:"تصميم واجهات وتجربة استخدام (UI/UX)", desc:"شغلك هيكون تصميم شاشات تطبيقات ومواقع سهلة ومريحة للمستخدم."},
+      branding:{label:"الهوية البصرية (Branding)", desc:"شغلك هيكون بناء شخصية بصرية كاملة لبراند: لوجو، ألوان، خطوط."},
+      motion:{label:"الموشن جرافيك", desc:"شغلك هيكون تحريك التصميمات وعمل فيديوهات وأنيميشن بسيطة."}
+    },
+    questions:[
+      {q:"لو طلب منكِ تصممي بوستر لحدث، إيه اللي يشغلك أكتر؟", options:[
+        {t:"الألوان والتكوين البصري يجذب العين", conf:3, sub:"graphic"},
+        {t:"وضوح المعلومة (التاريخ، المكان) للمشاهد", conf:2, sub:"ui_ux"},
+        {t:"إحساس عام يمثل هوية الحدث في كل التصاميم", conf:3, sub:"branding"}
+      ]},
+      {q:"إيه أكتر حاجة بتحمسك في التصميم؟", options:[
+        {t:"رسم شعار وألوان تمثل براند من الصفر", conf:3, sub:"branding"},
+        {t:"تصميم شاشات تطبيق سهلة الاستخدام", conf:3, sub:"ui_ux"},
+        {t:"عمل فيديو أو أنيميشن بسيط بيتحرك", conf:3, sub:"motion"}
+      ]},
+      {q:"لو صممتِ حاجة وحد قالك «شكلها حلو بس صعب أستخدمها»، إيه ردة فعلك؟", options:[
+        {t:"أهتم جدًا وأراجع كل خطوة يمشيها المستخدم", conf:3, sub:"ui_ux"},
+        {t:"أهتم، بس مش زي اهتمامي بالشكل نفسه", conf:1, sub:"graphic"},
+        {t:"أفكر لو الحركة أو الانتقالات ممكن تسهّل الفهم", conf:2, sub:"motion"}
+      ]},
+      {q:"لو قدامك مشروع تصميم لمدة أسبوع، أنهي حاجة تختاريها؟", options:[
+        {t:"بوستات سوشيال ميديا متنوعة", conf:3, sub:"graphic"},
+        {t:"هوية بصرية كاملة لبراند جديد", conf:3, sub:"branding"},
+        {t:"تصميم واجهات تطبيق كاملة", conf:3, sub:"ui_ux"}
+      ]}
+    ]
+  },
+  translation: {
+    subs: {
+      editorial:{label:"ترجمة تحريرية عامة", desc:"شغلك هيكون ترجمة مقالات ومحتوى عام بدقة وسلاسة."},
+      technical_t:{label:"ترجمة تقنية وقانونية", desc:"شغلك هيكون ترجمة مستندات ومصطلحات دقيقة تحتاج بحث ومراجع متخصصة."},
+      literary:{label:"ترجمة أدبية", desc:"شغلك هيكون نقل روح النص الأدبي أو القصصي، مش بس معناه الحرفي."},
+      subtitling:{label:"ترجمة أفلام ومسلسلات (Subtitling)", desc:"شغلك هيكون ترجمة وتوقيت الترجمة مع الكلام في الفيديو."}
+    },
+    questions:[
+      {q:"لو طلب منكِ تترجمي عقد أو مستند رسمي، إيه إحساسك؟", options:[
+        {t:"مرتاحة، بحب الدقة والمصطلحات الثابتة", conf:3, sub:"technical_t"},
+        {t:"مش مرتاحة، مفضلة نصوص فيها إحساس وحرية أكتر", conf:1, sub:"literary"},
+        {t:"تمام، بس مش أكتر حاجة بحبها", conf:1, sub:"editorial"}
+      ]},
+      {q:"إيه أكتر حاجة بتحمسك في الترجمة؟", options:[
+        {t:"نقل نص أدبي أو قصة بنفس روحها للغة التانية", conf:3, sub:"literary"},
+        {t:"ترجمة فيلم أو مسلسل وتوقيت الترجمة مع الكلام", conf:3, sub:"subtitling"},
+        {t:"ترجمة مقال أو محتوى عام بدقة وسلاسة", conf:3, sub:"editorial"}
+      ]},
+      {q:"لو لقيتِ مصطلح تقني صعب مالوش ترجمة عربية شائعة، إيه اللي تعمليه؟", options:[
+        {t:"أدور في مراجع متخصصة لحد ما ألاقي المصطلح الدقيق", conf:3, sub:"technical_t"},
+        {t:"أجتهد في صياغة تحافظ على الإحساس مش بس المعنى الحرفي", conf:2, sub:"literary"},
+        {t:"أبسّط أو أختصر عشان يفهمها القارئ العادي", conf:2, sub:"editorial"}
+      ]},
+      {q:"لو قاعدة تترجمي فيديو، إيه اللي بيضايقك أكتر؟", options:[
+        {t:"لو الترجمة طويلة أكتر من وقت ظهور الجملة على الشاشة", conf:3, sub:"subtitling"},
+        {t:"لو المصطلح التقني معقد وموجّه لجمهور متخصص", conf:2, sub:"technical_t"},
+        {t:"لو الأسلوب فقد جمال النص الأصلي في الترجمة", conf:2, sub:"literary"}
+      ]}
+    ]
+  },
+  va: {
+    subs: {
+      admin:{label:"إدارة مواعيد ومهام إدارية", desc:"شغلك هيكون تنظيم جدول مواعيد وإيميلات ومهام يومية لشخص أو فريق."},
+      social_va:{label:"إدارة سوشيال ميديا لعميل", desc:"شغلك هيكون نشر ومتابعة محتوى على حسابات عميل بشكل يومي."},
+      support:{label:"دعم ورد على العملاء", desc:"شغلك هيكون الرد على استفسارات وشكاوى العملاء بصبر واحترافية."},
+      data_entry:{label:"إدخال بيانات وتنظيم ملفات", desc:"شغلك هيكون ترتيب وتنظيم بيانات ومستندات كبيرة في نظام واضح."}
+    },
+    questions:[
+      {q:"لو مسؤولة عن جدول مواعيد مدير مشغول جدًا، إيه اللي يشدك؟", options:[
+        {t:"الترتيب الدقيق للوقت ومنع أي تعارض", conf:3, sub:"admin"},
+        {t:"الرد السريع على رسايل العملاء المستعجلة", conf:2, sub:"support"},
+        {t:"تنظيم كل المستندات المرتبطة بكل موعد", conf:2, sub:"data_entry"}
+      ]},
+      {q:"إيه أكتر حاجة بتحمسك في شغل الدعم والتنظيم؟", options:[
+        {t:"الرد على استفسارات العملاء وحل مشاكلهم بهدوء", conf:3, sub:"support"},
+        {t:"نشر ومتابعة محتوى على حسابات سوشيال ميديا لعميل", conf:3, sub:"social_va"},
+        {t:"ترتيب ملفات وبيانات كبيرة في نظام واضح", conf:3, sub:"data_entry"}
+      ]},
+      {q:"لو عميل غضبان بسبب تأخير، إيه أول رد فعل ليكِ؟", options:[
+        {t:"أهدّيه وأشرحله الموقف بصبر", conf:3, sub:"support"},
+        {t:"أراجع الجدول وأشوف فين حصل الخطأ بالظبط", conf:2, sub:"admin"},
+        {t:"مش مرتاحة للمواجهة المباشرة، مفضلة شغل في الخلفية", conf:2, sub:"data_entry"}
+      ]},
+      {q:"لو قدامك مهمة أسبوع كامل، أنهي حاجة تختاريها؟", options:[
+        {t:"جدولة مواعيد ومتابعة إيميلات مدير مشغول", conf:3, sub:"admin"},
+        {t:"الرد على رسايل عملاء متجر أونلاين", conf:3, sub:"support"},
+        {t:"نشر بوستات يومية لحساب سوشيال ميديا", conf:3, sub:"social_va"}
+      ]}
+    ]
+  },
+  tutoring: {
+    subs: {
+      kids:{label:"تدريس الأطفال", desc:"شغلك هيكون التعامل مع أطفال صغار بأسلوب مرح وطاقة عالية."},
+      academic_subj:{label:"تدريس مواد دراسية", desc:"شغلك هيكون شرح مواد دراسية معقدة بطريقة مبسطة."},
+      language_t:{label:"تدريس لغة", desc:"شغلك هيكون تعليم لغة جديدة خطوة خطوة لطلاب مختلفين."},
+      skill_t:{label:"تدريس مهارة عملية", desc:"شغلك هيكون تعليم مهارة عملية زي تجويد أو حرفة معينة بالتمرين."}
+    },
+    questions:[
+      {q:"إيه أكتر حاجة بتحمسك في التدريس؟", options:[
+        {t:"شرح مادة دراسية معقدة بطريقة بسيطة", conf:3, sub:"academic_subj"},
+        {t:"تعليم لغة جديدة خطوة خطوة", conf:3, sub:"language_t"},
+        {t:"تعليم مهارة عملية زي تجويد أو حرفة", conf:3, sub:"skill_t"}
+      ]},
+      {q:"لو عندك مجموعة أطفال صغيرين مش عايزين يركزوا، إيه اللي تعمليه؟", options:[
+        {t:"أحوّل الدرس للعبة أو نشاط بيشدهم فورًا وبستمتع بيها", conf:3, sub:"kids"},
+        {t:"أوضحلهم أهمية الموضوع بجدية أكتر", conf:2, sub:"academic_subj"},
+        {t:"مش مرتاحة مع الأطفال، مفضلة طلاب أكبر", conf:1, sub:"language_t"}
+      ]},
+      {q:"لو طالبة فاهمة غلط في نقطة معينة بشكل متكرر، إيه ردة فعلك؟", options:[
+        {t:"أجرب طريقة شرح مختلفة تمامًا مش نفس الطريقة", conf:3, sub:"academic_subj"},
+        {t:"أرجع لأساسيات اللغة قبل النقطة دي", conf:2, sub:"language_t"},
+        {t:"أخليها تتمرن عملي أكتر بدل الشرح النظري", conf:2, sub:"skill_t"}
+      ]},
+      {q:"لو قدامك اختيار بين تدريس فصل أطفال أو تدريس شخص بالغ لغة جديدة، تختاري إيه؟", options:[
+        {t:"فصل الأطفال، بحب الطاقة والحيوية بتاعتهم", conf:3, sub:"kids"},
+        {t:"تدريس لغة لشخص بالغ، بحب التركيز الفردي والتقدم الواضح", conf:3, sub:"language_t"},
+        {t:"ولا الاتنين، بفضل تدريس مهارة عملية بدل مادة نظرية", conf:2, sub:"skill_t"}
+      ]}
+    ]
+  },
+  quran: {
+    subs: {
+      memorization:{label:"متابعة تحفيظ", desc:"شغلك هيكون مساعدة حد يحفظ آيات جديدة بخطة منظمة."},
+      tajweed:{label:"تصحيح التلاوة والتجويد", desc:"شغلك هيكون التركيز على مخارج الحروف وأحكام التجويد."},
+      tafsir:{label:"تفسير مبسط", desc:"شغلك هيكون شرح معنى الآيات بطريقة سهلة وقريبة للفهم."},
+      kids_quran:{label:"تحفيظ الأطفال", desc:"شغلك هيكون تعليم الأطفال القرآن بأسلوب مبسط وممتع."}
+    },
+    questions:[
+      {q:"إيه أكتر حاجة بتحمسك لو هتعلّمي حد القرآن؟", options:[
+        {t:"مساعدته يحفظ آيات جديدة بطريقة منظمة", conf:3, sub:"memorization"},
+        {t:"تصحيح مخارج الحروف والتلاوة الصحيحة", conf:3, sub:"tajweed"},
+        {t:"شرح معنى الآيات بطريقة مبسطة", conf:3, sub:"tafsir"}
+      ]},
+      {q:"لو عندك طفل صغير عايز يحفظ سورة قصيرة، إيه أسلوبك؟", options:[
+        {t:"أكرر معاه بالتكرار والتشجيع والمكافأة، وبستمتع بيها", conf:3, sub:"kids_quran"},
+        {t:"أركز الأول على نطقه صح للحروف", conf:2, sub:"tajweed"},
+        {t:"أشرحله معنى السورة ببساطة قبل الحفظ", conf:2, sub:"tafsir"}
+      ]},
+      {q:"لو سمعتِ حد بيقرأ آية وغلط في مخرج حرف، إيه ردة فعلك؟", options:[
+        {t:"ألاحظ فورًا وحابة أصححها", conf:3, sub:"tajweed"},
+        {t:"مش بلاحظ التفاصيل دي، بس بركز على الحفظ نفسه", conf:2, sub:"memorization"},
+        {t:"مش أكتر حاجة بتشدني في القرآن أصلاً", conf:1, sub:"tafsir"}
+      ]},
+      {q:"لو قدامك مشروع تطوعي لمدة شهر في تعليم القرآن، تختاري إيه؟", options:[
+        {t:"متابعة حفظ مجموعة كبار في خطة منظمة", conf:3, sub:"memorization"},
+        {t:"حلقة تجويد وتصحيح تلاوة", conf:3, sub:"tajweed"},
+        {t:"حلقة أطفال تحفيظ بأسلوب مبسط وممتع", conf:3, sub:"kids_quran"}
+      ]}
+    ]
+  }
+};
+
+let confirmTrackKey = null;
+let confirmAnswers = [];
+let currentCQ = 0;
+
+function startConfirmQuiz(trackKey){
+  confirmTrackKey = trackKey;
+  confirmAnswers = new Array(CONFIRM[trackKey].questions.length).fill(null);
+  currentCQ = 0;
+  goTo("confirm");
+  renderConfirmQuestion();
+}
+
+function renderConfirmQuestion(){
+  const data = CONFIRM[confirmTrackKey];
+  const item = data.questions[currentCQ];
+  const picked = confirmAnswers[currentCQ];
+  document.getElementById("confirm-body").innerHTML = `
+    <span class="eyebrow">اختبار تأكيدي — ${TRACKS[confirmTrackKey].title}</span>
+    <div class="quiz-progress">
+      <span class="qnum">سؤال ${currentCQ+1} من ${data.questions.length}</span>
+      <div class="bar"><span style="width:${Math.round(((currentCQ+1)/data.questions.length)*100)}%"></span></div>
+    </div>
+    <h3 style="margin:8px 0 0;">${item.q}</h3>
+    <div class="options">
+      ${item.options.map((o,i)=>`<button class="opt${picked===i?' picked':''}" data-i="${i}">${o.t}</button>`).join("")}
+    </div>
+    <div class="quiz-nav">
+      <button class="btn ghost small" id="cqBack" style="visibility:${currentCQ===0?'hidden':'visible'}">السؤال اللي فات</button>
+      <span></span>
+    </div>
+  `;
+  document.querySelectorAll("#confirm-body .opt").forEach(btn=>{
+    btn.addEventListener("click", ()=>{
+      confirmAnswers[currentCQ] = parseInt(btn.dataset.i,10);
+      if(currentCQ < data.questions.length-1){
+        currentCQ++;
+        renderConfirmQuestion();
+      } else {
+        computeConfirmResult();
+      }
+    });
+  });
+  const backBtn = document.getElementById("cqBack");
+  if(backBtn) backBtn.addEventListener("click", ()=>{
+    if(currentCQ>0){ currentCQ--; renderConfirmQuestion(); }
+  });
+}
+
+function computeConfirmResult(){
+  const data = CONFIRM[confirmTrackKey];
+  let gotConf = 0, maxConf = 0;
+  const subScores = {};
+  Object.keys(data.subs).forEach(k=>subScores[k]=0);
+  data.questions.forEach((q,i)=>{
+    const maxOpt = Math.max(...q.options.map(o=>o.conf));
+    maxConf += maxOpt;
+    if(confirmAnswers[i]===null) return;
+    const opt = q.options[confirmAnswers[i]];
+    gotConf += opt.conf;
+    subScores[opt.sub] = (subScores[opt.sub]||0) + opt.conf;
+  });
+  const pct = Math.round((gotConf/maxConf)*100);
+  let tier;
+  if(pct>=75) tier = {label:"مؤكَّد بقوة", cls:"tier-strong", msg:"إجاباتك بتأكد فعلاً إن المسار ده مناسب ليكِ — تقدري تبدئي فيه بثقة."};
+  else if(pct>=50) tier = {label:"مناسب لحد كبير", cls:"tier-potential", msg:"في مؤشرات كويسة إن المسار ده يناسبك، بس جربي كمان مسار أو اتنين من نتيجتك الأصلية قبل ما تحسمي قرارك."};
+  else tier = {label:"يحتاج تفكير أكتر", cls:"tier-dev", msg:"إجاباتك مش بتدعم المسار ده بقوة زي ما توقعنا — يمكن يكون مناسب فعلاً، بس يستاهل تراجعي مسارات تانية من نتيجتك قبل ما تلتزمي بيه."};
+
+  const topSub = Object.keys(subScores).sort((a,b)=>subScores[b]-subScores[a])[0];
+  const subInfo = data.subs[topSub];
+
+  document.getElementById("confirm-body").innerHTML = `
+    <span class="match-badge">${tier.label}</span>
+    <h2 style="margin:6px 0 4px;">${TRACKS[confirmTrackKey].title} — ${pct}%</h2>
+    <p>${tier.msg}</p>
+    <div class="section-block">
+      <h4>الجزء الأنسب ليكِ جوه المجال ده</h4>
+      <p><b>${subInfo.label}</b></p>
+      <p class="muted" style="margin-top:4px;">${subInfo.desc}</p>
+    </div>
+    <p class="muted" style="font-size:0.85rem; margin-top:16px;">الاختبار التأكيدي ده مبني على مواقف عملية حقيقية، مش تخمين — لكنه برضو مؤشر يساعدك تقرري، مش حكم نهائي.</p>
+    <div class="add-plan-row">
+      <button class="btn ghost small" id="backToResultsBtn">رجوع لنتيجتك</button>
+    </div>
+  `;
+  document.getElementById("backToResultsBtn").addEventListener("click", ()=>{
+    goTo("results");
+    renderTrackDetail(confirmTrackKey);
+  });
+}
+
+/* ---------------------------------------------------------
+   DATA: LIBRARY (independent of the quiz)
+--------------------------------------------------------- */
+const LIBRARY = {
+  languages: {
+    label: "تعلم لغة جديدة من الصفر",
+    items: [
+      {q:"الفرنسية — من الصفر", a:"لغة عالمية مطلوبة في مجالات كتير (سياحة، ترجمة، شغل إداري)، وصوتياتها قريبة نسبيًا للأذن العربي مقارنة بلغات تانية.<br><br><b>مصادر بالعربي:</b><br><b>فرنشاوي</b> (يوتيوب): قناة عربية منظمة في 17 قائمة تشغيل، بتغطي القراءة والكتابة والاستماع والتحدث من الصفر، وأسلوب شرحها بسيط وبطيء يناسب المبتدئات.<br><b>عربي بلسان فرنسي</b> (يوتيوب): قناة عربية معروفة، بتشرح قواعد الفرنسية والنطق والمفردات والجمل خطوة بخطوة بالعربي بالكامل.<br><br><b>مصادر أجنبية:</b><br><b>Français Authentique</b> (يوتيوب/بودكاست): شرح بالفرنسية البسيطة نفسها من المستوى الأول، بيعلمك تفكري باللغة مباشرة من غير ترجمة.<br><b>Busuu</b>: تطبيق لبناء المفردات والقواعد الأساسية يوميًا بمحتوى أقوى بكتير من Duolingo، وله نسخة مجانية كويّة.<br><b>TV5Monde — Apprendre le français</b>: تمارين مجانية رسمية مقسمة بالمستوى من موقع القناة الفرنسية الرسمية، فيها فيديوهات حقيقية مش تمثيل تعليمي.<br><br><b>كتب:</b><br><b>Alter Ego+ (A1)</b>: أشهر سلسلة كتب فرنسية معتمدة في المعاهد لتدريس الفرنسية للأجانب من الصفر، بمواضيع وتمارين متدرجة.<br><b>Grammaire Progressive du Français</b> (Maïa Grégoire): مرجع ممتاز لقواعد الفرنسية بشكل تدريجي ومفصل، متوفر بمستويات مختلفة.<br><b>Assimil — Le Français</b>: كتاب كلاسيكي معروف عالميًا لتعلم اللغات بأسلوب سهل وممتع للمبتدئين.<br><i>تقريبًا محتاجة 6-9 شهور تقريبًا عشان توصلي لمستوى محادثة بسيطة (A2/B1) بالمذاكرة المنتظمة.</i>"},
+      {q:"الألمانية — من الصفر", a:"لغة قوية في سوق الشغل (خصوصًا الهندسة والتمريض والترجمة)، لكن قواعدها أصعب نسبيًا من الفرنسي والإسباني وبتحتاج صبر أكتر في البداية.<br><br><b>مصادر بالعربي:</b><br><b>Deiaa Abdullah</b> (يوتيوب): من أشهر القنوات العربية لتعليم الألمانية من الصفر، بتغطي القواعد بأسلوب مبسط شبه المعادلة الرياضية، وفيها مستويات متدرجة من A1 لحد المستويات المتقدمة.<br><b>هير عبدالمنعم الطوخي</b> (يوتيوب): من أقدم وأشهر القنوات العربية لتأسيس القواعد الألمانية بعمق، مناسبة لبناء أساس أكاديمي متين.<br><b>Deutsch mit Hend</b> (يوتيوب): قناة عربية بفيديوهات مطولة تصلح كورس مكثف لتأسيس اللغة خطوة بخطوة.<br><b>خالد بوزان</b> و<b>Ahmad Yaghi</b> (يوتيوب): مفيدين في مرحلة B1 لزيادة حصيلة الجمل والمحادثات اليومية بعد التأسيس.<br><b>الألمانية مع شحاتة</b> (يوتيوب): مرجع جيد للمستويات المتقدمة (B2-C1) واللغة الأكاديمية.<br><br><b>مصادر أجنبية:</b><br><b>Deutsche Welle (DW) — Learn German</b>: أشهر مصدر مجاني ورسمي لتعليم الألمانية بالكامل من A1، بالصوت والفيديو ومنهج متدرج واضح.<br><b>Easy German</b> (يوتيوب): مقابلات في الشارع بترجمة إنجليزية، مفيدة جدًا للسمع الحقيقي بعد ما تخلصي الأساسيات.<br><b>Busuu</b>: للمفردات والقواعد الأساسية اليومية، بمحتوى أقوى بكتير من Duolingo.<br><br><b>كتب:</b><br><b>Menschen A1.1</b>: من أشهر سلاسل تعليم الألمانية للمبتدئين تمامًا، منظمة في 12 وحدة تغطي مواقف الحياة اليومية بالتدريج.<br><b>Studio 21</b>: سلسلة كتب معتمدة في معاهد تعليم الألمانية، بهيكل واضح ومنظم يشجع على التفاعل والتحدث من A1 لحد المستويات المتقدمة.<br><i>غالبًا محتاجة 8-12 شهر عشان توصلي لمستوى أساسي مريح (A2)، بسبب صعوبة القواعد.</i>"},
+      {q:"الإسبانية — من الصفر", a:"من أسهل اللغات الأوروبية للناطقين بالعربي نسبيًا، ومطلوبة في مجالات الترجمة والسياحة والمحتوى الرقمي لانتشارها الواسع عالميًا.<br><br><b>مصادر بالعربي:</b><br><b>المقهى الإسباني (The Spanish Café)</b> (يوتيوب): معلمة إسبانية بتدرّس بأسلوب ممتع وواضح، من أشهر القنوات المعتمدة لتعليم الإسبانية للناطقين بالعربي.<br><b>Learn Spanish with Asmae</b> (يوتيوب): قناة عربية منظمة في قوائم تشغيل بتغطي القواعد والمفردات والنطق الصحيح خطوة بخطوة.<br><br><b>مصادر أجنبية:</b><br><b>Dreaming Spanish</b> (يوتيوب): تعلم بالغمر السمعي من الصفر بدون ترجمة، بمحتوى مصمم للمبتدئين تمامًا خطوة بخطوة.<br><b>SpanishPod101</b>: دروس صوتية منظمة بالمستوى، مفيدة لو بتحبي تسمعي وانتِ ماشية أو بتعملي حاجة تانية.<br><b>Busuu</b>: للمفردات والقواعد الأساسية، بمحتوى أقوى بكتير من Duolingo.<br><br><b>كتب:</b><br><b>Aula Internacional (A1)</b>: من أشهر السلاسل المعتمدة عالميًا لتعليم الإسبانية للأجانب، بمنهج تواصلي حديث ومواقف حياتية حقيقية.<br><b>Gramática de Uso del Español</b>: مرجع ممتاز لقواعد الإسبانية بالتمارين، متوفر بمستويات من المبتدئ للمتقدم.<br><i>غالبًا محتاجة 5-8 شهور عشان توصلي لمستوى محادثة بسيطة، من أسرع اللغات في التعلم.</i>"},
+      {q:"التركية — من الصفر", a:"مفيدة جدًا لو حابة تشتغلي أونلاين مع سوق تركي أو تتابعي محتوى تركي، وصوتياتها فيها بعض الحروف الجديدة على الأذن العربي لكن قواعدها منطقية ومنتظمة.<br><br><b>مصادر بالعربي:</b><br><b>زينب مصري</b> (يوتيوب): صحفية سورية مقيمة في تركيا من عشر سنين، قناتها من أقدم وأوثق القنوات لتعليم التركية للمبتدئين بالعربي، بتشرح الأزمنة والقواعد والجمل اليومية بالتفصيل.<br><b>تركيا جنة الأرض</b> (يوتيوب): محتوى بالعربي بالكامل، مناسب للمستوى المبتدئ والمتوسط.<br><br><b>مصادر أجنبية:</b><br><b>Turkish Tea Time</b> (بودكاست): دروس صوتية مجانية منظمة من الصفر مع شرح بالإنجليزي، مبنية على مستويات تصاعدية واضحة.<br><b>Ba Ba Dum</b> (يوتيوب): شرح مبسط للقواعد التركية للمبتدئين بأمثلة عملية.<br><b>Busuu</b>: لبناء المفردات اليومية، بمحتوى أقوى بكتير من Duolingo.<br><br><b>كتب:</b><br><b>Yedi İklim Türkçe</b>: السلسلة الرسمية المعتمدة من معهد يونس إمره التركي لتدريس التركية للأجانب، من A1 لحد C1، وهي الأشهر عالميًا في المعاهد.<br><b>أساسيات اللغة التركية (قواعد - محادثة)</b> — جلال العبدالله وزويا ميخائيلينكو: كتاب عربي مبسط يغطي القواعد الأساسية والمحادثات الشائعة للمبتدئين.<br><i>غالبًا محتاجة 6-9 شهور عشان توصلي لمستوى أساسي، القواعد منتظمة بمجرد ما تفهمي المنطق بتاعها.</i>"},
+      {q:"الهولندية — من الصفر", a:"مطلوبة تحديدًا لو بتفكري تشتغلي شغل عن بُعد مرتبط بسوق هولندا أو بلجيكا، لأن أصحاب العمل هناك بيدفعوا أعلى للي بتتكلم الهولندي (زي ما ذكرنا في مسار المساعدة الافتراضية). هي لغة جرمانية قريبة شوية من الإنجليزي والألماني، فلو عندك أساس فيهم هيسهّل عليكِ.<br><br><b>مصادر بالعربي:</b><br><b>Learn Dutch with Hassan</b> (يوتيوب): كورس عربي كامل من الصفر للاحتراف، معتمد على المحادثات اليومية بالصوت والصورة.<br><b>Nederlands leren — تعلم الهولندية من الصفر</b> (يوتيوب): قناة عربية بتغطي مستويات الهولندية كلغة ثانية (NT2) بدءًا من دروس الاندماج لحد المستويات المتقدمة.<br><br><b>مصادر أجنبية:</b><br><b>Learn Dutch with Bart de Pau</b> (يوتيوب): من أشهر وأشمل المصادر المجانية لتعليم الهولندية بالكامل من الصفر، فيه سلسلة '1000 كلمة الأكثر استخدامًا' كبداية ممتازة، ودروس قواعد ومحادثة تصاعدية.<br><b>NT2 (Nederlands als Tweede Taal)</b>: المصطلح الرسمي لمناهج 'الهولندية كلغة ثانية' المستخدمة في هولندا نفسها؛ دوّري عليه لو حابة مصادر معتمدة رسميًا هناك.<br><b>Busuu</b>: للمفردات والقواعد الأساسية اليومية، بمحتوى أقوى بكتير من Duolingo.<br><br><b>كتب:</b><br><b>Nederlands in gang</b>: من أشهر السلاسل الرسمية المعتمدة (NT2) لتعليم الهولندية للمبتدئين المتعلمين حتى مستوى A2، وليها أجزاء متقدمة (Nederlands in actie، Nederlands op niveau).<br><b>تعلم اللغة الهولندية للمبتدئين</b> — د. شريف أمين: كتاب عربي مبسط يناسب أول خطوة قبل الدخول في السلاسل الرسمية.<br><i>غالبًا محتاجة 8-10 شهور عشان توصلي لمستوى أساسي (A2/B1) يخليكِ جاهزة لشغل بسيط بيها.</i>"}
+    ],
+    note: "دي نقطة بداية لأشهر اللغات المطلوبة في سوق الشغل عن بُعد. لو محتاجة تتعمقي أكتر، صفحة <a href='https://www.facebook.com/shams.ahmed.340206' target='_blank' rel='noopener'>شمس</a> عندها خطط منظمة تقريبًا لكل اللغات وكل المستويات."
+  },
+  learn: {
+    label: "دورات ومنصات تعلم مجانية",
+    items: [
+      {q:"منصة إدراك", a:"منصة عربية مجانية بالكامل، بمبادرة من مؤسسة الملكة رانيا للتعليم، فيها مساقات في التسويق والكتابة والتعليم وغيرها، وبتديكي شهادة حضور في الآخر."},
+      {q:"منصة رواق", a:"منصة عربية أكاديمية مجانية، بمحاضرين من جامعات عربية، مناسبة لو حابة تدخلي في موضوع بعمق أكبر من الفيديوهات القصيرة."},
+      {q:"منصة مهارة تك", a:"مبادرة مصرية حكومية مجانية بالكامل، فيها كورسات عملية بالعربي في إكسل وتحليل البيانات والتصميم وأساسيات التقنية."},
+      {q:"قنوات يوتيوب متخصصة", a:"كل مسار في اختبار المهارة عندنا معاه أسماء قنوات ومنصات محددة تناسبه بالظبط، مش بحث عام. شوفي تفاصيل كل مسار في صفحة النتيجة تحت تابَي 'منصات عربية مجانية' و'قنوات يوتيوب موصى بها'."}
+    ]
+  },
+  freelance: {
+    label: "منصات العمل الحر والتقديم",
+    items: [
+      {q:"مستقل (Mostaql)", a:"منصة عربية موثوقة للعمل الحر، مناسبة للمبتدئات لأن التعامل بالعربي وفيها حماية للطرفين (العميل والمستقل) في الدفع."},
+      {q:"خمسات (Khamsat)", a:"منصة عربية تقدمي فيها 'خدمات' جاهزة بسعر يبدأ من 5 دولار، مناسبة كبداية لبناء تقييمات وبورتفوليو حقيقي."},
+      {q:"Upwork وFreelancer.com", a:"منصات عالمية أوسع في عدد العملاء والمشاريع، بس المنافسة فيها أعلى ومحتاجة بروفايل قوي بالإنجليزي."},
+      {q:"جروبات فيسبوك المتخصصة", a:"كتير من فرص الشغل الحقيقية بتتنشر في جروبات فيسبوك للتسويق والمحتوى والفريلانس العربي — تابعيها وشاركي بتعليقات مفيدة قبل ما تقدمي."},
+      {q:"LinkedIn", a:"مفيد جدًا خصوصًا لشغل الـ Virtual Assistant والتدريس عن بُعد؛ اعملي بروفايل واضح وابدئي تتواصلي مع ناس في نفس المجال."}
+    ]
+  },
+  career: {
+    label: "السيرة الذاتية ومقابلات الشغل",
+    items: [
+      {q:"إزاي أبني سيرة ذاتية (CV) وأنا لسه مبتدئة؟", a:"ركّزي على اللي عندك مش اللي مفيش عندك: مهارات محددة (زي إكسل، كتابة محتوى)، أي شغل تطوعي أو مشروع بسيط عملتيه ولو ببلاش، ولغات بتتكلميها ومستواك فيها. سطرين مقدمة عن نفسك كفاية، وسيرتك الذاتية كلها متتعديش صفحة واحدة في البداية.<br><br><b>مصادر مجانية لعمل السيرة:</b><br><b>Canva</b>: تصميمات CV جاهزة ومجانية تقدري تعدلي عليها بسهولة من غير خبرة تصميم.<br><b>Novoresume</b>: قوالب بسيطة ومرتبة، النسخة المجانية كافية للبداية.<br><b>Europass CV</b>: قالب رسمي أوروبي مجاني، مفيد لو بتقدمي على شغل عن بُعد لشركات أجنبية."},
+      {q:"إيه اللي أكتبه في قسم 'الخبرات' لو معنديش شغل قبل كده؟", a:"اكتبي أي حاجة فيها مسؤولية أو مهارة قابلة للنقل: تنظيم فعالية في الكلية، إدارة صفحة سوشيال ميديا لمشروع صغير أو لصديقة، تدريس أخواتك الصغار، تطوع في مبادرة. المهم إنك توضحي إيه اللي عملتيه وإيه النتيجة، مش بس المسمى."},
+      {q:"إزاي أعمل بورتفوليو (نماذج شغل) من غير عميل حقيقي؟", a:"اعملي 2-3 نماذج تخيلية باحترافية كاملة: مقال كأنك بتكتبيه لموقع حقيقي، تصميم بوست لمنتج وهمي، شيت إكسل بتحليل بيانات وهمية. المهم إن الجودة تبقى زي شغل حقيقي، والعميل بيحكم على الجودة مش على مين طلبها."},
+      {q:"إزاي أستعد لمقابلة شغل أونلاين (فيديو كول)؟", a:"جهزي إجابات قصيرة وواضحة لأسئلة زي 'ليه أنتي مناسبة للشغل ده؟' و'إزاي بتتعاملي مع ديدلاين ضيق؟'، جربي الإنترنت والكاميرا قبلها بوقت كافي، واختاري مكان هادي بخلفية مرتبة. من حقك تسألي أسئلة كمان زي مواعيد الدفع وطريقة التواصل المتوقعة."},
+      {q:"عايزة أرسل رسالة تقديم (Cover Letter/Proposal) قوية، إزاي؟", a:"ابدئي بجملة توضح إنك فهمتي احتياج العميل بالظبط مش رسالة عامة جاهزة، اذكري مثال سريع يثبت مهارتك، واختمي بسؤال أو خطوة تالية واضحة. رسالة قصيرة ومباشرة أحسن بكتير من رسالة طويلة عامة."}
+    ]
+  },
+  finance: {
+    label: "المصادر المالية والتحصيل",
+    items: [
+      {q:"إزاي أستلم فلوس شغل أونلاين من عميل أجنبي في مصر؟", a:"أشهر الطرق: <b>Payoneer</b> (بطاقة وحساب افتراضي بيقبل تحويلات من منصات زي Upwork وFiverr وباي بال أحيانًا)، و<b>Wise</b> (تحويلات دولية برسوم منخفضة نسبيًا). المنصات العربية زي مستقل وخمسات بتحول مباشرة لحسابك البنكي أو محفظتك الإلكترونية المصرية."},
+      {q:"إيه الفرق بين Payoneer وWise ومحفظة فودافون كاش/InstaPay؟", a:"Payoneer وWise لاستلام فلوس دولية (دولار/يورو) من عملاء أو منصات أجنبية. فودافون كاش وInstaPay لتحويل الفلوس المصرية بين حسابات مصرية بسرعة من غير عمولة تقريبًا. غالبًا هتحتاجي الاتنين: وسيلة دولية للاستلام، ووسيلة محلية للتعامل اليومي."},
+      {q:"إزاي أسعّر شغلي كمبتدئة من غير ما أظلم نفسي؟", a:"ابحثي عن متوسط سعر الخدمة دي في السوق (على مستقل أو خمسات أو Upwork) وابدئي بسعر قريب من أقل حد في السوق مش أوطى منه بكتير — علشان متبقيش 'رخيصة' في نظر العميل. بعد كل 3-5 مشاريع ناجحة، ارفعي سعرك تدريجيًا."},
+      {q:"محتاجة أفتح حساب بنكي، إيه أسهل بنك للفريلانسرز في مصر؟", a:"غالبًا البنوك اللي عندها حساب توفير بسيط وتطبيق موبايل كويس (زي CIB وQNB وبنك مصر) بتكون كافية للبداية. لو بتستقبلي دولار بشكل متكرر، اسألي عن 'حساب بالدولار' تحديدًا عند فتح الحساب."},
+      {q:"إزاي أوفّر من أول فلوس هكسبها؟", a:"قاعدة بسيطة للبداية: حاولي توفري نسبة صغيرة وثابتة من كل دفعة تستلميها (حتى لو 10%) قبل ما تصرفي أي حاجة، وحطيها في حساب أو محفظة منفصلة متلمسيهاش إلا لضرورة. الاستمرارية بمبلغ صغير أهم من مبلغ كبير مرة واحدة وبعدين توقف."}
+    ]
+  },
+  deen: {
+    label: "سلسلة دينية يوتيوب",
+    items: [
+      {q:"أكاديمية زاد — الأساس (عقيدة، فقه، تفسير)", a:"برنامج علمي متكامل من أربع مستويات، بيغطي العقيدة والتفسير والحديث والفقه والسيرة والتربية واللغة العربية بأسلوب ميسّر مبني على منهج أهل السنة، ومجاني بالكامل. الأفضل تبدئي بيه كأساس قبل أي مصدر تاني.<br><a href='https://zad-academy.com/ar' target='_blank' rel='noopener'>ابدئي من هنا</a>"},
+      {q:"تفسير الشعراوي", a:"من أعمق التفاسير المسموعة والمرئية للقرآن الكريم، بأسلوب فيه روح ووجدان مع تأصيل علمي.<br><a href='https://www.youtube.com/@alsharawiofficial' target='_blank' rel='noopener'>القناة الرسمية</a>"},
+      {q:"نبيل العوضي — السيرة النبوية", a:"سلسلة كاملة ومنظمة تحكي سيرة النبي ﷺ من الولادة للوفاة بأسلوب قصصي مشوّق، من إنتاج تلفزيون الوطن وحائزة على جائزة أفضل برنامج ديني.<br><a href='https://www.youtube.com/playlist?list=PLbDRORmj0gydAp_9O0Vc4fq4qE3zmrTdw' target='_blank' rel='noopener'>شاهدي السلسلة كاملة</a>"},
+      {q:"علاء حامد — أساسيات الطريق إلى الله", a:"سلسلة تأسيسية في الالتزام وتزكية النفس، بتتكلم بالتدريج عن الصدق والتوبة والصلاة والخشوع — مفيدة كبداية لو لسه في أول الطريق.<br><a href='https://www.youtube.com/playlist?list=PL1i_D1Vw3d5NYUb87ULvvfMxV3yqWliBd' target='_blank' rel='noopener'>شاهدي السلسلة</a>"},
+      {q:"هالة سمير — هالة سمير والبنات", a:"محتوى تربوي وأسري موجّه للبنات تحديدًا (هوية، علاقات، تحديات يومية) من منظور ديني وتربوي، مكمّل للجانب العلمي مش بديل عنه.<br><a href='https://www.youtube.com/playlist?list=PLk-FjFTRMdpg_aMRG52bT0twmNcTgDsiK' target='_blank' rel='noopener'>شاهدي القائمة</a>"},
+      {q:"حازم شومان — ختمة تعارف (تفسير القرآن كامل)", a:"سلسلة بتشرح الثلاثين جزء من القرآن الكريم كاملة بأسلوب مبسط ومنظم، مفيدة كتفسير عام سريع.<br><a href='https://www.youtube.com/playlist?list=PLVM2QctotVVZ3-oZ9FC2g0kpsN3yQEz2w' target='_blank' rel='noopener'>شاهدي السلسلة</a>"},
+      {q:"محمد حسان — في رحاب الدار الآخرة", a:"سلسلة علمية تجمع بين التأصيل والرقائق، هدفها تذكير الناس بالآخرة، بأسلوب وعظي مؤثر.<br><a href='https://audio.islamweb.net/audio/index.php?page=lecview&sid=451&read=0&lg=1123&kh=0' target='_blank' rel='noopener'>استمعي للسلسلة</a>"}
+    ],
+    note: "⚠️ تنبيه مهم قبل البدء: كل المصادر دي (شيوخ، دعاة، أكاديميات) هم بشر مش معصومين من الخطأ — محدش فيهم 'مرجعية مطلقة'. اتعاملي مع أي كلام بعقل، ومتاخديش كل حاجة كمُسلَّمة 100%. لو استشكل عليكِ حاجة، اسألي أهل العلم الموثوقين أو ابحثي في مصادر تانية. ابدئي بمصدر أو اتنين بالتدريج، مش كل حاجة مرة واحدة عشان متتلخبطيش. ولو حسيتي إن أي محتوى بيسبب وسواس أو قلق ديني زايد، وقفي وراجعي مع حد موثوق تثقي في علمه."
+  },
+  faq: {
+    label: "أسئلة شائعة عن العمل أونلاين",
+    items: [
+      {q:"هل العمل الحر (فريلانس) حلال؟", a:"العمل الحر في حد ذاته مباح ما دام قائم على عقد واضح (تحديد الخدمة والسعر ووقت التسليم) وما دامت الخدمة نفسها ليست في شيء محرّم. الأصل في المعاملات الإباحة، والضابط هو نوع الخدمة وطريقة التعامل، مش الفريلانس كمفهوم."},
+      {q:"هل لازم آجل الرد على العملاء الرجالة أو أتجنبهم تمامًا؟", a:"التعامل المهني المكتوب (رسائل، إيميلات) في حدود الحاجة والوضوح أمر معتاد في العمل، لكن يفضّل الحفاظ على أسلوب رسمي مباشر، وتجنّب أي تواصل يخرج عن حدود العمل. لو عندك تحفظ في نوع معين من الشغل بيتطلب تواصل صوتي أو مرئي مباشر بشكل موسع، من حقك تتجنبيه وتختاري مسار تاني بيقلل من كده."},
+      {q:"إزاي أضمن إني هاخد فلوسي من عميل أونلاين؟", a:"استخدمي منصات فيها نظام حماية للدفع (زي مستقل وخمسات اللي بيحبسوا فلوس العميل مقدمًا لحد ما يوافق على التسليم)، وابعدي عن التعامل المباشر بره المنصة في البداية لحد ما تبني ثقة."},
+      {q:"هل محتاجة شهادة رسمية عشان حد يوظفني؟", a:"في أغلب مجالات الفريلانس (كتابة، تصميم، بيانات)، البورتفوليو (نماذج شغل حقيقية) بيبقى أهم من الشهادة نفسها. الشهادة بتساعد بس مش شرط أساسي."},
+      {q:"إمتى أبدأ آخد فلوس على شغلي بدل ما أشتغل ببلاش؟", a:"من الطبيعي إنك تعملي 2-3 نماذج ببلاش أو بسعر رمزي جدًا في البداية عشان تبني بورتفوليو وتقييمات، لكن حاولي متطوليش في مرحلة البلاش أكتر من شهر أو اتنين — ثقي في مهارتك بعد أول تحسن واضح."}
+    ]
+  },
+  motivation: {
+    label: "حسيتي إنك عايزة توقفي؟",
+    items: [
+      {q:"أنا زهقانة من المجال نفسه، ولا زهقانة عمومًا من التعب في يومي ده؟", a:"لو الإجابة إنك تعبانة النهاردة تحديدًا (سهرانة، ضغط في حاجة تانية، مزاجك مش رايق)، الأرجح إن المسار مش هو المشكلة — والحل مش إنك تسيبيه، لكن إنك تاخدي يوم أو يومين راحة فعلية من غير لوم نفسك، وترجعي بعدين."},
+      {q:"لو نفس المجهود ده كان في حاجة تانية غير المسار ده، هل كنت هحس بنفس التعب؟", a:"لو الإجابة أيوه، يبقى التعب مش سببه المسار نفسه، وده فرق كبير."},
+      {q:"امتى آخر مرة حسيت بإنجاز حقيقي في المسار ده، حتى لو صغير؟", a:"لو من مدة طويلة، ممكن تكوني محتاجة تقسمي الخطوة اللي قدامك لخطوة أصغر تحسي فيها بتقدم أسرع، مش إنك توقفي تمامًا."},
+      {q:"لو صحبتك قالتلك بالظبط اللي انتِ حاسة بيه دلوقتي، هتقولّها توقفي ولا تاخدي بريك وترجعي؟", a:"غالبًا هتنصحيها بالبريك مش بالإيقاف النهائي — جربي تاخدي نفس النصيحة لنفسك."},
+      {q:"بقارن نفسي بحد وصل أسرع مني في نفس المسار، وده بيحبطني", a:"كل واحدة بتبدأ من نقطة مختلفة: وقت متاح، ظروف حياة، خبرة سابقة. المقارنة الوحيدة المفيدة هي بينك انتِ النهاردة وانتِ الأسبوع اللي فات، مش بينك وبين حد تانِ مسيرته مختلفة تمامًا عن مسيرتك."},
+      {q:"حاسة إني بعمل مجهود كبير والنتيجة لسه مش ظاهرة", a:"في أي مهارة جديدة، أول فترة بيكون فيها مجهود كتير ونتيجة ظاهرة قليلة — ده مش دليل على إنك فاشلة، ده طبيعة منحنى التعلم. النتيجة بتتراكم فجأة بعد فترة من الثبات، مش بشكل متدرج واضح من اليوم الأول."},
+      {q:"خايفة إني أفشل وأثبت لنفسي إني مكنتش أستاهل أحاول أصلاً", a:"الفشل في محاولة أول مرة مش دليل على قيمتك ولا قدرتك — هو جزء طبيعي من تعلم أي مهارة جديدة. اللي بيفرق مش إنك متفشليش خالص، لكن إنك تكملي بعد ما تفشلي في حاجة صغيرة بدل ما توقفي تمامًا."},
+      {q:"محدش حواليا بيعمل حاجة زي كده، وده بيخليني حاسة إني غريبة أو إني بضيّع وقتي", a:"غرابة الطريق مش دليل على خطأها. كتير من الناس اللي وصلوا لحاجة كانوا أول مرة لوحدهم فيها قبل ما حد حواليهم يفهم أو يشجع. تقدري تدوري على مجتمع أونلاين (جروبات، قنوات) فيه ناس بتمشي نفس الطريق عشان متحسيش إنك لوحدك."},
+      {q:"حاسة بضغط مادي أو من الأهل إني لازم أكسب فلوس بسرعة، والمسار ده بياخد وقت", a:"الضغط المادي حقيقي ومش لازم تتجاهليه، لكن قبل ما توقفي المسار كله فكري: هل ممكن تلاقي شغل مؤقت بسيط (حتى لو مش في مجالك) يغطي الضغط المادي دلوقتي، مع إنك تكملي المسار بوقت أقل بدل ما تسيبيه تمامًا؟ التوقف الكامل غالبًا مكلف أكتر على المدى الطويل من التقليل المؤقت."},
+      {q:"تعبت من إني أذاكر/أتدرب لوحدي من غير حد يتابعني أو يحاسبني", a:"لو المتابعة الذاتية صعبة عليكِ، جربي تلاقي 'شريكة مساءلة' (accountability partner) — صديقة أو حد في نفس المجال تتفقوا تبعتوا لبعض تقدمكم كل يوم أو أسبوع. المسؤولية أمام حد تانِ بتفرق كتير عن المسؤولية أمام نفسك بس."},
+      {q:"بحس إني لازم أتقن الأساسيات 100% قبل ما أكمل، وده بيبطّئني جدًا", a:"الكمال قبل التقدم فخ شائع جدًا. مفيش حد بدأ شغل حقيقي وهو متقن 100%. المطلوب مستوى 'كويس بما يكفي تبدئي بيه' مش مستوى مثالي — والباقي بيتعلم أثناء الشغل الفعلي مش قبله."},
+      {q:"عملت استراحة كام يوم وحسيت إني فقدت الحماس، وصعب أرجع", a:"فقدان الحماس بعد استراحة طبيعي جدًا ومش معناه إن المسار مش ليكي. الحل مش إنك تستنى الحماس يرجع لوحده، لكن إنك تعملي أصغر خطوة ممكنة (10 دقايق بس) عشان تكسري جمود البداية — الحماس بيرجع أثناء الفعل مش قبله."},
+      {q:"حاسة إن اختياري للمسار ده كان قرار متسرع ومش متأكدة إني فعلاً حابّاه", a:"الشك ده طبيعي في أي بداية، لكن فرقي بين الشك اللي جاي من صعوبة حقيقية في التنفيذ (طبيعي ومؤقت) والشك اللي جاي من إن المحتوى نفسه مش بيشدك خالص حتى لما يبقى سهل — التاني ده علامة إنك ممكن فعلاً تكوني في المسار الغلط، ومن حقك ترجعي للاختبار وتجربي مسار تاني."}
+    ],
+    note: "قبل ما تاخدي قرار، جاوبي على الأسئلة دي بصدق مع نفسك — مش عشان تقنعي نفسك تكملي بالقوة، لكن عشان تفرقي صح بين \"المسار ده مش ليا\" و\"أنا تعبانة دلوقتي بس المسار كويس\". ولو بعد كل ده لسه حاسة إن المسار ده فعلاً مش مناسبك، ده قرار سليم كمان — مش كل مسار لازم يبقى ليكي، وتقدري ترجعي للاختبار وتجربي مسار تاني من غير ما ده يبقى فشل."
+  }
+};
+
+/* ---------------------------------------------------------
+   DATA: ADHKAR & DUAS
+--------------------------------------------------------- */
+const ADHKAR = {
+  morning: {
+    label: "أذكار الصباح",
+    items: [
+      {q:"دعاء استقبال اليوم", a:"«أَصْبَحْنَا وَأَصْبَحَ المُلْكُ لله، وَالْحَمْدُ لله، لا إِلَهَ إِلاَّ اللهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ المُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ."},
+      {q:"آية الكرسي", a:"تُقرأ آية الكرسي كاملة (البقرة: 255) — من داوم عليها صباحًا ومساءً كانت له حماية بإذن الله."},
+      {q:"سيد الاستغفار", a:"«اللَّهُمَّ أَنْتَ رَبِّي لا إِلَهَ إِلاَّ أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لا يَغْفِرُ الذُّنُوبَ إِلاَّ أَنْتَ.»"},
+      {q:"طلب العافية والستر", a:"«اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي الدُّنْيَا وَالآخِرَةِ، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي.» (تُقال 3 مرات)"},
+      {q:"تسبيح الصباح", a:"«سُبْحَانَ اللهِ وَبِحَمْدِهِ» (100 مرة) — تكفّر الخطايا ولو كانت مثل زبد البحر."},
+      {q:"دعاء العلم والعمل والرزق", a:"«اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلاً مُتَقَبَّلاً.»"},
+      {q:"الثبات على الدين", a:"«يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ.»"},
+      {q:"تفويض الأمر لله", a:"«اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ.»"}
+    ]
+  },
+  evening: {
+    label: "أذكار المساء",
+    items: [
+      {q:"دعاء استقبال المساء", a:"«أَمْسَيْنَا وَأَمْسَى المُلْكُ لله، وَالْحَمْدُ لله، لا إِلَهَ إِلاَّ اللهُ وَحْدَهُ لا شَرِيكَ لَهُ، لَهُ المُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا."},
+      {q:"آية الكرسي", a:"تُقرأ آية الكرسي كاملة (البقرة: 255) مرة أخرى مساءً."},
+      {q:"دعاء الرضا", a:"«رَضِيتُ بِاللهِ رَبًّا، وَبِالإِسْلامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا.» (تُقال 3 مرات)"},
+      {q:"طلب الحفظ من كل سوء", a:"«بِسْمِ اللهِ الَّذِي لا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الأَرْضِ وَلا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ.» (تُقال 3 مرات)"},
+      {q:"دعاء العافية الشامل", a:"«اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لا إِلَهَ إِلاَّ أَنْتَ.» (تُقال 3 مرات)"},
+      {q:"الاستعاذة من الكسل والهم", a:"«اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ.»"}
+    ]
+  },
+  starting: {
+    label: "قبل الاستخارة وبدء خطوة جديدة",
+    items: [
+      {q:"دعاء الاستخارة", a:"«اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ، وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلا أَقْدِرُ، وَتَعْلَمُ وَلا أَعْلَمُ، وَأَنْتَ عَلامُ الْغُيُوبِ. اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ خَيْرٌ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي، ثُمَّ بَارِكْ لِي فِيهِ. وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي، فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ، ثُمَّ أَرْضِنِي بِهِ.»", note:"تُقال بعد ركعتين نافلة، وتُذكر الحاجة بدل كلمة 'هذا الأمر' في قلبك، مثل: تعلّم هذه المهارة، أو التقديم على هذه الفرصة."},
+      {q:"دعاء تيسير الأمر (دعاء موسى عليه السلام)", a:"«رَبِّ اشْرَحْ لِي صَدْرِي، وَيَسِّرْ لِي أَمْرِي.» (طه: 25-26)"},
+      {q:"عند الخروج أو بدء أي عمل", a:"«بِسْمِ اللهِ تَوَكَّلْتُ عَلَى اللهِ وَلا حَوْلَ وَلا قُوَّةَ إِلاَّ بِاللهِ.»"},
+      {q:"دعاء تيسير الصعب", a:"«اللَّهُمَّ لا سَهْلَ إِلاَّ مَا جَعَلْتَهُ سَهْلاً، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلاً.»"}
+    ]
+  },
+  rizq: {
+    label: "أدعية الرزق والتوفيق في الشغل",
+    items: [
+      {q:"دعاء الاكتفاء بالحلال", a:"«اللَّهُمَّ اكْفِنِي بِحَلالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ.»"},
+      {q:"طلب العلم النافع والرزق الطيب", a:"«اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلاً مُتَقَبَّلاً.»"},
+      {q:"بعد صلاة الفجر", a:"«اللَّهُمَّ بَارِكْ لِأُمَّتِي فِي بُكُورِهَا» — من عادات النبي ﷺ الدعاء بالبركة في أول اليوم ووقت العمل."},
+      {q:"دعاء عام لكل أمر مهم", a:"«حَسْبُنَا اللهُ وَنِعْمَ الْوَكِيلُ» — تُقال عند القلق من نتيجة أمر بعد ما تكوني بذلتِ الأسباب المتاحة."},
+      {q:"دعاء تفريج الهم قبل مقابلة أو اختبار", a:"«اللَّهُمَّ لا سَهْلَ إِلاَّ مَا جَعَلْتَهُ سَهْلاً، وَأَنْتَ تَجْعَلُ الْحَزْنَ إِذَا شِئْتَ سَهْلاً.» وكذلك: «رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي.»"},
+      {q:"دعاء الثقة بعد بذل الجهد", a:"«وَقُلِ اعْمَلُوا فَسَيَرَى اللهُ عَمَلَكُمْ وَرَسُولُهُ وَالْمُؤْمِنُونَ» — تذكّري إن أجرك على الجهد نفسه مش بس على النتيجة."}
+    ]
+  },
+  salawat: {
+    label: "الصلاة على النبي ﷺ",
+    items: [
+      {q:"الصلاة الإبراهيمية", a:"«اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ. اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.»"},
+      {q:"صيغة قصيرة للتكرار وسط اليوم", a:"«اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ.»", note:"من أكثر الأعمال تيسّرًا وأجرًا؛ قول النبي ﷺ: «من صلى عليّ صلاة، صلى الله عليه بها عشرًا»."},
+      {q:"يوم الجمعة خاصة", a:"«أَكْثِرُوا الصَّلاةَ عَلَيَّ يَوْمَ الْجُمُعَةِ» — من وصية النبي ﷺ، فحاولي تخصصي وقت يوم الجمعة تكرريها فيه أكتر من العادة."}
+    ]
+  }
+};
+let activeAdhkarTab = "morning";
+function renderAdhkar(){
+  const tabsWrap = document.getElementById("adhkar-tabs");
+  tabsWrap.innerHTML = Object.entries(ADHKAR).map(([k,v])=>`<button data-adh="${k}" class="${k===activeAdhkarTab?'active':''}">${v.label}</button>`).join("");
+  tabsWrap.querySelectorAll("button").forEach(b=>{
+    b.addEventListener("click", ()=>{
+      activeAdhkarTab = b.dataset.adh;
+      renderAdhkar();
+    });
+  });
+  const items = ADHKAR[activeAdhkarTab].items;
+  document.getElementById("adhkar-body").innerHTML = items.map((it,i)=>`
+    <details ${i===0?'open':''}>
+      <summary>${it.q}</summary>
+      <div class="body">
+        <blockquote>${it.a}</blockquote>
+        ${it.note?`<p>${it.note}</p>`:''}
+      </div>
+    </details>
+  `).join("");
+}
+
+/* ---------------------------------------------------------
+   STATE
+--------------------------------------------------------- */
+let quizAnswers = new Array(QUESTIONS.length).fill(null);
+let currentQ = 0;
+let lastScores = null;
+let activeTrackTab = null;
+let planData = {tracks:[], steps:{}, difficulty:{}};
+const STORAGE_KEY = "nibras-plan-v1";
+
+/* ---------------------------------------------------------
+   NAVIGATION
+--------------------------------------------------------- */
+const views = ["home","quiz","results","confirm","english","library","adhkar","plan"];
+function goTo(view){
+  views.forEach(v=>{
+    const el = document.getElementById("view-"+v);
+    if(el) el.hidden = (v!==view);
+  });
+  document.querySelectorAll("nav.mainnav button").forEach(b=>{
+    b.classList.toggle("active", b.dataset.nav===view);
+  });
+  window.scrollTo({top:0, behavior:"smooth"});
+  if(view==="library") renderLibrary();
+  if(view==="adhkar") renderAdhkar();
+  if(view==="plan") renderPlan();
+  if(view==="english") renderEnglishEntry();
+}
+document.querySelectorAll("[data-nav]").forEach(el=>{
+  el.addEventListener("click", ()=>goTo(el.dataset.nav));
+});
+
+function renderEnglishEntry(){
+  document.getElementById("english-body").innerHTML = englishIntroHTML();
+  document.getElementById("startEnglishBtn").addEventListener("click", startEnglishQuiz);
+}
+
+/* ---------------------------------------------------------
+   QUIZ LOGIC
+--------------------------------------------------------- */
+function advanceOrFinish(){
+  if(currentQ < QUESTIONS.length-1){
+    currentQ++;
+    renderQuiz();
+  } else {
+    computeResults();
+  }
+}
+
+function renderQuiz(){
+  const item = QUESTIONS[currentQ];
+  document.getElementById("qnum").textContent = `سؤال ${currentQ+1} من ${QUESTIONS.length}`;
+  document.getElementById("qbar").style.width = `${Math.round(((currentQ+1)/QUESTIONS.length)*100)}%`;
+  const picked = quizAnswers[currentQ];
+  document.getElementById("quiz-body").innerHTML = `
+    <span class="qcat">${item.cat}</span>
+    <h3 style="margin:8px 0 0;">${item.q}</h3>
+    <div class="options">
+      ${item.options.map((o,i)=>`<button class="opt${picked===i?' picked':''}" data-i="${i}">${o.t}</button>`).join("")}
+    </div>
+  `;
+  document.querySelectorAll(".opt").forEach(btn=>{
+    btn.addEventListener("click", ()=>{
+      const i = parseInt(btn.dataset.i,10);
+      quizAnswers[currentQ] = i;
+      advanceOrFinish();
+    });
+  });
+  document.getElementById("qBack").style.visibility = currentQ===0 ? "hidden" : "visible";
+}
+document.getElementById("qBack").addEventListener("click", ()=>{
+  if(currentQ>0){ currentQ--; renderQuiz(); }
+});
+document.getElementById("qSkip").addEventListener("click", ()=>{
+  if(currentQ < QUESTIONS.length-1){ currentQ++; renderQuiz(); }
+  else { computeResults(); }
+});
+
+function startQuiz(){
+  quizAnswers = new Array(QUESTIONS.length).fill(null);
+  currentQ = 0;
+  goTo("quiz");
+  renderQuiz();
+}
+document.querySelector('button[data-nav="quiz"]').addEventListener("click", startQuiz);
+document.querySelector('.btn[data-nav="quiz"]').addEventListener("click", startQuiz);
+
+function computeResults(){
+  // Raw points per track, exactly as answered
+  const raw = {};
+  TRACK_ORDER.forEach(k=>raw[k]=0);
+  quizAnswers.forEach((ansIdx, qIdx)=>{
+    if(ansIdx===null) return;
+    const opt = QUESTIONS[qIdx].options[ansIdx];
+    Object.entries(opt.s||{}).forEach(([track,pts])=>{
+      raw[track] = (raw[track]||0) + pts;
+    });
+  });
+
+  // Max possible points per track: for every question, the highest point value
+  // offered for that track among its options (0 if the question doesn't touch it),
+  // summed across all questions. This is the track's real ceiling given the quiz
+  // as actually built, so a track scored by only a few questions isn't unfairly
+  // buried under a track that happens to appear in many questions.
+  const maxPossible = {};
+  TRACK_ORDER.forEach(k=>maxPossible[k]=0);
+  QUESTIONS.forEach(q=>{
+    const perTrackMaxThisQ = {};
+    q.options.forEach(o=>{
+      Object.entries(o.s||{}).forEach(([track,pts])=>{
+        perTrackMaxThisQ[track] = Math.max(perTrackMaxThisQ[track]||0, pts);
+      });
+    });
+    Object.entries(perTrackMaxThisQ).forEach(([track,pts])=>{
+      maxPossible[track] += pts;
+    });
+  });
+
+  // Normalized score = % of that track's own ceiling actually earned.
+  // This is what makes the result reflect genuine fit rather than how many
+  // questions happened to reference a given track.
+  const scores = {};
+  TRACK_ORDER.forEach(k=>{
+    scores[k] = maxPossible[k] > 0 ? Math.round((raw[k]/maxPossible[k])*100) : 0;
+  });
+
+  lastScores = scores;
+  goTo("results");
+  renderResults(scores);
+}
+
+function renderResults(scores){
+  const sorted = RESULT_TRACKS.slice().sort((a,b)=>scores[b]-scores[a]);
+  const top = sorted[0];
+  const second = sorted[1];
+  const gap = scores[top] - scores[second];
+  const isClose = gap < 15; // top two are close enough that either could genuinely fit
+  document.getElementById("results-summary").innerHTML = `
+    <span class="match-badge">أقرب مسار ليكي (مش قرار نهائي)</span>
+    <h2 style="margin:6px 0 4px;">${TRACKS[top].title}</h2>
+    <p class="muted" style="margin-top:0;">${TRACKS[top].tag}</p>
+    <p>${TRACKS[top].feedback}</p>
+    ${isClose ? `
+    <div class="boundary-box" style="margin-top:14px;">
+      <p style="margin:0; font-weight:700;">نتيجتك في "${TRACKS[top].title}" و"${TRACKS[second].title}" قريبة من بعض</p>
+      <p class="note" style="margin-top:6px;">ده معناه إجاباتك مش بتفرّق بينهم بوضوح، فالاختبار مش قادر يحسم لوحده. جربي أول خطوة فعلية في الاتنين (مش بس تقرأي عنهم) قبل ما تلتزمي بواحد.</p>
+    </div>` : ""}
+    <div class="rank-list">
+      ${sorted.map(k=>`
+        <div class="rank-row">
+          <span class="rname">${TRACKS[k].title}</span>
+          <div class="rbar"><span style="width:${Math.max(scores[k],0)}%"></span></div>
+          <span class="rpct">${scores[k]}%</span>
+        </div>
+      `).join("")}
+    </div>
+    <div class="boundary-box" style="margin-top:16px;">
+      <p style="margin:0; font-weight:700;">قبل ما تاخدي أي قرار فعلي</p>
+      <p class="note" style="margin-top:6px;">
+        الاختبار ده مبني على 30 سؤال، وأي اختبار ميول بالشكل ده — حتى لو أدق اختبار في الدنيا — بيديكي مؤشر بداية، مش حقيقة عن نفسك. متبنيش قرار مصيري (زي إنك تسيبي شغل موجود أو تصرفي فلوس) على النتيجة دي لوحدها. اللي هيقول الحقيقة فعلاً هو إنك تجربي: خدي الاختبار التأكيدي للمسار ده لو متاح، وابدئي أول خطوة مجانية حقيقية (فيديو، درس تجريبي) في المسار ده وفي مسار تاني قريب منه، وشوفي أنهي واحد بتستمري فيه بشغف بعد أسبوعين مش أنهي واحد "طلع في النتيجة".
+      </p>
+    </div>
+  `;
+  const tabsWrap = document.getElementById("track-tabs");
+  tabsWrap.innerHTML = sorted.map(k=>`<button data-track="${k}" class="${k===top?'active':''}">${TRACKS[k].title}</button>`).join("");
+  tabsWrap.querySelectorAll("button").forEach(b=>{
+    b.addEventListener("click", ()=>{
+      tabsWrap.querySelectorAll("button").forEach(x=>x.classList.remove("active"));
+      b.classList.add("active");
+      renderTrackDetail(b.dataset.track);
+    });
+  });
+  renderTrackDetail(top);
+}
+
+function renderTrackDetail(key){
+  activeTrackTab = key;
+  const t = TRACKS[key];
+  const already = planData.tracks.includes(key);
+  document.getElementById("track-detail").innerHTML = `
+    <div class="meta-row">
+      <div class="meta-chip"><span class="k">المدة المتوقعة</span><span class="v">${t.timeline}</span></div>
+    </div>
+    ${t.firstStep ? `
+    <div class="start-now-box">
+      <h4>🕐 أول خطوة فعلية دلوقتي، مش بكرة</h4>
+      <p>${t.firstStep.text}</p>
+      <a class="btn small" href="${t.firstStep.url}" target="_blank" rel="noopener">${t.firstStep.linkLabel}</a>
+    </div>` : ""}
+    ${t.salary ? `
+    <div class="section-block">
+      <h4>هتكسبي كام تقريبًا؟</h4>
+      <div class="salary-box">
+        <div class="srow"><span class="slabel">فريلانس / عن بُعد</span><span class="sval">${t.salary.freelance}</span></div>
+        <div class="srow"><span class="slabel">وظيفة محلية بدوام كامل (لو موجودة)</span><span class="sval">${t.salary.local}</span></div>
+      </div>
+      <p class="note" style="margin-top:8px; font-size:0.82rem;">دي أرقام تقريبية مبنية على إعلانات وظائف حقيقية ومصادر سوق الفريلانس العربي، مش أرقام مضمونة — بتختلف كتير حسب مجهودك وتقييماتك وظروف السوق.</p>
+    </div>` : ""}
+    ${t.specializations ? `
+    <div class="section-block">
+      <h4>التخصصات المختلفة جوه المجال ده</h4>
+      <p class="muted" style="margin-top:-4px; font-size:0.9rem;">مش مطلوب منك تختاري دلوقتي — الهدف إنك تعرفي الخريطة كلها الأول، وبعد ما تاخدي الأساسيات تقرري أنهي تخصص جواها يناسب طريقة تفكيرك.</p>
+      ${t.specializations.map(s=>`
+        <div class="salary-box" style="margin-top:12px;">
+          <h4 style="margin:0 0 6px; font-size:0.98rem;">${s.name}</h4>
+          <p style="margin:0 0 8px; font-size:0.92rem;">${s.desc}</p>
+          <div class="srow"><span class="slabel">الأدوات واللغات</span><span class="sval">${s.tools}</span></div>
+          <div class="srow"><span class="slabel">يناسبك لو</span><span class="sval">${s.forWho}</span></div>
+          <div class="srow"><span class="slabel">ملاحظة</span><span class="sval">${s.note}</span></div>
+        </div>
+      `).join("")}
+    </div>` : ""}
+    <div class="section-block">
+      <h4>هتتعلمي إيه بالظبط</h4>
+      <ul class="tick">${t.basics.map(b=>`<li>${b}</li>`).join("")}</ul>
+    </div>
+    <div class="section-block">
+      <h4>منصات عربية مجانية</h4>
+      <ul class="res">${t.platforms.map(r=>`<li><a href="${r.url}" target="_blank" rel="noopener">${r.label}</a>${r.d?`<span class="d">${r.d}</span>`:''}</li>`).join("")}</ul>
+    </div>
+    <div class="section-block">
+      <h4>قنوات يوتيوب موصى بها</h4>
+      ${t.youtube.length ? `<ul class="res">${t.youtube.map(r=>`<li><a href="${r.url}" target="_blank" rel="noopener">${r.label}</a>${r.d?`<span class="d">${r.d}</span>`:''}</li>`).join("")}</ul>` : `<p class="muted" style="font-size:0.9rem;">مفيش قنوات يوتيوب عربية متخصصة بجودة كافية في المجال ده تحديدًا لحد دلوقتي — المصادر اللي فوق (المنصات) هي الأقوى والأوثق لبداية هذا المسار.</p>`}
+    </div>
+    <div class="section-block">
+      <h4>حدود شرعية مهم تاخديها بالك</h4>
+      <div class="boundary-box">
+        <ul class="tick">${t.boundaries.map(b=>`<li>${b}</li>`).join("")}</ul>
+        <p class="note">دي اجتهادات عامة للتوجيه، مش فتوى — لأي حالة فيها تفصيل خاص، ارجعي لأهل علم موثوقين.</p>
+      </div>
+    </div>
+    <div class="section-block">
+      <h4>فين تلاقي شغل فعلي في المجال ده</h4>
+      <p>${t.job}</p>
+    </div>
+    <div class="add-plan-row">
+      <button class="btn" id="addToPlanBtn" ${already?'disabled':''}>${already?'✓ مضافة في خطتك':'أضيفيها لخطتي'}</button>
+      <button class="btn ghost" id="confirmTestBtn">اختبار تأكيدي: هل ${t.title} فعلاً مناسب ليكي؟</button>
+    </div>
+  `;
+  document.getElementById("addToPlanBtn").addEventListener("click", ()=>addTrackToPlan(key));
+  document.getElementById("confirmTestBtn").addEventListener("click", ()=>startConfirmQuiz(key));
+}
+
+/* ---------------------------------------------------------
+   LIBRARY
+--------------------------------------------------------- */
+let activeLibTab = "learn";
+function renderLibrary(){
+  const tabsWrap = document.getElementById("lib-tabs");
+  tabsWrap.innerHTML = Object.entries(LIBRARY).map(([k,v])=>`<button data-lib="${k}" class="${k===activeLibTab?'active':''}">${v.label}</button>`).join("");
+  tabsWrap.querySelectorAll("button").forEach(b=>{
+    b.addEventListener("click", ()=>{
+      activeLibTab = b.dataset.lib;
+      renderLibrary();
+    });
+  });
+  const activeLib = LIBRARY[activeLibTab];
+  const items = activeLib.items;
+  const noteHTML = activeLib.note ? `<div class="boundary-box" style="margin-bottom:16px;"><p class="note" style="margin-top:0;">${activeLib.note}</p></div>` : "";
+  document.getElementById("lib-body").innerHTML = noteHTML + items.map((it,i)=>`
+    <details ${i===0?'open':''}>
+      <summary>${it.q}</summary>
+      <div class="body"><p>${it.a}</p></div>
+    </details>
+  `).join("");
+}
+
+/* ---------------------------------------------------------
+   PLAN (persisted locally in the browser via localStorage —
+   works on the same device/browser after closing & reopening,
+   does not sync across different devices without a real backend)
+--------------------------------------------------------- */
+async function loadPlan(){
+  try{
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if(raw){
+      const parsed = JSON.parse(raw);
+      if(parsed && Array.isArray(parsed.tracks)) planData = parsed;
+    }
+  }catch(e){
+    // no saved plan yet, keep default
+  }
+}
+async function savePlan(){
+  try{
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(planData));
+  }catch(e){
+    console.error("تعذر حفظ الخطة", e);
+  }
+}
+function showToast(msg){
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  setTimeout(()=>el.classList.remove("show"), 2200);
+}
+async function addTrackToPlan(key){
+  if(planData.tracks.includes(key)) return;
+  planData.tracks.push(key);
+  planData.steps[key] = new Array(TRACKS[key].planSteps.length).fill(false);
+  if(!planData.difficulty) planData.difficulty = {};
+  planData.difficulty[key] = new Array(TRACKS[key].planSteps.length).fill(null);
+  await savePlan();
+  showToast(`تمت إضافة "${TRACKS[key].title}" لخطتك`);
+  if(activeTrackTab===key) renderTrackDetail(key);
+}
+async function removeTrackFromPlan(key){
+  planData.tracks = planData.tracks.filter(k=>k!==key);
+  delete planData.steps[key];
+  if(planData.difficulty) delete planData.difficulty[key];
+  await savePlan();
+  renderPlan();
+}
+async function toggleStep(key, idx){
+  if(!planData.steps[key]) planData.steps[key] = new Array(TRACKS[key].planSteps.length).fill(false);
+  planData.steps[key][idx] = !planData.steps[key][idx];
+  if(!planData.steps[key][idx]){
+    if(!planData.difficulty) planData.difficulty = {};
+    if(planData.difficulty[key]) planData.difficulty[key][idx] = null;
+  }
+  await savePlan();
+  renderPlan();
+}
+async function setStepDifficulty(key, idx, val){
+  if(!planData.difficulty) planData.difficulty = {};
+  if(!planData.difficulty[key]) planData.difficulty[key] = new Array(TRACKS[key].planSteps.length).fill(null);
+  planData.difficulty[key][idx] = (planData.difficulty[key][idx]===val) ? null : val;
+  await savePlan();
+  renderPlan();
+}
+/* ---------------------------------------------------------
+   STREAK (consecutive days the Plan page was opened)
+--------------------------------------------------------- */
+const STREAK_KEY = "nibras-streak-v1";
+function dateStr(d){ return d.toISOString().slice(0,10); }
+function updateStreak(){
+  let streak = { lastDate: null, count: 0 };
+  try{
+    const raw = localStorage.getItem(STREAK_KEY);
+    if(raw) streak = JSON.parse(raw);
+  }catch(e){}
+  const today = new Date();
+  const todayStr = dateStr(today);
+  if(streak.lastDate === todayStr){
+    // already counted today
+  } else {
+    const yesterday = new Date(today);
+    yesterday.setDate(yesterday.getDate()-1);
+    if(streak.lastDate === dateStr(yesterday)){
+      streak.count = (streak.count||0) + 1;
+    } else {
+      streak.count = 1;
+    }
+    streak.lastDate = todayStr;
+    try{ localStorage.setItem(STREAK_KEY, JSON.stringify(streak)); }catch(e){}
+  }
+  return streak.count || 1;
+}
+
+function renderPlan(){
+  const wrap = document.getElementById("plan-body");
+  if(planData.tracks.length===0){
+    wrap.innerHTML = `<div class="empty-state">
+      <p>لسه معندكيش أي مسار في خطتك.</p>
+      <button class="btn" data-nav="quiz">ابدئي الاختبار عشان تلاقي مسارك</button>
+    </div>`;
+    wrap.querySelector('[data-nav="quiz"]').addEventListener("click", startQuiz);
+    return;
+  }
+  const streakCount = updateStreak();
+  const streakHTML = `<div class="streak-box">🔥 <span>${streakCount} ${streakCount===1?'يوم':'أيام'} متتالية بتفتحي فيها خطتك — استمري كده</span></div>`;
+  wrap.innerHTML = streakHTML + planData.tracks.map(key=>{
+    const t = TRACKS[key];
+    const steps = planData.steps[key] || new Array(t.planSteps.length).fill(false);
+    const diffs = (planData.difficulty && planData.difficulty[key]) || new Array(t.planSteps.length).fill(null);
+    const doneCount = steps.filter(Boolean).length;
+    const pct = Math.round((doneCount/t.planSteps.length)*100);
+    return `
+      <div class="plan-item">
+        <div class="plan-head">
+          <h4>${t.title}</h4>
+          <button class="rm" data-rm="${key}">حذف من الخطة</button>
+        </div>
+        <div class="plan-progress"><span style="width:${pct}%"></span></div>
+        <span class="muted" style="font-size:0.82rem;">${doneCount} من ${t.planSteps.length} خطوات</span>
+        ${t.planSteps.map((s,i)=>`
+          <div>
+            <label class="plan-step ${steps[i]?'done':''}">
+              <input type="checkbox" data-key="${key}" data-idx="${i}" ${steps[i]?'checked':''}>
+              <span>${s}</span>
+            </label>
+            ${steps[i] ? `
+            <div class="step-feedback">
+              <span class="muted" style="font-size:0.78rem;">كانت سهلة ولا صعبة عليكِ؟</span>
+              <button data-diff="easy" data-key="${key}" data-idx="${i}" class="${diffs[i]==='easy'?'chosen':''}">سهلة 🙂</button>
+              <button data-diff="hard" data-key="${key}" data-idx="${i}" class="${diffs[i]==='hard'?'chosen':''}">صعبة 😩</button>
+            </div>` : ""}
+          </div>
+        `).join("")}
+      </div>
+    `;
+  }).join("");
+  wrap.querySelectorAll("input[type=checkbox]").forEach(cb=>{
+    cb.addEventListener("change", ()=>toggleStep(cb.dataset.key, parseInt(cb.dataset.idx,10)));
+  });
+  wrap.querySelectorAll("[data-rm]").forEach(btn=>{
+    btn.addEventListener("click", ()=>removeTrackFromPlan(btn.dataset.rm));
+  });
+  wrap.querySelectorAll("[data-diff]").forEach(btn=>{
+    btn.addEventListener("click", ()=>setStepDifficulty(btn.dataset.key, parseInt(btn.dataset.idx,10), btn.dataset.diff));
+  });
+}
+
+/* ---------------------------------------------------------
+   BUTTERFLIES DECORATION
+--------------------------------------------------------- */
+function spawnButterflies(){
+  const wrap = document.getElementById("butterflies");
+  if(!wrap) return;
+  const count = 6;
+  for(let i=0;i<count;i++){
+    const b = document.createElement("span");
+    b.className = "butterfly";
+    b.textContent = "🦋";
+    b.style.top = (8 + Math.random()*80) + "vh";
+    const duration = 22 + Math.random()*14;
+    const flutterDuration = 1.2 + Math.random()*0.8;
+    b.style.animationDuration = duration+"s, "+flutterDuration+"s";
+    b.style.animationDelay = (-Math.random()*duration)+"s, 0s";
+    b.style.fontSize = (1.1 + Math.random()*0.8)+"rem";
+    wrap.appendChild(b);
+  }
+}
+spawnButterflies();
+
+/* ---------------------------------------------------------
+   SALAWAT POPUP
+--------------------------------------------------------- */
+const SALAWAT_PHRASES = [
+  "«اللَّهُمَّ صَلِّ وَسَلِّمْ عَلَى نَبِيِّنَا مُحَمَّدٍ.»",
+  "«اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ.»",
+  "«مَنْ صَلَّى عَلَيَّ صَلاةً، صَلَّى اللهُ عَلَيْهِ بِهَا عَشْرًا» — فرصة سهلة لعشر حسنات دلوقتي.",
+  "«أَوْلَى النَّاسِ بِي يَوْمَ الْقِيَامَةِ أَكْثَرُهُمْ عَلَيَّ صَلاةً» — صلّي عليه ﷺ."
+];
+function showSalawatPopup(){
+  const overlay = document.getElementById("salawatOverlay");
+  if(!overlay) return;
+  document.getElementById("salawatText").textContent = SALAWAT_PHRASES[Math.floor(Math.random()*SALAWAT_PHRASES.length)];
+  overlay.classList.add("show");
+}
+function hideSalawatPopup(){
+  document.getElementById("salawatOverlay").classList.remove("show");
+}
+document.getElementById("salawatCloseBtn").addEventListener("click", hideSalawatPopup);
+function scheduleSalawatPopup(){
+  setInterval(()=>{ showSalawatPopup(); }, 90*1000);
+}
+scheduleSalawatPopup();
+
+/* ---------------------------------------------------------
+   INIT
+--------------------------------------------------------- */
+(async function init(){
+  await loadPlan();
+  goTo("home");
+})();
+</script>
+</body>
+</html>
